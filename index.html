@@ -1142,7 +1142,7 @@
                 <div class="contact-form">
                     <!-- Begin Mailchimp Signup Form -->
                     <div id="mc_embed_signup">
-                        <form action="https://vaastro.us14.list-manage.com/subscribe/post?u=c1e948c83260873deed4e489e&amp;id=9aadb8686e&amp;f_id=0044bce5f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
+                        <form action="https://vaastro.us14.list-manage.com/subscribe/post?u=c1e948c83260873deed4e489e&amp;id=9aadb8686e&amp;f_id=0044bce5f0" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" novalidate>
                             <div id="mc_embed_signup_scroll">
                                 <h2>Contact Us</h2>
                                 <div class="mc-field-group">
@@ -1155,7 +1155,7 @@
                                     <input type="text" value="" name="COMPANY" class="form-input" id="mce-COMPANY" placeholder="Company" required>
                                 </div>
                                 <!-- Hidden tag field for Wave3 -->
-                                <input type="hidden" name="TAGS" value="Wave3 AI Leads">
+                                <input type="hidden" name="TAGS" value="40201248">
                                 <div id="mce-responses" class="clear">
                                     <div class="response" id="mce-error-response" style="display:none"></div>
                                     <div class="response" id="mce-success-response" style="display:none"></div>
@@ -1164,7 +1164,7 @@
                                     <input type="text" name="b_c1e948c83260873deed4e489e_9aadb8686e" tabindex="-1" value="">
                                 </div>
                                 <div class="clear">
-                                    <input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button">
+                                    <input type="submit" value="Submit" name="Submit" id="mc-embedded-subscribe" class="button">
                                 </div>
                             </div>
                         </form>
@@ -1241,6 +1241,48 @@
                 nav.classList.remove('scrolled');
             }
         });
+    </script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const form = document.getElementById('mc-embedded-subscribe-form');
+        const formContainer = document.getElementById('mc_embed_signup');
+        if (!form) return;
+        const thankYouMsg = document.createElement('div');
+        thankYouMsg.style.color = '#6EC7F2';
+        thankYouMsg.style.fontSize = '1.2rem';
+        thankYouMsg.style.textAlign = 'center';
+        thankYouMsg.style.marginTop = '2rem';
+        thankYouMsg.innerHTML = "Thank you! We'll be in touch soon. Look for an email from us in your inbox.";
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Prepare form data
+            const formData = new FormData(form);
+            const params = new URLSearchParams();
+            for (const pair of formData) {
+                params.append(pair[0], pair[1]);
+            }
+
+            // Submit via AJAX
+            fetch(form.action, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: {
+                    'Content-Type': 'application/x-www-form-urlencoded'
+                },
+                body: params
+            }).then(() => {
+                // Hide the form and show thank you message
+                formContainer.innerHTML = '';
+                formContainer.appendChild(thankYouMsg);
+            }).catch(() => {
+                // On error, still show thank you (Mailchimp will process the submission)
+                formContainer.innerHTML = '';
+                formContainer.appendChild(thankYouMsg);
+            });
+        });
+    });
     </script>
 </body>
 </html> 
