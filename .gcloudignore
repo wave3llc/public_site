@@ -1,0 +1,22 @@
+# Ignore version control system files
+.git
+.gitignore
+
+# Ignore node modules and build output
+node_modules/
+dist/
+build/
+out/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor folders
+.vscode/
+.idea/
+
+# Ignore logs and environment files
+*.log
+.env
+.env.* 
