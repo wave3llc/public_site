@@ -25,4 +25,4 @@ jobs:
 
       - name: Sync files to GCS bucket
         run: |
-          gsutil -m rsync -r -d ./ gs://wave3_labs_static_website
+          gsutil -m rsync -r -d -x '^(\\.git.*|\\.github.*|node_modules.*|\\.DS_Store|Thumbs.db|.*\\.log|.*\\.env.*|.*\\.idea.*|.*\\.gcloudignore|.*\\.gitignore|.*README.*|.*package.*|.*yarn.*|.*\\.iml)$' ./ gs://wave3_labs_static_website
