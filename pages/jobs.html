@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers at Wave3 Labs - Join Our AI Journey</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Join Wave3 Labs as a Business Development Manager. Remote position with commission-based compensation. Help us transform businesses with AI solutions.">
+    <meta name="keywords" content="careers, jobs, business development manager, AI consulting, remote work, commission-based">
+    <meta name="author" content="Wave3 Labs">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Careers at Wave3 Labs - Join Our AI Journey">
+    <meta property="og:description" content="Join Wave3 Labs as a Business Development Manager. Remote position with commission-based compensation.">
+    <meta property="og:image" content="../assets/images/logo-500-500-px.png">
+    <meta property="og:url" content="https://wave-3.co/pages/jobs.html">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../assets/images/logo-500-500-px.png" type="image/x-icon">
+    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #6EC7F2;
+            --primary-dark: #4A9BC7;
+            --accent: #FF6B6B;
+            --dark: #1A1A1A;
+            --light: #F8F9FA;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', Arial, Helvetica, sans-serif;
+            background: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Container Styles */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Navigation Styles */
+        .nav-container {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: #1A1A1A;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1rem 0;
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 0.5rem;
+            padding-right: 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 0.25rem 0;
+        }
+
+        .logo img {
+            height: 56px;
+            width: auto;
+            margin-right: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            border-radius: 12px;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #e8f5fa;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-menu-btn svg {
+            width: 24px;
+            height: 24px;
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 60px;
+                left: 0;
+                right: 0;
+                background: #FFFFFF;
+                padding: 1rem;
+                flex-direction: column;
+                align-items: center;
+                transform: translateY(-100%);
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+                opacity: 0;
+                visibility: hidden;
+                height: auto;
+                min-height: 200px;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .nav-links a {
+                padding: 1rem 0;
+                width: 100%;
+                text-align: center;
+                font-size: 1.1rem;
+                color: var(--dark);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-links a:last-child {
+                border-bottom: none;
+            }
+
+            .nav-links a:hover {
+                color: var(--primary);
+                background: rgba(110, 199, 242, 0.1);
+            }
+
+            .logo img {
+                height: 40px;
+            }
+
+            .logo-text {
+                font-size: 1.2rem;
+            }
+
+            .nav-content {
+                padding-left: 0.25rem;
+                padding-right: 1rem;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: var(--light);
+            opacity: 0.8;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        /* Job Listing Styles */
+        .jobs-section {
+            padding: 4rem 0;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: var(--primary);
+        }
+
+        .job-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .job-title {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .job-meta {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-bottom: 1rem;
+        }
+
+        .job-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--light);
+            opacity: 0.8;
+        }
+
+        .job-meta-item svg {
+            width: 16px;
+            height: 16px;
+            color: var(--primary);
+        }
+
+        .job-badge {
+            background: var(--gradient);
+            color: var(--dark);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .job-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .job-description {
+            color: var(--light);
+            opacity: 0.9;
+            line-height: 1.7;
+        }
+
+        .job-description h3 {
+            color: var(--primary);
+            margin: 2rem 0 1rem 0;
+            font-size: 1.3rem;
+        }
+
+        .job-description ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .job-description li {
+            margin-bottom: 0.5rem;
+        }
+
+        .job-sidebar {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            height: fit-content;
+        }
+
+        .sidebar-section {
+            margin-bottom: 2rem;
+        }
+
+        .sidebar-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .sidebar-section h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .sidebar-section ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .sidebar-section li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--light);
+            opacity: 0.8;
+        }
+
+        .sidebar-section li:last-child {
+            border-bottom: none;
+        }
+
+        .apply-button {
+            display: inline-block;
+            background: var(--gradient);
+            color: var(--dark);
+            text-decoration: none;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            text-align: center;
+            transition: transform 0.3s ease;
+            margin-top: 1rem;
+        }
+
+        .apply-button:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Footer Styles */
+        .footer {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-logo img {
+            height: 40px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--light);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-bottom p {
+            margin-bottom: 0.5rem;
+            opacity: 0.8;
+        }
+
+        .footer-bottom a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .job-card {
+                padding: 2rem;
+            }
+
+            .job-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .job-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .job-meta {
+                gap: 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .job-card {
+                padding: 1.5rem;
+            }
+
+            .job-title {
+                font-size: 1.5rem;
+            }
+
+            .hero-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo">
+                <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
+                <span class="logo-text">Wave3 Labs</span>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <div class="nav-links">
+                <a href="../index.html#solutions">Solutions</a>
+                <a href="../index.html#services">Services</a>
+                <a href="../index.html#industries">Industries</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="jobs-section" style="padding-top: 100px;">
+        <div class="container">
+            <h2 class="section-title">Open Positions</h2>
+            
+            <div class="job-card">
+                <div class="job-header">
+                    <div>
+                        <h3 class="job-title">Business Development Manager</h3>
+                        <div class="job-meta">
+                            <div class="job-meta-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                Remote – North America / Canada
+                            </div>
+                            <div class="job-meta-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                                </svg>
+                                Full-time
+                            </div>
+                            <div class="job-meta-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                </svg>
+                                Commission-based
+                            </div>
+                        </div>
+                    </div>
+                    <div class="job-badge">New</div>
+                </div>
+
+                <div class="job-content">
+                    <div class="job-description">
+                        <h3>About Us</h3>
+                        <p>Wave3 Labs is a technology consulting and AI transformation firm helping small and mid-sized businesses unlock the power of large language models (LLMs), automation, and custom software solutions. We specialize in real estate, legal, and healthcare verticals—providing rapid AI prototyping, tailored tools, and full-stack implementation services.</p>
+                        
+                        <p>We're seeking a results-driven Business Development Manager located in North America or Canada to help us identify and close new client opportunities. This is a commission-based role to start, with strong potential to grow into a core revenue leader.</p>
+
+                        <h3>What You'll Be Doing</h3>
+                        <ul>
+                            <li>Generate and qualify new B2B leads through outbound channels including cold email, LinkedIn outreach, and network referrals</li>
+                            <li>Identify decision-makers in target industries and set up discovery calls with internal team support</li>
+                            <li>Understand client pain points and pitch tailored AI solutions</li>
+                            <li>Maintain and manage your sales pipeline using CRM tools or spreadsheets</li>
+                            <li>Collaborate with our CEO and technical leads to prepare proposals and close deals</li>
+                            <li>Attend virtual events, webinars, and North American networking opportunities to boost presence</li>
+                        </ul>
+
+                        <h3>Who You Are</h3>
+                        <ul>
+                            <li>2–5 years of B2B sales or lead generation experience, ideally in tech, SaaS, AI, or software consulting</li>
+                            <li>Based in the U.S. or Canada, with a solid understanding of the local SMB or mid-market landscape</li>
+                            <li>Skilled at cold outreach, discovery, and relationship-building with business decision-makers</li>
+                            <li>Comfortable with commission-based compensation and excited by uncapped earning potential</li>
+                            <li>Familiar with sales tools like Apollo, Instantly, LinkedIn Sales Navigator, HubSpot, or similar</li>
+                            <li><strong>Bonus:</strong> Experience selling custom software, digital transformation, or AI/ML services</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-sidebar">
+                        <div class="sidebar-section">
+                            <h4>What We Offer</h4>
+                            <ul>
+                                <li>Competitive commission on closed deals (tiered based on deal size/value)</li>
+                                <li>Access to our technical team and pre-sales support</li>
+                                <li>Flexible hours and remote work</li>
+                                <li>Autonomy to shape your pipeline and strategy</li>
+                                <li>Ground-floor opportunity to shape go-to-market strategy</li>
+                                <li>Potential to grow into leadership role with base + bonus</li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h4>Requirements</h4>
+                            <ul>
+                                <li>Must be based in North America or Canada</li>
+                                <li>2-5 years B2B sales experience</li>
+                                <li>Experience with sales tools (Apollo, LinkedIn Sales Navigator, etc.)</li>
+                                <li>Strong communication skills</li>
+                                <li>Self-motivated and results-driven</li>
+                            </ul>
+                        </div>
+
+                        <a href="https://www.linkedin.com/jobs/view/4270740938" target="_blank" class="apply-button">Apply on LinkedIn</a>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7; text-align: center;">
+                            Click to apply through LinkedIn for a streamlined application process
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
+                    <span>Wave3 Labs</span>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#solutions">Solutions</a>
+                    <a href="../index.html#services">Services</a>
+                    <a href="../index.html#industries">Industries</a>
+                    <a href="jobs.html">Jobs</a>
+                    <a href="../index.html#contact">Contact</a>
+                    <a href="https://blog.wave-3.co/en/blog">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Wave3 Labs is an independent technology consulting company registered in the State of Wyoming, USA.</p>
+                <p>© Copyright 2024. All Rights Reserved.</p>
+                <a href="privacy_policy.html">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.nav-container')) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        // Prevent clicks inside nav-links from closing the menu
+        navLinks.addEventListener('click', (e) => {
+            e.stopPropagation();
+        });
+
+        // Update scroll-based animations
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.nav-container');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html> 
