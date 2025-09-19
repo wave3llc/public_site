@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transforming Healthcare with AI-Powered Document Processing - Wave3 Labs</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Discover how AI-powered document processing can revolutionize healthcare operations. Learn about the potential for 80% time reduction in medical document handling and improved patient care.">
+    <meta name="keywords" content="healthcare AI, document processing, medical automation, AI healthcare solutions, medical document analysis, healthcare efficiency">
+    <meta name="author" content="Wave3 Labs">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Transforming Healthcare with AI-Powered Document Processing">
+    <meta property="og:description" content="Discover how AI-powered document processing can revolutionize healthcare operations and improve patient care efficiency.">
+    <meta property="og:image" content="../../assets/images/logo-500-500-px.png">
+    <meta property="og:url" content="https://wave-3.co/pages/blog-posts/healthcare-ai-document-processing.html">
+    <meta property="og:type" content="article">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../../assets/images/logo-500-500-px.png" type="image/x-icon">
+    <link rel="icon" type="image/x-icon" href="../../assets/images/favicon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #6EC7F2;
+            --primary-dark: #4A9BC7;
+            --accent: #FF6B6B;
+            --dark: #1A1A1A;
+            --light: #F8F9FA;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', Arial, Helvetica, sans-serif;
+            background: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Container Styles */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Navigation Styles */
+        .nav-container {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            background: #1A1A1A;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 1rem 0;
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-left: 0.5rem;
+            padding-right: 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 0.25rem 0;
+        }
+
+        .logo img {
+            height: 56px;
+            width: auto;
+            margin-right: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            border-radius: 12px;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #fff;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #e8f5fa;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-menu-btn svg {
+            width: 24px;
+            height: 24px;
+            color: #fff;
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 60px;
+                left: 0;
+                right: 0;
+                background: #FFFFFF;
+                padding: 1rem;
+                flex-direction: column;
+                align-items: center;
+                transform: translateY(-100%);
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+                opacity: 0;
+                visibility: hidden;
+                height: auto;
+                min-height: 200px;
+            }
+
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+
+            .nav-links a {
+                padding: 1rem 0;
+                width: 100%;
+                text-align: center;
+                font-size: 1.1rem;
+                color: var(--dark);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            }
+
+            .nav-links a:last-child {
+                border-bottom: none;
+            }
+
+            .nav-links a:hover {
+                color: var(--primary);
+                background: rgba(110, 199, 242, 0.1);
+            }
+
+            .logo img {
+                height: 40px;
+            }
+
+            .logo-text {
+                font-size: 1.2rem;
+            }
+
+            .nav-content {
+                padding-left: 0.25rem;
+                padding-right: 1rem;
+            }
+        }
+
+        /* Article Styles */
+        .article-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 120px 2rem 4rem;
+        }
+
+        .article-header {
+            margin-bottom: 3rem;
+        }
+
+        .article-meta {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+            color: var(--primary);
+            opacity: 0.8;
+        }
+
+        .article-date {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .article-category {
+            background: rgba(110, 199, 242, 0.2);
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .article-title {
+            font-size: 3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .article-subtitle {
+            font-size: 1.3rem;
+            color: var(--light);
+            opacity: 0.8;
+            margin-bottom: 2rem;
+        }
+
+        .article-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .article-content h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin: 3rem 0 1.5rem 0;
+            font-weight: 700;
+        }
+
+        .article-content h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin: 2rem 0 1rem 0;
+            font-weight: 600;
+        }
+
+        .article-content p {
+            margin-bottom: 1.5rem;
+            color: var(--light);
+            opacity: 0.9;
+        }
+
+        .article-content ul, .article-content ol {
+            margin: 1.5rem 0;
+            padding-left: 2rem;
+        }
+
+        .article-content li {
+            margin-bottom: 0.5rem;
+            color: var(--light);
+            opacity: 0.9;
+        }
+
+        .article-content blockquote {
+            border-left: 4px solid var(--primary);
+            padding-left: 2rem;
+            margin: 2rem 0;
+            font-style: italic;
+            color: var(--light);
+            opacity: 0.8;
+        }
+
+        .highlight-box {
+            background: rgba(110, 199, 242, 0.1);
+            border: 1px solid rgba(110, 199, 242, 0.3);
+            border-radius: 15px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+
+        .highlight-box h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--light);
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        .back-to-blog {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: color 0.3s ease;
+        }
+
+        .back-to-blog:hover {
+            color: var(--primary-dark);
+        }
+
+        .back-to-blog svg {
+            width: 16px;
+            height: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .back-to-blog:hover svg {
+            transform: translateX(-4px);
+        }
+
+        /* Footer Styles */
+        .footer {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4rem 0 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .footer-logo img {
+            height: 40px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--light);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-bottom p {
+            margin-bottom: 0.5rem;
+            opacity: 0.8;
+        }
+
+        .footer-bottom a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .article-container {
+                padding: 100px 1rem 2rem;
+            }
+
+            .article-title {
+                font-size: 2.5rem;
+            }
+
+            .article-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .article-content h2 {
+                font-size: 1.8rem;
+            }
+
+            .article-content h3 {
+                font-size: 1.3rem;
+            }
+
+            .article-meta {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .article-title {
+                font-size: 2rem;
+            }
+
+            .article-content h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <div class="logo">
+                <img src="../../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
+                <span class="logo-text">Wave3 Labs</span>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <div class="nav-links">
+                <a href="../../index.html#solutions">Solutions</a>
+                <a href="../../index.html#services">Services</a>
+                <a href="../../index.html#industries">Industries</a>
+                <a href="../jobs.html">Jobs</a>
+                <a href="../blog.html">Blog</a>
+                <a href="../../index.html#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <article class="article-container">
+        <a href="../blog.html" class="back-to-blog">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 12H5"/>
+                <path d="M12 19l-7-7 7-7"/>
+            </svg>
+            Back to Blog
+        </a>
+
+        <header class="article-header">
+            <div class="article-meta">
+                <span class="article-date">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 2v4"/>
+                        <path d="M16 2v4"/>
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <path d="M3 10h18"/>
+                    </svg>
+                    January 10, 2025
+                </span>
+                <span class="article-category">Case Study</span>
+            </div>
+            <h1 class="article-title">Transforming Healthcare with AI-Powered Document Processing</h1>
+            <p class="article-subtitle">Discover how AI-powered document processing can revolutionize healthcare operations, reduce administrative burden, and improve patient care quality through intelligent automation.</p>
+        </header>
+
+        <div class="article-content">
+            <p>Healthcare organizations are drowning in paperwork. From patient records and insurance forms to lab results and discharge summaries, medical practices process thousands of documents daily. The administrative burden is staggering, consuming valuable time that could be spent on patient care. But what if AI could transform this challenge into an opportunity for unprecedented efficiency?</p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">80%</div>
+                    <div class="stat-label">Time Reduction in Document Processing</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">95%</div>
+                    <div class="stat-label">Accuracy in Data Extraction</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">60%</div>
+                    <div class="stat-label">Reduction in Manual Errors</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">$2.3M</div>
+                    <div class="stat-label">Annual Cost Savings Potential</div>
+                </div>
+            </div>
+
+            <h2>The Healthcare Document Challenge</h2>
+            <p>Modern healthcare practices face an overwhelming document management crisis. Consider these realities:</p>
+
+            <ul>
+                <li><strong>Volume Overload:</strong> A typical medical practice processes 50-100 documents per patient per year</li>
+                <li><strong>Time Drain:</strong> Healthcare staff spend 30-40% of their time on administrative tasks</li>
+                <li><strong>Error Prone:</strong> Manual data entry leads to 5-10% error rates in critical information</li>
+                <li><strong>Compliance Burden:</strong> HIPAA and other regulations require meticulous documentation</li>
+                <li><strong>Integration Challenges:</strong> Documents come in various formats from multiple sources</li>
+            </ul>
+
+            <p>This administrative burden directly impacts patient care quality and provider satisfaction. When healthcare professionals are buried in paperwork, they have less time for what matters most: patient interaction and clinical decision-making.</p>
+
+            <h2>The AI Solution: Intelligent Document Processing</h2>
+            <p>AI-powered document processing represents a paradigm shift in how healthcare organizations handle information. Unlike traditional OCR (Optical Character Recognition) systems that simply convert images to text, intelligent document processing understands context, extracts structured data, and makes decisions about how to route and process information.</p>
+
+            <div class="highlight-box">
+                <h3>How AI Document Processing Works</h3>
+                <p>Advanced AI systems can automatically classify document types, extract relevant information, validate data accuracy, and integrate with existing healthcare systems. This happens in real-time, with continuous learning that improves accuracy over time.</p>
+            </div>
+
+            <h3>Key Capabilities</h3>
+            <p>Modern AI document processing systems offer capabilities that were unimaginable just a few years ago:</p>
+
+            <ul>
+                <li><strong>Intelligent Classification:</strong> Automatically identify document types (lab results, insurance forms, referrals, etc.)</li>
+                <li><strong>Contextual Extraction:</strong> Extract relevant data while understanding medical terminology and context</li>
+                <li><strong>Multi-format Support:</strong> Process PDFs, scanned documents, images, and even handwritten notes</li>
+                <li><strong>Real-time Validation:</strong> Check data accuracy and flag inconsistencies immediately</li>
+                <li><strong>Seamless Integration:</strong> Connect with EHR systems, billing software, and practice management tools</li>
+            </ul>
+
+            <h2>Real-World Applications</h2>
+            <p>Let's explore how AI document processing can transform specific healthcare workflows:</p>
+
+            <h3>Patient Registration and Intake</h3>
+            <p>New patient registration typically involves processing multiple forms, insurance cards, and identification documents. AI can:</p>
+            <ul>
+                <li>Extract patient demographics and insurance information automatically</li>
+                <li>Verify insurance eligibility in real-time</li>
+                <li>Populate EHR systems with accurate data</li>
+                <li>Flag missing or incomplete information for staff review</li>
+            </ul>
+
+            <h3>Lab Results Processing</h3>
+            <p>Laboratory results often arrive in various formats from different providers. AI systems can:</p>
+            <ul>
+                <li>Parse complex lab reports and extract numerical values</li>
+                <li>Identify abnormal results and flag them for immediate attention</li>
+                <li>Integrate results directly into patient records</li>
+                <li>Generate alerts for critical values requiring urgent action</li>
+            </ul>
+
+            <h3>Insurance and Billing</h3>
+            <p>Claims processing and billing represent some of the most document-intensive healthcare operations. AI can:</p>
+            <ul>
+                <li>Extract billing codes and procedure information from encounter notes</li>
+                <li>Validate insurance information and eligibility</li>
+                <li>Identify coding errors before submission</li>
+                <li>Automate prior authorization requests</li>
+            </ul>
+
+            <h2>Implementation Strategy</h2>
+            <p>Successfully implementing AI document processing requires a strategic approach that considers both technical and organizational factors.</p>
+
+            <h3>Phase 1: Assessment and Planning</h3>
+            <p>Begin by conducting a comprehensive audit of your current document workflows:</p>
+            <ul>
+                <li>Identify the most time-consuming document processing tasks</li>
+                <li>Map current data flows and integration points</li>
+                <li>Assess data quality and existing system capabilities</li>
+                <li>Define success metrics and ROI expectations</li>
+            </ul>
+
+            <h3>Phase 2: Pilot Implementation</h3>
+            <p>Start with a focused pilot program targeting high-impact, low-risk processes:</p>
+            <ul>
+                <li>Choose 2-3 document types for initial automation</li>
+                <li>Implement AI processing for a subset of your practice</li>
+                <li>Monitor accuracy rates and user feedback</li>
+                <li>Refine processes based on real-world performance</li>
+            </ul>
+
+            <h3>Phase 3: Scale and Optimize</h3>
+            <p>Once the pilot proves successful, expand to additional workflows:</p>
+            <ul>
+                <li>Roll out AI processing across all relevant document types</li>
+                <li>Integrate with additional systems and workflows</li>
+                <li>Train staff on new processes and capabilities</li>
+                <li>Continuously monitor and optimize performance</li>
+            </ul>
+
+            <h2>Measuring Success</h2>
+            <p>To ensure your AI document processing implementation delivers real value, track these key metrics:</p>
+
+            <div class="highlight-box">
+                <h3>Key Performance Indicators</h3>
+                <ul>
+                    <li><strong>Processing Time:</strong> Measure time reduction for each document type</li>
+                    <li><strong>Accuracy Rate:</strong> Track data extraction accuracy and error rates</li>
+                    <li><strong>Staff Productivity:</strong> Monitor time saved for administrative tasks</li>
+                    <li><strong>Cost Savings:</strong> Calculate ROI based on time savings and error reduction</li>
+                    <li><strong>Patient Satisfaction:</strong> Measure improvements in service quality</li>
+                </ul>
+            </div>
+
+            <h2>Overcoming Common Challenges</h2>
+            <p>While AI document processing offers tremendous potential, healthcare organizations often face specific challenges during implementation:</p>
+
+            <h3>Data Privacy and Security</h3>
+            <p>Healthcare data is highly sensitive and subject to strict regulations. Ensure your AI solution:</p>
+            <ul>
+                <li>Complies with HIPAA requirements</li>
+                <li>Uses encryption for data in transit and at rest</li>
+                <li>Implements proper access controls and audit trails</li>
+                <li>Maintains data residency requirements</li>
+            </ul>
+
+            <h3>Integration Complexity</h3>
+            <p>Healthcare systems are notoriously complex and fragmented. Choose AI solutions that:</p>
+            <ul>
+                <li>Offer robust API integrations</li>
+                <li>Support common healthcare data standards (HL7, FHIR)</li>
+                <li>Provide flexible deployment options</li>
+                <li>Include comprehensive support and training</li>
+            </ul>
+
+            <h3>Change Management</h3>
+            <p>Staff adoption is crucial for success. Invest in:</p>
+            <ul>
+                <li>Comprehensive training programs</li>
+                <li>Clear communication about benefits and changes</li>
+                <li>Gradual rollout with plenty of support</li>
+                <li>Feedback mechanisms and continuous improvement</li>
+            </ul>
+
+            <h2>The Future of Healthcare Documentation</h2>
+            <p>As AI technology continues to advance, we can expect even more sophisticated capabilities in healthcare document processing:</p>
+
+            <ul>
+                <li><strong>Predictive Analytics:</strong> AI will identify patterns in documents that predict patient outcomes</li>
+                <li><strong>Natural Language Understanding:</strong> Better interpretation of complex medical terminology and context</li>
+                <li><strong>Real-time Collaboration:</strong> Seamless sharing and processing of documents across healthcare networks</li>
+                <li><strong>Automated Decision Support:</strong> AI will provide clinical recommendations based on document analysis</li>
+            </ul>
+
+            <blockquote>
+                "The future of healthcare documentation isn't just about processing documents faster—it's about transforming how we capture, understand, and act on medical information to improve patient outcomes."
+            </blockquote>
+
+            <h2>Getting Started</h2>
+            <p>The potential for AI-powered document processing in healthcare is enormous, but success requires careful planning and execution. Start by identifying your highest-impact opportunities and developing a phased implementation approach.</p>
+
+            <p>Remember, the goal isn't just to automate document processing—it's to free up healthcare professionals to focus on what they do best: providing exceptional patient care.</p>
+
+            <div class="highlight-box">
+                <h3>Ready to Transform Your Healthcare Practice?</h3>
+                <p>At Wave3 Labs, we specialize in helping healthcare organizations implement AI solutions that deliver real results. From document processing to clinical decision support, we're here to guide you through every step of your AI transformation journey. <a href="../../index.html#contact" style="color: var(--primary); text-decoration: underline;">Contact us today</a> to learn how we can help you revolutionize your healthcare operations.</p>
+            </div>
+        </div>
+    </article>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="../../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
+                    <span>Wave3 Labs</span>
+                </div>
+                <div class="footer-links">
+                    <a href="../../index.html#solutions">Solutions</a>
+                    <a href="../../index.html#services">Services</a>
+                    <a href="../../index.html#industries">Industries</a>
+                    <a href="../jobs.html">Jobs</a>
+                    <a href="../blog.html">Blog</a>
+                    <a href="../../index.html#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Wave3 Labs is an independent technology consulting company registered in the State of Wyoming, USA.</p>
+                <p>© Copyright 2025. All Rights Reserved.</p>
+                <a href="../privacy_policy.html">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!e.target.closest('.nav-container')) {
+                navLinks.classList.remove('active');
+            }
+        });
+
+        // Prevent clicks inside nav-links from closing the menu
+        navLinks.addEventListener('click', (e) => {
+            e.stopPropagation();
+        });
+
+        // Update scroll-based animations
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.nav-container');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
