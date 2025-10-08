@@ -6,13 +6,18 @@
     <title>Wave3 Labs - Enterprise AI Solutions & Consulting</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Transform your business with Wave3 Labs' enterprise AI solutions. Expert consulting in AI automation, chatbots, document processing, and predictive analytics.">
-    <meta name="keywords" content="AI solutions, enterprise AI, AI consulting, artificial intelligence, business automation, AI chatbots, document processing, predictive analytics">
+    <meta name="description" content="Transform your business with Wave3 Labs' enterprise AI solutions. Expert consulting in AI automation, chatbots, document processing, and predictive analytics. Trusted by firms in healthcare, legal, real estate, and financial services.">
+    <meta name="keywords" content="AI solutions, enterprise AI, AI consulting, artificial intelligence, business automation, AI chatbots, document processing, predictive analytics, healthcare AI, legal AI, real estate AI, financial services AI, medical AI, law firm AI, property AI, fintech AI">
     <meta name="author" content="Wave3 Labs">
+    
+    <!-- Industry-Specific SEO Tags -->
+    <meta name="industry" content="healthcare, legal, real estate, financial services, technology consulting">
+    <meta name="target-audience" content="healthcare organizations, law firms, real estate companies, financial institutions, enterprise businesses">
+    <meta name="service-areas" content="healthcare AI solutions, legal AI automation, real estate AI technology, financial services AI consulting">
     
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Wave3 Labs - Enterprise AI Solutions & Consulting">
-    <meta property="og:description" content="Transform your business with Wave3 Labs' enterprise AI solutions. Expert consulting in AI automation, chatbots, document processing, and predictive analytics.">
+    <meta property="og:description" content="Transform your business with Wave3 Labs' enterprise AI solutions. Expert consulting in AI automation, chatbots, document processing, and predictive analytics. Trusted by firms in healthcare, legal, real estate, and financial services.">
     <meta property="og:image" content="assets/images/logo-500-500-px.png">
     <meta property="og:url" content="https://wave-3.co">
     <meta property="og:type" content="website">
@@ -20,7 +25,7 @@
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Wave3 Labs - Enterprise AI Solutions">
-    <meta name="twitter:description" content="Transform your business with Wave3 Labs' enterprise AI solutions. Expert consulting in AI automation, chatbots, and more.">
+    <meta name="twitter:description" content="Transform your business with Wave3 Labs' enterprise AI solutions. Expert consulting in AI automation, chatbots, and more. Trusted by firms in healthcare, legal, real estate, and financial services.">
     <meta name="twitter:image" content="assets/images/logo-500-500-px.png">
     
     <!-- Favicon -->
@@ -116,6 +121,12 @@
             align-items: center;
             gap: 1.25rem;
             padding: 0.25rem 0;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .logo:hover {
+            text-decoration: none;
         }
 
         .logo img {
@@ -248,8 +259,19 @@
             line-height: 1.2;
             margin-bottom: 1.5rem;
             background: var(--gradient);
+            background-clip: text;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+        }
+
+        .hero-tagline {
+            font-size: 1.1rem;
+            color: var(--primary);
+            opacity: 0.9;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            text-align: left;
+            max-width: 500px;
         }
 
         .hero-subtitle {
@@ -272,6 +294,31 @@
         }
 
         .cta-button:hover {
+            transform: translateY(-2px);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .consultation-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: transparent;
+            color: var(--primary);
+            text-decoration: none;
+            border: 2px solid var(--primary);
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .consultation-button:hover {
+            background: var(--primary);
+            color: var(--dark);
             transform: translateY(-2px);
         }
 
@@ -468,9 +515,26 @@
                 padding: 0;
             }
 
+            .hero-tagline {
+                font-size: 1rem;
+                padding: 0;
+            }
+
             .hero-subtitle {
                 font-size: 1.1rem;
                 padding: 0;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+
+            .cta-button, .consultation-button {
+                width: 100%;
+                text-align: center;
+                padding: 0.875rem 1.5rem;
             }
         }
 
@@ -495,6 +559,10 @@
 
             .solution-description, .service-description {
                 font-size: 0.95rem;
+            }
+
+            .hero-tagline {
+                font-size: 0.9rem;
             }
         }
 
@@ -890,10 +958,10 @@
 <body>
     <nav class="nav-container">
         <div class="nav-content">
-            <div class="logo">
+            <a href="https://wave-3.co" class="logo">
                 <img src="assets/images/logo-500-500-px.png" alt="Wave3 Labs">
                 <span class="logo-text">Wave3 Labs</span>
-            </div>
+            </a>
             <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -918,8 +986,12 @@
         <div class="floating"></div>
         <div class="hero-content">
             <h1 class="hero-title">Next-Generation AI Solutions for the Future of Business</h1>
+            <p class="hero-tagline">Trusted by firms in healthcare, legal, real estate, and financial services</p>
             <p class="hero-subtitle">Empower your business with intelligent automation, data-driven insights, and innovative AI solutions that drive growth and efficiency.</p>
-            <a href="#contact" class="cta-button">Start Your AI Journey</a>
+            <div class="cta-buttons">
+                <a href="#contact" class="cta-button">Start Your AI Journey</a>
+                <a href="https://calendly.com/prashanth-wave-3/30min" target="_blank" class="consultation-button">Book a Free Consultation</a>
+            </div>
         </div>
     </section>
 
@@ -1110,6 +1182,13 @@
             <h2 class="section-title">Join Our AI Journey</h2>
             <div class="contact-grid">
                 <div class="contact-info">
+                    <h3>Get Started Today</h3>
+                    <p>Ready to transform your business with AI? Book a free consultation to discuss your specific needs and discover how our solutions can drive your success.</p>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <a href="https://calendly.com/prashanth-wave-3/30min" target="_blank" class="consultation-button" style="display: inline-block; margin-bottom: 1rem;">Book a Free Consultation</a>
+                    </div>
+                    
                     <h3>Stay Updated</h3>
                     <p>Subscribe to our newsletter for the latest insights on AI technology, industry trends, and exclusive updates from Wave3 Labs.</p>
                     
