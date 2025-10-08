@@ -1266,34 +1266,8 @@
         thankYouMsg.style.marginTop = '2rem';
         thankYouMsg.innerHTML = "Thank you! We'll be in touch soon. Look for an email from us in your inbox.";
 
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-
-            // Prepare form data
-            const formData = new FormData(form);
-            const params = new URLSearchParams();
-            for (const pair of formData) {
-                params.append(pair[0], pair[1]);
-            }
-
-            // Submit via AJAX
-            fetch(form.action, {
-                method: 'POST',
-                mode: 'no-cors',
-                headers: {
-                    'Content-Type': 'application/x-www-form-urlencoded'
-                },
-                body: params
-            }).then(() => {
-                // Hide the form and show thank you message
-                formContainer.innerHTML = '';
-                formContainer.appendChild(thankYouMsg);
-            }).catch(() => {
-                // On error, still show thank you (Mailchimp will process the submission)
-                formContainer.innerHTML = '';
-                formContainer.appendChild(thankYouMsg);
-            });
-        });
+        // Let Mailchimp handle the form submission naturally
+        // The form will submit to Mailchimp and show success/error messages
     });
     </script>
     <script>
