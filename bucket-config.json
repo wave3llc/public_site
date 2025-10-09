@@ -1,0 +1,22 @@
+{
+  "cors": [
+    {
+      "origin": ["*"],
+      "method": ["GET", "HEAD"],
+      "responseHeader": ["Content-Type", "Cache-Control"],
+      "maxAgeSeconds": 3600
+    }
+  ],
+  "lifecycle": {
+    "rule": [
+      {
+        "action": {"type": "SetStorageClass", "storageClass": "NEARLINE"},
+        "condition": {"age": 30}
+      }
+    ]
+  },
+  "website": {
+    "mainPageSuffix": "index.html",
+    "notFoundPage": "404.html"
+  }
+}
