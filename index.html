@@ -115,6 +115,55 @@
     }
     </script>
     
+    <!-- Person Schema for Founder E-E-A-T -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Prashanth Raghavan",
+        "jobTitle": "AI Consultant & Founder",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Wave3 Labs",
+            "url": "https://wave-3.co"
+        },
+        "url": "https://wave-3.co",
+        "description": "Seasoned engineering leader with over 15 years of success in technology innovation and AI implementation. Based in Santa Monica, California, he founded Wave3 Labs to help enterprises leverage cutting-edge AI technologies. INSEAD graduate with recent certifications in LLM development and ChatGPT prompt engineering.",
+        "knowsAbout": [
+            "Custom LLM Development",
+            "Enterprise AI Strategy",
+            "Healthcare AI Solutions",
+            "Financial Services AI",
+            "Legal AI Automation",
+            "Intelligent Process Automation",
+            "Machine Learning",
+            "Artificial Intelligence"
+        ],
+        "hasOccupation": {
+            "@type": "Occupation",
+            "name": "AI Consultant",
+            "occupationLocation": {
+                "@type": "Country",
+                "name": "United States"
+            },
+            "skills": [
+                "Custom LLM Development & Implementation",
+                "Enterprise AI Strategy & Consulting",
+                "Healthcare AI Solutions",
+                "Financial Services AI",
+                "Legal AI Automation",
+                "Intelligent Process Automation"
+            ]
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/prassh123/",
+            "https://x.com/wave3labs",
+            "https://www.linkedin.com/company/wave3labs/"
+        ],
+        "image": "https://wave-3.co/assets/images/logo-500-500-px.png"
+    }
+    </script>
+    
     <style>
         :root {
             --primary: #6EC7F2;
@@ -147,7 +196,7 @@
         }
 
         /* Section Styles */
-        .solutions, .services, .industries, .faq, .contact {
+        .solutions, .services, .industries, .faq, .about, .contact {
             padding: 6rem 0;
         }
 
@@ -191,6 +240,166 @@
             line-height: 1.6;
             margin: 0;
             opacity: 0.9;
+        }
+
+        /* About Section Styles */
+        .about-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .founder-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 3rem;
+            align-items: start;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .founder-image {
+            text-align: center;
+        }
+
+        .founder-image img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary);
+            box-shadow: 0 8px 32px rgba(110, 199, 242, 0.3);
+        }
+
+        .founder-info h3 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .founder-title {
+            color: var(--light);
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+
+        .founder-description {
+            color: var(--light);
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        .founder-description p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .founder-description p:last-child {
+            margin-bottom: 0;
+        }
+
+        .founder-description p:first-child {
+            font-weight: 500;
+            color: var(--primary);
+            opacity: 1;
+        }
+
+        .credentials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .credential-item h4 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+            position: relative;
+        }
+
+        .credential-item h4::after {
+            content: "";
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 1px;
+        }
+
+        .credential-item ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .credential-item li {
+            color: var(--light);
+            padding: 0.75rem 0;
+            opacity: 0.9;
+            position: relative;
+            padding-left: 2rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            transition: all 0.3s ease;
+        }
+
+        .credential-item li:hover {
+            opacity: 1;
+            transform: translateX(5px);
+        }
+
+        .credential-item li::before {
+            content: "▶";
+            color: var(--primary);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            font-size: 0.8rem;
+            top: 0.8rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--light);
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .social-link:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-2px);
+        }
+
+        .social-link svg {
+            width: 20px;
+            height: 20px;
         }
 
         /* Card Styles */
@@ -551,7 +760,7 @@
                 overflow-x: hidden;
             }
 
-            .solutions, .services, .industries, .faq {
+            .solutions, .services, .industries, .faq, .about {
                 padding: 3rem 0;
             }
 
@@ -571,6 +780,27 @@
 
             .faq-item {
                 padding: 1.5rem;
+            }
+
+            .founder-card {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                padding: 2rem;
+                text-align: center;
+            }
+
+            .founder-image img {
+                width: 200px;
+                height: 200px;
+            }
+
+            .credentials {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .social-links {
+                justify-content: center;
             }
 
             .solution-card, .service-card, .industry-card {
@@ -1099,6 +1329,7 @@
                 <a href="#faq">Faq</a>
                 <a href="pages/jobs.html">Jobs</a>
                 <a href="pages/blog.html">Blog</a>
+                <a href="#about">About</a>
                 <a href="#contact">Contact</a>
             </div>
         </div>
@@ -1350,6 +1581,62 @@
         </div>
     </section>
 
+    <!-- About/Team Section for E-E-A-T/AEO -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Meet Our Founder</h2>
+            <div class="about-content">
+                <div class="founder-card">
+                    <div class="founder-image">
+                        <img src="assets/images/logo-500-500-px.png" alt="Prashanth Raghavan - AI Consultant & Founder">
+                    </div>
+                    <div class="founder-info">
+                        <h3>Prashanth Raghavan</h3>
+                        <p class="founder-title">AI Consultant & Founder, Wave3 Labs</p>
+                        <p class="founder-description">
+                            <p>Prashanth is a seasoned engineering leader with over 15 years of experience driving technology innovation and AI transformation. </p><br>
+                            <p>He founded Wave3 Labs to help enterprises and startups harness cutting-edge AI solutions for measurable business impact.</p><br>
+                            <p>He has led engineering and product initiatives at Netflix, Yahoo!, and Hightail Inc. (where he was recognized as Employee of the Year in 2013).</p><br>
+                            <p>He holds certifications in Large Language Model development and ChatGPT Prompt Engineering from DeepLearning.AI, and is an INSEAD graduate focused on innovation leadership and the practical adoption of AI technologies.</p><br>
+                        </p>
+                        <div class="credentials">
+                            <div class="credential-item">
+                                <h4>Expertise</h4>
+                                <ul>
+                                    <li>Custom LLM Development & Implementation</li>
+                                    <li>Enterprise AI Strategy & Consulting</li>
+                                    <li>Healthcare, Legal & Financial Services AI</li>
+                                    <li>Intelligent Process Automation</li>
+                                </ul>
+                            </div>
+                            <div class="credential-item">
+                                <h4>Experience</h4>
+                                <ul>
+                                    <li>15+ years in engineering leadership</li>
+                                    <li>Netflix, Yahoo!, and Hightail Inc (Employee of Year 2013)</li>
+                                    <li>INSEAD graduate</li>
+                                    <li>Recent AI/LLM certifications</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://www.linkedin.com/in/prassh123/" target="_blank" class="social-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                                </svg>
+                            </a>
+                            <a href="https://x.com/wave3labs" target="_blank" class="social-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section class="contact" id="contact">
         <div class="container">
             <h2 class="section-title">Join Our AI Journey</h2>
@@ -1457,11 +1744,12 @@
                     <a href="#faq">Faq</a>
                     <a href="pages/jobs.html">Jobs</a>
                     <a href="pages/blog.html">Blog</a>
+                    <a href="#about">About</a>
                     <a href="#contact">Contact</a>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>Wave3 Labs is an independent technology consulting company registered in the State of Wyoming, USA.</p>
+                <p>Wave3 Labs LLC · Seattle, WA | Santa Monica, CA | Registered in Wyoming, USA</p>
                 <p>© Copyright 2024. All Rights Reserved.</p>
                 <a href="pages/privacy_policy.html">Privacy Policy</a>
             </div>
