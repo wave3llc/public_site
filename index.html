@@ -1613,6 +1613,50 @@
         .network-connection {
             z-index: 0 !important;
         }
+        /* Subtle hero text/CTA reveal */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero .hero-tagline,
+        .hero .hero-subtitle,
+        .hero .cta-buttons a {
+            opacity: 0;
+            transform: translateY(6px);
+        }
+        body.loaded .hero .hero-tagline { animation: fadeUp 0.6s ease-out 0.2s forwards; }
+        body.loaded .hero .hero-subtitle { animation: fadeUp 0.6s ease-out 0.35s forwards; }
+        body.loaded .hero .cta-buttons a:nth-child(1) { animation: fadeUp 0.6s ease-out 0.5s forwards; }
+        body.loaded .hero .cta-buttons a:nth-child(2) { animation: fadeUp 0.6s ease-out 0.65s forwards; }
+        /* Respect reduced motion preferences */
+        @media (prefers-reduced-motion: reduce) {
+            .hero .hero-tagline,
+            .hero .hero-subtitle,
+            .hero .cta-buttons a {
+                animation: none !important;
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        }
+        /* Tweak reveal for small screens */
+        @media (max-width: 480px) {
+            .hero .cta-buttons {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+            .hero .cta-buttons a { width: 100%; }
+            .hero .hero-tagline,
+            .hero .hero-subtitle,
+            .hero .cta-buttons a {
+                transform: translateY(4px);
+            }
+            body.loaded .hero .hero-tagline { animation: fadeUp 0.5s ease-out 0.1s forwards; }
+            body.loaded .hero .hero-subtitle { animation: fadeUp 0.5s ease-out 0.2s forwards; }
+            body.loaded .hero .cta-buttons a:nth-child(1) { animation: fadeUp 0.5s ease-out 0.3s forwards; }
+            body.loaded .hero .cta-buttons a:nth-child(2) { animation: fadeUp 0.5s ease-out 0.4s forwards; }
+        }
     </style>
 </head>
 <body>
@@ -2392,6 +2436,12 @@
             localStorage.setItem('cookieConsent', 'true');
             banner.style.display = 'none';
         });
+    });
+    </script>
+    <script>
+    // Trigger initial hero reveal on load
+    document.addEventListener('DOMContentLoaded', function () {
+        document.body.classList.add('loaded');
     });
     </script>
     <script type="text/javascript" src="https://s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js"></script>
