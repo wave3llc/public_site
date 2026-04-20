@@ -440,6 +440,40 @@
             text-decoration: none;
         }
 
+        /* Quick Nav */
+        .jobs-quicknav {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+
+        .jobs-quicknav a {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(110, 199, 242, 0.1);
+            border: 1px solid rgba(110, 199, 242, 0.3);
+            color: var(--primary);
+            text-decoration: none;
+            padding: 0.6rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .jobs-quicknav a:hover {
+            background: rgba(110, 199, 242, 0.2);
+            border-color: var(--primary);
+        }
+
+        .jobs-quicknav a svg {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+        }
+
         /* Mobile Responsive */
         @media (max-width: 768px) {
             .container {
@@ -520,8 +554,19 @@
     <section class="jobs-section" style="padding-top: 100px;">
         <div class="container">
             <h2 class="section-title">Open Positions</h2>
-            
-            <div class="job-card">
+
+            <nav class="jobs-quicknav" aria-label="Jump to job">
+                <a href="#job-biz-dev">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    Business Development Manager
+                </a>
+                <a href="#job-qa-engineer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                    QA Engineer (Automation)
+                </a>
+            </nav>
+
+            <div id="job-biz-dev" class="job-card">
                 <div class="job-header">
                     <div>
                         <h3 class="job-title">Business Development Manager</h3>
@@ -603,6 +648,117 @@
                         </div>
 
                         <a href="https://www.linkedin.com/jobs/view/4270740938" target="_blank" class="apply-button">Apply on LinkedIn</a>
+                        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7; text-align: center;">
+                            Click to apply through LinkedIn for a streamlined application process
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="job-qa-engineer" class="job-card">
+                <div class="job-header">
+                    <div>
+                        <h3 class="job-title">Quality Assurance Engineer (Automation-Focused)</h3>
+                        <div class="job-meta">
+                            <div class="job-meta-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                Remote – India (Flexible)
+                            </div>
+                            <div class="job-meta-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                                </svg>
+                                Full-time
+                            </div>
+                            <div class="job-meta-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                                </svg>
+                                3–5 years experience
+                            </div>
+                        </div>
+                    </div>
+                    <div class="job-badge">New</div>
+                </div>
+
+                <div class="job-content">
+                    <div class="job-description">
+                        <h3>About the Role</h3>
+                        <p>We're looking for a QA Engineer with a strong foundation in manual testing and hands-on experience in automation using modern tools like Cypress, Playwright, and Jest. You'll play a key role in improving product quality by building reliable automated test suites while continuing to ensure thorough manual validation where needed.</p>
+
+                        <h3>Responsibilities</h3>
+                        <ul>
+                            <li>Design, write, and maintain automated test scripts using Cypress / Playwright</li>
+                            <li>Contribute to unit/integration testing using Jest in collaboration with developers</li>
+                            <li>Perform manual exploratory and regression testing when required</li>
+                            <li>Develop and maintain test plans, test cases, and test strategies</li>
+                            <li>Identify, document, and track bugs with clear reproduction steps</li>
+                            <li>Work closely with developers to ensure issues are resolved quickly</li>
+                            <li>Integrate tests into CI/CD pipelines for continuous validation</li>
+                            <li>Improve test coverage, reliability, and execution speed</li>
+                            <li>Participate in code reviews for test automation</li>
+                            <li>Advocate for quality across the development lifecycle</li>
+                        </ul>
+
+                        <h3>Required Qualifications</h3>
+                        <ul>
+                            <li>3–5 years of experience in QA / Software Testing</li>
+                            <li>Hands-on experience with Cypress and/or Playwright</li>
+                            <li>Experience with Jest (unit/integration testing)</li>
+                            <li>Solid understanding of web application testing</li>
+                            <li>Experience with API testing (Postman or similar tools)</li>
+                            <li>Familiarity with JavaScript / TypeScript</li>
+                            <li>Strong understanding of test design techniques</li>
+                            <li>Experience working in Agile/Scrum environments</li>
+                        </ul>
+
+                        <h3>Nice to Have</h3>
+                        <ul>
+                            <li>Experience setting up automation frameworks from scratch</li>
+                            <li>Familiarity with CI/CD tools (GitHub Actions, Jenkins, etc.)</li>
+                            <li>Experience testing AI-driven or data-heavy applications</li>
+                            <li>Knowledge of performance or load testing tools</li>
+                            <li>Exposure to cloud environments (AWS / Azure / GCP)</li>
+                        </ul>
+
+                        <h3>What We're Looking For</h3>
+                        <ul>
+                            <li>Strong ownership mindset — cares about end-to-end quality</li>
+                            <li>Ability to balance manual and automation testing effectively</li>
+                            <li>Analytical thinker who can identify edge cases and risks</li>
+                            <li>Comfortable working in a fast-paced, evolving environment</li>
+                            <li>Good communication and collaboration skills</li>
+                        </ul>
+                    </div>
+
+                    <div class="job-sidebar">
+                        <div class="sidebar-section">
+                            <h4>Tools & Tech</h4>
+                            <ul>
+                                <li>Automation: Cypress, Playwright</li>
+                                <li>Testing: Jest, Postman</li>
+                                <li>Frontend: React / Next.js</li>
+                                <li>Backend: Node.js APIs</li>
+                                <li>CI/CD: GitHub Actions / Jenkins</li>
+                                <li>Cloud: AWS / Azure</li>
+                            </ul>
+                        </div>
+
+                        <div class="sidebar-section">
+                            <h4>Why Join Us</h4>
+                            <ul>
+                                <li>Shape QA and automation practices from the ground up</li>
+                                <li>Work on modern, AI-driven applications</li>
+                                <li>High ownership and impact</li>
+                                <li>Small, collaborative engineering team</li>
+                            </ul>
+                        </div>
+
+                        <a href="https://www.linkedin.com/jobs/view/4403333661/" target="_blank" class="apply-button">Apply on LinkedIn</a>
                         <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.7; text-align: center;">
                             Click to apply through LinkedIn for a streamlined application process
                         </p>
