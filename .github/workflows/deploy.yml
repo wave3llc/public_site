@@ -24,5 +24,10 @@ jobs:
           project_id: dulcet-answer-397916
 
       - name: Sync files to GCS bucket
+        # -d deletes bucket objects that aren't in this repo, EXCEPT paths matched by -x, which are
+        # neither copied nor deleted. So -x must cover:
+        #   newsletter/       published separately by wave3llc/thirdeye; never delete it
+        #   gha-creds-*.json  the auth step's service-account key file; never upload it
+        #   repo/tooling files (.git, .github, editor and package files)
         run: |
-          gsutil -m rsync -r -d -x '^(\\.git.*|\\.github.*|node_modules.*|\\.DS_Store|Thumbs.db|.*\\.log|.*\\.env.*|.*\\.idea.*|.*\\.gcloudignore|.*\\.gitignore|.*README.*|.*package.*|.*yarn.*|.*\\.iml)$' ./ gs://wave3_labs_static_website
+          gsutil -m rsync -r -d -x '^(newsletter/.*|gha-creds-.*\.json|\.git.*|\.github/.*|node_modules/.*|.*\.DS_Store|Thumbs\.db|.*\.log|.*\.env.*|\.idea/.*|.*\.iml|\.gcloudignore|.*README.*|.*package.*|.*yarn.*)$' ./ gs://wave3_labs_static_website
