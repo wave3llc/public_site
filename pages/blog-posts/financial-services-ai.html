@@ -542,6 +542,18 @@
             }
         }
     </style>
+    <style>
+        /* Between the phone menu (<=768px) and wide screens, give the nine menu items room. */
+        @media (min-width: 769px) and (max-width: 1100px) {
+            .nav-links { gap: 1.1rem; }
+            .nav-links a { font-size: 0.9rem; }
+            .logo, .logo span { white-space: nowrap; }
+        }
+        @media (min-width: 769px) and (max-width: 920px) {
+            .nav-links { gap: 0.7rem; }
+            .nav-links a { font-size: 0.82rem; }
+        }
+    </style>
 </head>
 <body>
     <nav class="nav-container">
@@ -563,6 +575,7 @@
                 <a href="../../index.html#industries">Industries</a>
                 <a href="../jobs.html">Jobs</a>
                 <a href="../blog.html">Blog</a>
+                <a href="/newsletter/">Newsletter</a>
                 <a href="../../index.html#contact">Contact</a>
             </div>
         </div>
@@ -737,6 +750,7 @@
                     <a href="../../index.html#industries">Industries</a>
                     <a href="../jobs.html">Jobs</a>
                     <a href="../blog.html">Blog</a>
+                    <a href="/newsletter/">Newsletter</a>
                     <a href="../../index.html#contact">Contact</a>
                 </div>
             </div>
