@@ -166,12 +166,13 @@
     
     <style>
         :root {
-            --primary: #6EC7F2;
-            --primary-dark: #4A9BC7;
+            --brand-accent: #6EC7F2;
+            --primary: #2D7DAE;
+            --primary-dark: #1F5C85;
             --accent: #FF6B6B;
-            --dark: #1A1A1A;
-            --light: #F8F9FA;
-            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            --dark: #F4F7FA;
+            --light: #1A1A1A;
+            --gradient: linear-gradient(135deg, var(--brand-accent) 0%, var(--primary) 100%);
         }
 
         * {
@@ -216,16 +217,17 @@
         }
 
         .faq-item {
-            background: rgba(255, 255, 255, 0.05);
+            background: #FFFFFF;
             padding: 2rem;
             border-radius: 20px;
-            transition: transform 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
         }
 
         .faq-item:hover {
             transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06), 0 16px 32px rgba(0,0,0,0.08);
         }
 
         .faq-item h3 {
@@ -249,14 +251,15 @@
         }
 
         .founder-card {
-            background: rgba(255, 255, 255, 0.05);
+            background: #FFFFFF;
             border-radius: 20px;
             padding: 3rem;
             display: grid;
             grid-template-columns: 300px 1fr;
             gap: 3rem;
             align-items: start;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
         }
 
         .founder-image {
@@ -323,9 +326,9 @@
             gap: 2.5rem;
             margin-bottom: 2rem;
             padding: 2rem;
-            background: rgba(255, 255, 255, 0.03);
+            background: var(--dark);
             border-radius: 15px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(0, 0, 0, 0.06);
         }
 
         .credential-item h4 {
@@ -392,10 +395,10 @@
             color: var(--light);
             text-decoration: none;
             padding: 0.75rem 1.5rem;
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(0, 0, 0, 0.1);
             border-radius: 25px;
             transition: all 0.3s ease;
-            background: rgba(255, 255, 255, 0.05);
+            background: var(--dark);
         }
 
         .social-link:hover {
@@ -411,16 +414,17 @@
 
         /* Card Styles */
         .solution-card, .service-card, .industry-card {
-            background: rgba(255, 255, 255, 0.05);
+            background: #FFFFFF;
             border-radius: 20px;
             padding: 2rem;
-            transition: transform 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
         }
 
         .solution-card:hover, .service-card:hover, .industry-card:hover {
             transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06), 0 16px 32px rgba(0,0,0,0.08);
         }
 
         /* Navigation Styles */
@@ -429,8 +433,9 @@
             top: 0;
             width: 100%;
             z-index: 1000;
-            background: #1A1A1A;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            background: #FFFFFF;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            border-bottom: 1px solid rgba(0,0,0,0.06);
             padding: 1rem 0;
         }
 
@@ -468,7 +473,7 @@
         .logo-text {
             font-size: 1.5rem;
             font-weight: 700;
-            color: #fff;
+            color: var(--light);
         }
 
         .nav-links {
@@ -477,14 +482,14 @@
         }
 
         .nav-links a {
-            color: #fff;
+            color: var(--light);
             text-decoration: none;
             font-weight: 500;
             transition: color 0.3s ease;
         }
 
         .nav-links a:hover {
-            color: #e8f5fa;
+            color: var(--primary);
         }
 
         .mobile-menu-btn {
@@ -498,7 +503,7 @@
         .mobile-menu-btn svg {
             width: 24px;
             height: 24px;
-            color: #fff;
+            color: var(--light);
         }
 
         @media (max-width: 768px) {
@@ -511,14 +516,14 @@
                 top: 60px;
                 left: 0;
                 right: 0;
-                background: rgba(26, 26, 26, 0.98);
+                background: #FFFFFF;
                 backdrop-filter: blur(10px);
                 padding: 1rem;
                 flex-direction: column;
                 align-items: center;
                 transform: translateY(-100%);
                 transition: all 0.3s ease;
-                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
                 z-index: 999;
                 opacity: 0;
                 visibility: hidden;
@@ -538,7 +543,7 @@
                 text-align: center;
                 font-size: 1.1rem;
                 color: var(--light);
-                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                border-bottom: 1px solid rgba(0, 0, 0, 0.08);
             }
 
             .nav-links a:last-child {
@@ -623,7 +628,7 @@
 
         .hero-tagline {
             font-size: 1.1rem;
-            color: var(--primary);
+            color: var(--brand-accent);
             opacity: 0.9;
             margin-bottom: 1.5rem;
             font-weight: 500;
@@ -645,7 +650,7 @@
 
         .hero-subtitle {
             font-size: 1.5rem;
-            color: var(--light);
+            color: #F8F9FA;
             opacity: 0.8;
             margin-bottom: 2rem;
             max-width: 600px;
@@ -707,6 +712,12 @@
             overflow: hidden;
         }
 
+        /* Hero keeps a dark background, so its outline button needs the lighter brand blue to stay visible */
+        .hero .consultation-button {
+            color: var(--brand-accent);
+            border-color: var(--brand-accent);
+        }
+
         .consultation-button::before {
             content: '';
             position: absolute;
@@ -727,6 +738,11 @@
             color: var(--dark);
             transform: translateY(-2px);
             box-shadow: 0 8px 25px rgba(110, 199, 242, 0.2);
+        }
+
+        .hero .consultation-button:hover {
+            background: var(--brand-accent);
+            color: #1A1A1A;
         }
 
         /* Enhanced Animated Background */
@@ -762,7 +778,7 @@
             position: absolute;
             width: 4px;
             height: 4px;
-            background: var(--primary);
+            background: var(--brand-accent);
             border-radius: 50%;
             animation: node-pulse 3s ease-in-out infinite;
         }
@@ -770,7 +786,7 @@
         .network-connection {
             position: absolute;
             height: 1px;
-            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            background: linear-gradient(90deg, transparent, var(--brand-accent), transparent);
             opacity: 0.3;
             animation: connection-flow 4s ease-in-out infinite;
         }
@@ -783,7 +799,7 @@
             50% {
                 transform: scale(1.5);
                 opacity: 1;
-                box-shadow: 0 0 10px var(--primary);
+                box-shadow: 0 0 10px var(--brand-accent);
             }
         }
 
@@ -822,16 +838,17 @@
         }
 
         .solution-card {
-            background: rgba(255, 255, 255, 0.05);
+            background: #FFFFFF;
             border-radius: 20px;
             padding: 2rem;
-            transition: transform 0.3s ease;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
         }
 
         .solution-card:hover {
             transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06), 0 16px 32px rgba(0,0,0,0.08);
         }
 
         .solution-icon {
@@ -915,7 +932,7 @@
             position: absolute;
             width: 3px;
             height: 3px;
-            background: var(--primary);
+            background: var(--brand-accent);
             border-radius: 50%;
             pointer-events: none;
         }
@@ -1123,17 +1140,18 @@
         }
 
         .testimonial-card {
-            background: rgba(255, 255, 255, 0.05);
+            background: #FFFFFF;
             border-radius: 20px;
             padding: 2rem;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
             transition: all 0.3s ease;
             position: relative;
         }
 
         .testimonial-card:hover {
             transform: translateY(-10px);
-            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06), 0 16px 32px rgba(0,0,0,0.08);
         }
 
         .testimonial-quote {
@@ -1217,11 +1235,11 @@
         }
 
         .contact-info, .contact-form {
-            background: rgba(255, 255, 255, 0.05);
+            background: #FFFFFF;
             border-radius: 20px;
             padding: 2rem;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(0,0,0,0.04);
         }
 
         .contact-info h3, .contact-form h2 {
@@ -1274,7 +1292,7 @@
             align-items: center;
             gap: 0.5rem;
             padding: 0.75rem 1rem;
-            background: rgba(255, 255, 255, 0.1);
+            background: var(--dark);
             border-radius: 8px;
             text-decoration: none;
             color: var(--light);
@@ -1282,7 +1300,7 @@
         }
 
         .social-link:hover {
-            background: rgba(255, 255, 255, 0.2);
+            background: #E8EEF3;
             transform: translateY(-2px);
         }
 
@@ -1314,17 +1332,17 @@
         }
 
         .form-input {
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: #F9FBFC;
+            border: 1px solid rgba(0, 0, 0, 0.12);
             color: var(--light);
         }
 
         .form-input::placeholder {
-            color: rgba(255, 255, 255, 0.6);
+            color: rgba(26, 26, 26, 0.45);
         }
 
         .form-input:focus {
-            background: rgba(255, 255, 255, 0.15);
+            background: #FFFFFF;
             border-color: var(--primary);
         }
 
@@ -1371,8 +1389,8 @@
 
         #mc_embed_signup input[type="text"],
         #mc_embed_signup input[type="email"] {
-            background: rgba(255, 255, 255, 0.1) !important;
-            border: 1px solid rgba(255, 255, 255, 0.2) !important;
+            background: #F9FBFC !important;
+            border: 1px solid rgba(0, 0, 0, 0.12) !important;
             color: var(--light) !important;
             padding: 12px !important;
             border-radius: 8px !important;
@@ -1382,12 +1400,12 @@
 
         #mc_embed_signup input[type="text"]::placeholder,
         #mc_embed_signup input[type="email"]::placeholder {
-            color: rgba(255, 255, 255, 0.6) !important;
+            color: rgba(26, 26, 26, 0.45) !important;
         }
 
         #mc_embed_signup input[type="text"]:focus,
         #mc_embed_signup input[type="email"]:focus {
-            background: rgba(255, 255, 255, 0.15) !important;
+            background: #FFFFFF !important;
             border-color: var(--primary) !important;
             outline: none !important;
         }
@@ -1503,7 +1521,7 @@
 
         /* Footer Styles */
         .footer {
-            background: rgba(255, 255, 255, 0.05);
+            background: #EEF2F6;
             padding: 4rem 0 2rem;
             margin-top: 4rem;
         }
@@ -1544,7 +1562,7 @@
         .footer-bottom {
             text-align: center;
             padding-top: 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
         }
 
         .footer-bottom p {
@@ -1559,8 +1577,8 @@
 
         /* Keep header background dark even when scrolled */
         .nav-container.scrolled {
-            background: #1A1A1A !important;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            background: #FFFFFF !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
         }
 
         .service-title {
@@ -2231,17 +2249,17 @@
                     <style type="text/css">
                           #mc_embed_signup{background:transparent !important; clear:left; font:14px Helvetica,Arial,sans-serif; width: 100% !important; max-width: 600px; margin: 0 auto;}
                           #mc_embed_signup .mc-field-group{clear:left; position:relative; width:96%; padding-bottom:10px; margin-bottom: 0 !important;}
-                          #mc_embed_signup .mc-field-group input{width:100% !important; padding:12px !important; margin:0 !important; border:1px solid rgba(255,255,255,0.2) !important; border-radius:8px !important; background:rgba(255,255,255,0.1) !important; color:#fff !important; font-size:16px !important;}
-                          #mc_embed_signup .mc-field-group input:focus{border-color:#6EC7F2 !important; background:rgba(255,255,255,0.15) !important; outline:none !important;}
-                          #mc_embed_signup .mc-field-group input::placeholder{color:rgba(255,255,255,0.6) !important;}
-                          #mc_embed_signup .mc-field-group label{display:block; margin-bottom:8px; color:#fff; font-weight:500;}
+                          #mc_embed_signup .mc-field-group input{width:100% !important; padding:12px !important; margin:0 !important; border:1px solid rgba(0,0,0,0.12) !important; border-radius:8px !important; background:#F9FBFC !important; color:#1A1A1A !important; font-size:16px !important;}
+                          #mc_embed_signup .mc-field-group input:focus{border-color:#2D7DAE !important; background:#FFFFFF !important; outline:none !important;}
+                          #mc_embed_signup .mc-field-group input::placeholder{color:rgba(26,26,26,0.45) !important;}
+                          #mc_embed_signup .mc-field-group label{display:block; margin-bottom:8px; color:#1A1A1A; font-weight:500;}
                           #mc_embed_signup .asterisk{color:#ff6b6b;}
                           #mc_embed_signup .button{background:linear-gradient(135deg, #6EC7F2, #4A90E2) !important; color:#1a1a1a !important; border:none !important; padding:12px 24px !important; border-radius:8px !important; font-weight:600 !important; font-size:16px !important; cursor:pointer !important; width:100% !important; margin-top:10px !important;}
                           #mc_embed_signup .button:hover{transform:translateY(-2px) !important; box-shadow:0 4px 12px rgba(110,199,242,0.3) !important;}
-                          #mc_embed_signup h2{color:#6EC7F2 !important; font-size:24px !important; margin-bottom:20px !important; text-align:left !important;}
+                          #mc_embed_signup h2{color:#2D7DAE !important; font-size:24px !important; margin-bottom:20px !important; text-align:left !important;}
                           #mc_embed_signup .optionalParent{margin-top:20px !important;}
                           #mc_embed_signup .refferal_badge{display:none !important;}
-                          #mc_embed_signup .response{color:#fff !important; padding:12px !important; border-radius:8px !important; margin:10px 0 !important; text-align:center !important;}
+                          #mc_embed_signup .response{color:#1A1A1A !important; padding:12px !important; border-radius:8px !important; margin:10px 0 !important; text-align:center !important;}
                           #mc_embed_signup #mce-error-response{background:rgba(255,0,0,0.1) !important; border:1px solid rgba(255,0,0,0.3) !important;}
                           #mc_embed_signup #mce-success-response{background:rgba(0,255,0,0.1) !important; border:1px solid rgba(0,255,0,0.3) !important;}
                   </style>
