@@ -29,5 +29,8 @@ jobs:
         #   newsletter/       published separately by wave3llc/thirdeye; never delete it
         #   gha-creds-*.json  the auth step's service-account key file; never upload it
         #   repo/tooling files (.git, .github, editor and package files)
+        #
+        # -h sets Cache-Control on every object this rsync uploads (new or changed), so content
+        # updates show up for visitors within 5 minutes instead of GCS's 1-hour default.
         run: |
-          gsutil -m rsync -r -d -x '^(newsletter/.*|gha-creds-.*\.json|\.git.*|\.github/.*|node_modules/.*|.*\.DS_Store|Thumbs\.db|.*\.log|.*\.env.*|\.idea/.*|.*\.iml|\.gcloudignore|.*README.*|.*package.*|.*yarn.*)$' ./ gs://wave3_labs_static_website
+          gsutil -m -h "Cache-Control:public, max-age=300" rsync -r -d -x '^(newsletter/.*|gha-creds-.*\.json|\.git.*|\.github/.*|node_modules/.*|.*\.DS_Store|Thumbs\.db|.*\.log|.*\.env.*|\.idea/.*|.*\.iml|\.gcloudignore|.*README.*|.*package.*|.*yarn.*)$' ./ gs://wave3_labs_static_website
