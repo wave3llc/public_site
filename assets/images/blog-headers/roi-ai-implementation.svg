@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-label="ROI of AI implementation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EC7F2"/>
+      <stop offset="100%" stop-color="#1F5C85"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#bg)"/>
+  <path d="M0,300 C100,270 200,330 300,300 C400,270 500,330 600,300 C700,270 800,300 800,300 L800,400 L0,400 Z" fill="rgba(255,255,255,0.07)"/>
+  <path d="M0,335 C120,312 220,355 340,330 C460,305 560,355 680,330 C740,318 800,330 800,330 L800,400 L0,400 Z" fill="rgba(255,255,255,0.10)"/>
+  <path d="M0,365 C140,350 260,378 400,362 C540,346 660,378 800,362 L800,400 L0,400 Z" fill="rgba(255,255,255,0.14)"/>
+  <g transform="translate(400,168) scale(4.6)" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <g transform="translate(-12,-12)"><line x1="3" y1="21" x2="21" y2="21"/><rect x="5" y="14" width="3.2" height="7"/><rect x="10.4" y="10" width="3.2" height="11"/><rect x="15.8" y="5" width="3.2" height="16"/><polyline points="5,9 11,4 15,7 21,2"/><polyline points="16,2 21,2 21,7"/></g>
+  </g>
+</svg>

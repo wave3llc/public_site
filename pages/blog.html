@@ -410,14 +410,30 @@
         }
 
         .featured-image {
-            background: linear-gradient(135deg, rgba(110,199,242,0.15) 0%, rgba(45,125,174,0.15) 100%);
             border-radius: 15px;
             height: 200px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            color: var(--primary);
+            overflow: hidden;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .blog-card-image {
+            height: 140px;
+            border-radius: 14px;
+            overflow: hidden;
+            margin-bottom: 1.25rem;
+        }
+
+        .blog-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
         }
 
         /* Newsletter Section */
@@ -714,7 +730,7 @@
                         </a>
                     </div>
                     <div class="featured-image">
-                        🤖
+                        <img src="../assets/images/blog-headers/ai-enterprise-trends-2026.svg" alt="" loading="lazy">
                     </div>
                 </div>
             </article>
@@ -722,6 +738,9 @@
             <!-- Blog Grid -->
             <div class="blog-grid">
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/ai-enterprise-trends-2025.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -746,6 +765,9 @@
                 </article>
 
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/healthcare-ai-document-processing.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -770,6 +792,9 @@
                 </article>
 
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/building-custom-llms-guide.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -794,6 +819,9 @@
                 </article>
 
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/financial-services-ai.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -818,6 +846,9 @@
                 </article>
 
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/roi-ai-implementation.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -842,6 +873,9 @@
                 </article>
 
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/intelligent-automation-beyond-rpa.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -866,6 +900,9 @@
                 </article>
 
                 <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="../assets/images/blog-headers/human-ai-collaboration.svg" alt="" loading="lazy">
+                    </div>
                     <div class="blog-meta">
                         <span class="blog-date">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
