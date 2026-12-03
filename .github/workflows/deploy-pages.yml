@@ -36,6 +36,7 @@ jobs:
           cp -r index.html assets pages _site/
           [ -f CNAME ] && cp CNAME _site/
           [ -f 404.html ] && cp 404.html _site/
+          [ -d newsletter ] && cp -r newsletter _site/
           touch _site/.nojekyll
 
       - name: Upload site as Pages artifact
