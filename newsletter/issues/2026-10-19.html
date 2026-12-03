@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>OpenAI pushes ChatGPT coding into COBOL and other rare languages</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="OpenAI says it is working to make ChatGPT better at low-resource programming languages, with new evaluations covering software engineering, SQLite and COBOL migration, while Anthropic is committing…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-10-19.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="OpenAI pushes ChatGPT coding into COBOL and other rare languages">
+<meta property="og:description" content="OpenAI says it is working to make ChatGPT better at low-resource programming languages, with new evaluations covering software engineering, SQLite and COBOL migration, while Anthropic is committing…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-10-19.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-10-19.png?v=ee997b95">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: OpenAI pushes ChatGPT coding into COBOL and other rare languages">
+<meta property="article:published_time" content="2026-10-19">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenAI pushes ChatGPT coding into COBOL and other rare languages">
+<meta name="twitter:description" content="OpenAI says it is working to make ChatGPT better at low-resource programming languages, with new evaluations covering software engineering, SQLite and COBOL migration, while Anthropic is committing…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-10-19.png?v=ee997b95">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Plus: Anthropic sets aside 5% of its shares for a Public Benefit Fund, and MiniMax launches M3.1 Flash.</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">AI news straight from the labs. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 1</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Monday, October 19, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> OpenAI says it is working to make ChatGPT better at low-resource programming languages, with new evaluations covering software engineering, SQLite and COBOL migration, while Anthropic is committing 5% of its shares to a new Public Benefit Fund. In China, the theme this week was fast, cheaper models: MiniMax launched M3.1 Flash for agentic and coding work, and DeepSeek released V4.1-Flash-1017 with open weights.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 19</div>
+      <a href="https://openai.com/index/low-resource-programming-languages" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">OpenAI targets ChatGPT coding gains in low-resource programming languages</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">O</span>penAI says it is working to improve ChatGPT&#39;s performance in low-resource programming languages. The announcement introduces new evaluations covering software engineering, SQLite, and COBOL migration.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">OpenAI is focusing on improving ChatGPT in low-resource programming languages.</li><li style="margin:0 0 3px;">New evaluations cover software engineering, SQLite, and COBOL migration.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams maintaining legacy or less common codebases, such as COBOL systems, may see OpenAI measure and improve ChatGPT&#39;s coding support in those languages, though the announcement excerpt gives no results or availability details.</p>
+      <a href="https://openai.com/index/low-resource-programming-languages" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">United States</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 18</div>
+<a href="https://www.anthropic.com/news/public-benefit-fund" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic commits 5% of its shares to a new Public Benefit Fund, with more tied to valuation growth</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic is creating the Anthropic Public Benefit Fund, a wholly-owned LLC that, subject to stockholder approval, will receive 5% of the company&#39;s shares, with an additional 2% possible at the board&#39;s discretion for each 50% rise in company value above a baseline. The Fund is meant to allow giving outside the company&#39;s core operations, such as large donations to nonprofits or direct distributions to specific populations, with labor market impacts of AI cited as one focus. Anthropic says details on governance and the valuation milestones will follow in the coming months.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Subject to stockholder approval, 5% of shares will be committed now, plus 2% at board discretion per 50% increase in company value above a baseline.</li><li style="margin:0 0 3px;">The Fund is structured as a wholly-owned LLC, and its Anthropic equity will not be used for lobbying or political giving.</li><li style="margin:0 0 3px;">Combined with prior co-founder and employee pledges, about 20% of Anthropic shares will be dedicated to the public good.</li><li style="margin:0 0 3px;">Anthropic has already committed $200 million to studying and addressing AI&#39;s labor market impacts.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> A material and growing slice of a leading AI lab&#39;s equity is being set aside for public-benefit spending, including potential support for workers affected by AI, and is barred from use in lobbying or political giving.</p>
+<a href="https://www.anthropic.com/news/public-benefit-fund" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">China</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">MiniMax &nbsp;·&nbsp; China &nbsp;·&nbsp; Oct 19</div>
+<a href="https://www.minimax.io/blog/minimax-m31f" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">MiniMax releases M3.1 Flash, citing faster inference and 70% lower agentic task costs</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">MiniMax has launched M3.1 Flash, a model aimed at agentic tasks, coding, computer use and cybersecurity; an early version ran anonymously as &#34;Space Bunny.&#34; The company reports benchmark results including 73.7% on DeepSWE v1.1 and 82% on CyberGym, and says more aggressive sparsity makes online inference nearly three times faster. It is available now via the MiniMax API, M Plan and MiniMax Code, with weights and a Pro model to follow later.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Pricing is $0.15 per 1M input tokens, $0.60 per 1M output tokens and $0.015 per 1M cached input tokens.</li><li style="margin:0 0 3px;">Scores 73.7% on DeepSWE v1.1 and 82% on CyberGym.</li><li style="margin:0 0 3px;">Scores 61.7 on OSWorld V2 and 29.6 on Agents&#39; Last Exam, ranking first among Chinese models on both, per MiniMax.</li><li style="margin:0 0 3px;">Available now through MiniMax API, M Plan and MiniMax Code; weights to be released later.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams running agent or coding workloads get a low-priced option at $0.15/$0.60 per 1M input/output tokens that MiniMax says cuts agentic usage costs by 70% versus its predecessor, with open weights promised later.</p>
+<a href="https://www.minimax.io/blog/minimax-m31f" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the MiniMax post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">DeepSeek &nbsp;·&nbsp; China &nbsp;·&nbsp; Oct 17</div>
+<a href="https://api-docs.deepseek.com/news/news261017" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">DeepSeek releases V4.1-Flash-1017 with open weights and opens Search &amp; Fetch APIs to all users</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">DeepSeek has released DeepSeek-V4.1-Flash-1017, an updated model it says scores higher on benchmarks, completes tasks faster and produces shorter outputs than the previous version. It is available on DeepSeek&#39;s website, app and API, with weights published on Hugging Face and ModelScope. DeepSeek also opened its Search &amp; Fetch APIs to everyone at a per-call price.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">DeepSeek says the new model improves benchmark scores, speed and output length over the previous version.</li><li style="margin:0 0 3px;">Search &amp; Fetch APIs cost $0.75 per 1,000 calls for each endpoint.</li><li style="margin:0 0 3px;">Search &amp; Fetch calls via server-side tools in DeepSeek Harness, Claude Code and Codex are free for DeepSeek API users until billing begins Oct 31, 2026.</li><li style="margin:0 0 3px;">The model was trained with reinforcement learning using self-feedback to improve end-to-end project development.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams using DeepSeek for coding agents can switch to an open-weight model the company says is both cheaper to run and stronger, and can now add web search and fetch at a published per-call rate, with server-side tool calls in some agent tools free until Oct 31, 2026.</p>
+<a href="https://api-docs.deepseek.com/news/news261017" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the DeepSeek post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+
+  <!-- In Brief -->
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>

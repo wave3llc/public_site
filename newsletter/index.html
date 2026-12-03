@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Third Eye by Wave3 Labs: AI tools and how companies use them</title>
+<meta name="description" content="What&#39;s new in AI and how leading companies are using it. Twice a week, in five minutes.">
+<meta property="og:title" content="Third Eye by Wave3 Labs">
+<meta property="og:description" content="What&#39;s new in AI and how leading companies are using it. Twice a week, in five minutes.">
+<meta property="og:image" content="https://wave-3.co/newsletter/assets/signup-card.png">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye by Wave3 Labs: what's new in AI and how leading companies use it">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wave-3.co/newsletter/">
+<meta property="og:site_name" content="Wave3 Labs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/assets/signup-card.png">
+<link rel="canonical" href="https://wave-3.co/newsletter/">
+<link rel="icon" href="assets/wave3-favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  /* Mirrors wave-3.co: dark canvas, sky-blue primary, Lato. */
+  :root { --primary:#6EC7F2; --primary-dark:#4A9BC7; --dark:#1A1A1A; --fg:#F3F4F6; --muted:#9CA3AF;
+          --line:rgba(255,255,255,.1); --panel:rgba(255,255,255,.04); --field:rgba(255,255,255,.06);
+          --gradient:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%); }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--dark); color:var(--fg); font:16px/1.6 'Lato',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;
+         background-image:radial-gradient(ellipse 80% 50% at 50% -10%, rgba(110,199,242,.14), transparent); background-repeat:no-repeat; }
+  a { color:var(--primary); }
+  header { max-width:960px; margin:0 auto; padding:18px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; color:var(--fg); text-decoration:none; font-weight:700; }
+  .brand img { width:40px; height:auto; background:#fff; border-radius:8px; padding:3px; }
+  .consult { color:var(--primary); border:1px solid var(--primary); border-radius:999px; padding:8px 16px; font-size:14px; font-weight:700; text-decoration:none; white-space:nowrap; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 16px 72px; }
+  .eyebrow { font-size:12px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; color:var(--primary); margin:0 0 14px; }
+  h1 { font-weight:900; font-size:clamp(40px,8vw,64px); line-height:1.02; margin:0; letter-spacing:-.02em;
+       background:var(--gradient); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .tag { font-size:19px; color:#D1D5DB; margin:16px 0 8px; max-width:34em; }
+  .labs { font-size:14px; color:var(--muted); margin:0 0 30px; }
+  form { display:grid; gap:12px; grid-template-columns:1fr 1fr; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  form .full { grid-column:1 / -1; }
+  @media (max-width:560px) { form { grid-template-columns:1fr; } header .consult { display:none; } }
+  label { font-size:13px; color:var(--muted); display:grid; gap:5px; }
+  input, select { font:inherit; color:var(--fg); background:var(--field); border:1px solid var(--line); border-radius:8px; padding:11px 12px; width:100%; }
+  select option { color:#111; }
+  input:focus, select:focus { outline:2px solid var(--primary); outline-offset:1px; }
+  button { font:inherit; font-weight:700; font-size:16px; color:var(--dark); background:var(--gradient); border:0; border-radius:999px; padding:14px 18px; cursor:pointer; }
+  button:hover { filter:brightness(1.08); }
+  fieldset:disabled input, fieldset:disabled select, fieldset:disabled button { opacity:.55; cursor:not-allowed; }
+  fieldset:disabled button:hover { filter:none; }
+  .fine { font-size:12px; color:var(--muted); text-align:center; }
+  h2 { font-size:12px; font-weight:900; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin:60px 0 6px; }
+  ul.issues { list-style:none; padding:0; margin:0; }
+  ul.issues li { border-top:1px solid var(--line); padding:15px 0; }
+  ul.issues a { color:var(--fg); text-decoration:none; font-weight:700; }
+  ul.issues a:hover { color:var(--primary); }
+  .date { font-size:13px; color:var(--muted); }
+  footer { border-top:1px solid var(--line); color:var(--muted); font-size:13px; text-align:center; padding:24px 16px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://wave-3.co"><img src="assets/wave3-logo-96.png" alt="">Wave3 Labs</a>
+  <a class="consult" href="https://calendly.com/prashanth-wave-3/30min" target="_blank" rel="noopener">Book a free AI consultation</a>
+</header>
+<div class="wrap">
+  <p class="eyebrow">Free newsletter · twice a week</p>
+  <h1>Third Eye</h1>
+  <p class="tag">What&#39;s new in AI and how leading companies are using it. Twice a week, in five minutes. Written for business leaders: the AI tools worth knowing about and how companies are putting them to work, from official sources at OpenAI, Anthropic, Google, Microsoft, Salesforce and 37 more. Every story links to its source.</p>
+  <p class="labs">US · Canada · Europe · China · Asia-Pacific · Middle East &nbsp;·&nbsp; Plain English &nbsp;·&nbsp; Official sources only &nbsp;·&nbsp; Curated by Wave3 Labs</p>
+  <form method="post" action="https://vaastro.us14.list-manage.com/subscribe/post?u=c1e948c83260873deed4e489e&amp;id=9aadb8686e&amp;f_id=0044bce5f0" target="_blank" rel="noopener">
+    <fieldset style="display:contents;border:0;margin:0;padding:0">
+    <label class="full">Work email<input type="email" name="EMAIL" required autocomplete="email" placeholder="you@company.com"></label>
+    <label>Full name<input type="text" name="MMERGE7" autocomplete="name" placeholder="Jane Smith"></label>
+    <label>Company<input type="text" name="COMPANY" autocomplete="organization" placeholder="Acme Inc."></label>
+    <input type="hidden" name="tags" value="40204566,40201248">
+    <div style="position:absolute;left:-5000px" aria-hidden="true"><input type="text" name="b_c1e948c83260873deed4e489e_9aadb8686e" tabindex="-1" value=""></div>
+    <label class="full" style="grid-template-columns:auto 1fr;align-items:start;gap:8px;font-size:13px">
+      <input type="checkbox" required style="width:auto;margin-top:4px"> I agree to receive the Third Eye newsletter and occasional updates from Wave3 Labs. Unsubscribe any time.
+    </label>
+    <button class="full" type="submit">Subscribe free</button>
+    </fieldset>
+    <div class="fine full">Free. Twice a week. We never sell your data.</div>
+  </form>
+
+  <h2>Archive</h2>
+  <ul class="issues">
+    <li><a href="issues/2026-11-30.html">NVIDIA open-sources datasets and recipe for Nemotron 3.5 Parse</a><div class="date">2026-11-30 · 14 stories</div></li>
+    <li><a href="issues/2026-11-23.html">OpenAI proposes perplexity as a shared industry safety metric</a><div class="date">2026-11-23 · 12 stories</div></li>
+    <li><a href="issues/2026-11-19.html">Anthropic prices IPO at $83 a share, set to list on Nasdaq as ANT</a><div class="date">2026-11-19 · 12 stories</div></li>
+    <li><a href="issues/2026-11-16.html">Google DeepMind releases Gemini 4 Hydrogen for fast, low-cost coding</a><div class="date">2026-11-16 · 24 stories</div></li>
+    <li><a href="issues/2026-11-09.html">OpenAI unveils GPT-6 Cyber for finding and fixing vulnerabilities</a><div class="date">2026-11-09 · 12 stories</div></li>
+    <li><a href="issues/2026-11-05.html">Gradium&#39;s Phonon brings on-device text-to-speech to Hugging Face</a><div class="date">2026-11-05 · 12 stories</div></li>
+    <li><a href="issues/2026-11-02.html">Microsoft open-sources Mage-VL-Cowork, a 4B computer-use agent</a><div class="date">2026-11-02 · 12 stories</div></li>
+    <li><a href="issues/2026-10-29.html">Google DeepMind unveils Gemini 4 Carbon for cyber defenders first</a><div class="date">2026-10-29 · 12 stories</div></li>
+    <li><a href="issues/2026-10-26.html">Anthropic files for IPO, plans Nasdaq listing under &#34;ANT&#34;</a><div class="date">2026-10-26 · 8 stories</div></li>
+    <li><a href="issues/2026-10-22.html">Microsoft researcher and collaborator prove the KLS conjecture with AI</a><div class="date">2026-10-22 · 10 stories</div></li>
+    <li><a href="issues/2026-10-20.html">Claude designs 17 lab-validated protein binders</a><div class="date">2026-10-20 · 5 stories</div></li>
+    <li><a href="issues/2026-10-19.html">OpenAI pushes ChatGPT coding into COBOL and other rare languages</a><div class="date">2026-10-19 · 4 stories</div></li>
+  </ul>
+</div>
+<footer>Third Eye is published by <a href="https://wave-3.co">Wave3 Labs</a>.</footer>
+</body>
+</html>

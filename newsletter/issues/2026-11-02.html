@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>Microsoft open-sources Mage-VL-Cowork, a 4B computer-use agent</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="Microsoft leads this issue with Mage-VL-Cowork, an Apache-2.0 model with 4B parameters that switches between GUI clicks and terminal commands on its own. OpenAI also made two policy moves this week,…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-11-02.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="Microsoft open-sources Mage-VL-Cowork, a 4B computer-use agent">
+<meta property="og:description" content="Microsoft leads this issue with Mage-VL-Cowork, an Apache-2.0 model with 4B parameters that switches between GUI clicks and terminal commands on its own. OpenAI also made two policy moves this week,…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-11-02.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-11-02.png?v=550f97c0">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: Microsoft open-sources Mage-VL-Cowork, a 4B computer-use agent">
+<meta property="article:published_time" content="2026-11-02">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Microsoft open-sources Mage-VL-Cowork, a 4B computer-use agent">
+<meta name="twitter:description" content="Microsoft leads this issue with Mage-VL-Cowork, an Apache-2.0 model with 4B parameters that switches between GUI clicks and terminal commands on its own. OpenAI also made two policy moves this week,…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-11-02.png?v=550f97c0">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Plus: OpenAI will honor a robots.txt AI-training signal and expands ChatGPT violence-prevention safeguards</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">AI news straight from the labs. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 6</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Monday, November 2, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> Microsoft leads this issue with Mage-VL-Cowork, an Apache-2.0 model with 4B parameters that switches between GUI clicks and terminal commands on its own. OpenAI also made two policy moves this week, on website training opt-outs and on ChatGPT safety. Openness runs across labs and regions: Hugging Face launched Project ProtoStar, Mistral released open weights for its 1-trillion-parameter Mistral Large 4, and Cohere raised its Canadian investment plan and closed the first tranche of a Series E targeting up to CAD $7 billion.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; Microsoft &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 30</div>
+      <a href="https://huggingface.co/microsoft/Mage-VL-Cowork" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">Microsoft releases Mage-VL-Cowork, a 4B open model for computer use that switches between GUI clicks and terminal commands</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">M</span>icrosoft&#39;s Mage team published Mage-VL-Cowork on Hugging Face under Apache-2.0. The 4B vision-language agent combines screenshot-based GUI control with shell and Python execution in one policy, picking a channel turn by turn without an external orchestrator. Microsoft reports 66.0% on OSWorld-Verified under a 50-step budget and says this is the best result among 4B models.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Scores 66.0% on OSWorld-Verified with a 50-step budget, reported as the top result among 4B models.</li><li style="margin:0 0 3px;">Online reinforcement learning added 10.16 points over the supervised stage and cut model calls and output tokens.</li><li style="margin:0 0 3px;">The model has 4B parameters, a 32,768-token working context, and an Apache-2.0 license.</li><li style="margin:0 0 3px;">Microsoft&#39;s task-synthesis pipeline cut data generation cost per task from $0.906 to $0.158.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building desktop automation get a small, permissively licensed agent that can edit files directly through code rather than through slow mouse-driven workflows, though Microsoft says it should only run in isolated sandboxes.</p>
+      <a href="https://huggingface.co/microsoft/Mage-VL-Cowork" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Microsoft post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">United States</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 30</div>
+<a href="https://openai.com/index/helping-websites-express-ai-training-preferences" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI to honor shared robots.txt signal for AI training preferences</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI says it will honor a shared robots.txt signal that lets website operators state their AI training preferences. The signal is meant to communicate those preferences to participating providers. The source does not give further details such as timing or the signal&#39;s specific syntax.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">OpenAI will honor a shared robots.txt signal for AI training preferences.</li><li style="margin:0 0 3px;">The signal is intended to work across participating providers, not only OpenAI.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If you run a website, you may be able to use a robots.txt signal to tell OpenAI and other participating providers whether your content can be used for AI training.</p>
+<a href="https://openai.com/index/helping-websites-express-ai-training-preferences" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 30</div>
+<a href="https://openai.com/index/community-safety-report-and-new-protections-for-teens" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI expands violence-prevention safeguards in ChatGPT and commits to public safety reporting</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI says it is strengthening how ChatGPT handles violence prevention. The changes include expanded safeguards, interventions that happen earlier, and a new commitment to publish safety reporting. The announcement is titled as covering a community safety report and new protections for teens, though the provided excerpt gives no further detail on either.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">OpenAI is strengthening violence prevention in ChatGPT.</li><li style="margin:0 0 3px;">The update includes expanded safeguards and earlier interventions.</li><li style="margin:0 0 3px;">OpenAI is making a new commitment to public safety reporting.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Businesses that deploy or allow ChatGPT may see stricter handling of violence-related conversations and can expect public safety reports to consult when assessing the tool&#39;s risk.</p>
+<a href="https://openai.com/index/community-safety-report-and-new-protections-for-teens" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 30</div>
+<a href="https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google DeepMind expands PlanAssist planning tool to 12 more English councils</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind&#39;s PlanAssist, a Gemini-based tool that validates householder planning applications, checks them against constraints and policies, and drafts cited reports for officer review, is entering a 12-month Beta phase on live applications. Pilots in Barnet, Camden, and Dorset cut average officer assessment time on householder tasks by 58%, and 12 more councils will join in three cohorts. Planning officers keep the final say on every application.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">In pilots, average officer time on householder assessment tasks fell by 58%.</li><li style="margin:0 0 3px;">More than 70% of tool-generated reports were approved by officers without edits.</li><li style="margin:0 0 3px;">The Beta phase adds 12 councils in three cohorts, for 15 in total.</li><li style="margin:0 0 3px;">Subject to successful testing, the government plans to offer the tool to all councils in England in 2027.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> The rollout is limited to England, but it is a concrete government-backed example of AI handling routine document validation, policy checks, and report drafting with mandatory human sign-off, a pattern relevant to any business running high-volume permitting or compliance reviews.</p>
+<a href="https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Microsoft &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 30</div>
+<a href="https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Microsoft details synthetic enterprise data platform for evaluating Copilot</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Microsoft Research described its Industry Evaluation Data Generation Platform, which builds fully synthetic enterprise workspaces grounded in public sources like O*NET data, job postings, and SEC filings to test Copilot without using customer data. The system includes environments for pharmaceutical, capital markets, and IT/software organizations, a six-stage automated query generation pipeline, and a quality framework. Microsoft says it is now the first standardized evaluation baseline for Copilot and is shared internally across teams.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Microsoft built three synthetic industry environments: pharmaceutical, capital markets, and IT/software.</li><li style="margin:0 0 3px;">Composite quality scores improved 39% over Microsoft&#39;s initial generation approach, with some environments scoring above 0.9 out of 1.0.</li><li style="margin:0 0 3px;">Microsoft estimates automation saves about $100,000 per evaluation dataset and $300,000 in total project savings.</li><li style="margin:0 0 3px;">No real customer data is used at any stage of the pipeline.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> This is an internal Microsoft testing method rather than a product, but it shows Copilot is now evaluated against industry-specific, time-evolving workflows without using customer data, which may inform how businesses assess Copilot in pharma, finance, or software settings.</p>
+<a href="https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Microsoft post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 30</div>
+<a href="https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">SETI Institute and Breakthrough Listen deploy NVIDIA-based AI agents at the Allen Telescope Array</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Breakthrough Listen and the SETI Institute have added agentic AI to the Allen Telescope Array in Northern California, letting agents steer the telescope, clean incoming data and run AI models from a single natural-language request. The stack uses NVIDIA Holoscan, a library called DAQIRI, the SETI Institute&#39;s CyberEther signal-processing framework and an orchestrator called Nexus, running on RTX PRO 6000 Blackwell GPUs on premises. The team reports the first real-time AI detection of a pulsar and is evaluating open models including NVIDIA Nemotron.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The system handles 2.4 terabits per second of sensor data on NVIDIA RTX PRO 6000 Blackwell GPUs, with inference on premises.</li><li style="margin:0 0 3px;">Agents can steer the instrument, enhance and correct data, and apply AI models from one natural-language request.</li><li style="margin:0 0 3px;">The pipeline achieved the first real-time AI detection of a pulsar, in the Crab Nebula.</li><li style="margin:0 0 3px;">The team is evaluating open models including NVIDIA Nemotron for cases where data locality and turnaround matter most.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> It shows a working pattern for putting AI agents directly on high-volume sensor streams with on-premises GPU inference, which is relevant to any business processing large real-time instrument or sensor data.</p>
+<a href="https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Amazon &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 29</div>
+<a href="https://www.amazon.science/blog/speeding-up-language-models-for-travel-applications" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Amazon and Booking.com combine distillation and Medusa to run travel LLMs 10-20x faster</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Amazon researchers, working with Booking.com, paired knowledge distillation with the Medusa parallel-decoding framework to shrink and speed up LLMs behind three travel features: an AI Trip Planner, Smart Filters, and accommodation description generation. A 1.1-billion-parameter TinyLlama student, trained on data labeled by a 70-billion-parameter Llama-3.1 teacher and fitted with Medusa heads, matched the teacher&#39;s quality while running much faster. The work received the Industry Track best-paper award at ACL.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The final distilled model with Medusa-2 matched the 70B teacher&#39;s quality while running 10 to 20 times as fast, depending on use case.</li><li style="margin:0 0 3px;">Knowledge distillation closed more than 90% of the quality gap between the 1.1B student and the 70B teacher.</li><li style="margin:0 0 3px;">Smart Filters responses became 15 times as fast for 99 percent of queries.</li><li style="margin:0 0 3px;">AI-generated accommodation descriptions earned 1.4% more &#39;helpful&#39; ratings at under one-third the cost of GPT-4.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For teams running high-volume or latency-sensitive LLM features, this shows a small fine-tuned model with distillation and multi-token decoding can stand in for a much larger model at lower cost and real-time speed.</p>
+<a href="https://www.amazon.science/blog/speeding-up-language-models-for-travel-applications" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Amazon post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">IBM (Granite) &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 29</div>
+<a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">IBM ships Granite Switch 4.1.1 patch with updated speech and decision adapters</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">IBM released Granite Switch 4.1.1, a backwards-compatible patch to Granite Switch 4.1 that requires no migration. The update includes a new Granite Speech ASR model supporting 10 languages with built-in punctuation and capitalization, plus an updated Decision adapter; the base model was not retrained. IBM says it is developing tutorials and an Adapter SDK so outside developers can build and version their own adapters.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The release is fully backwards compatible with Granite Switch 4.1 and requires no migration.</li><li style="margin:0 0 3px;">The updated Granite Speech ASR model handles speech-to-text in 10 languages with native punctuation and capitalization.</li><li style="margin:0 0 3px;">The updated Decision adapter shows improved performance on the Jev Decision Index test set.</li><li style="margin:0 0 3px;">Only the new ASR model and Decision adapter were trained; the base model was unchanged.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams running Granite Switch 4.1 can pick up the improved speech and decision components without a migration, and IBM&#39;s planned Adapter SDK points to updating model capabilities by swapping adapters rather than replacing the base model.</p>
+<a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the IBM (Granite) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Hugging Face &nbsp;·&nbsp; US &nbsp;·&nbsp; Oct 29</div>
+<a href="https://huggingface.co/blog/announcing-project-protostar" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Hugging Face and university partners launch Project ProtoStar to make publicly funded research AI-ready</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Hugging Face announced Project ProtoStar, an initiative with universities, the Astera Institute and the open science community to release publicly funded datasets, models and code in machine-actionable formats on open infrastructure. Participating organizations sign a memorandum of understanding, and the initiative will run a series of open challenges, starting with a Carnegie Mellon climate forecasting challenge on November 2.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Founding university partners are Carnegie Mellon, Purdue, Georgia Tech, Arizona State and George Washington University, with Hugging Face as infrastructure partner.</li><li style="margin:0 0 3px;">The first challenge, hosted by CMU, runs November 2–13, 2026 and uses historical weather data from 210 U.S. cities.</li><li style="margin:0 0 3px;">Challenge teams use records through 2018 to predict 2019–2026 conditions; final results come in early 2027.</li><li style="margin:0 0 3px;">Hugging Face hosts more than 17,000 public datasets across core scientific domains.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that rely on public scientific data may find more federally funded datasets and models published in documented, reusable form on Hugging Face, and can enter open challenges that test AI against real research data.</p>
+<a href="https://huggingface.co/blog/announcing-project-protostar" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Hugging Face post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Canada</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Cohere &nbsp;·&nbsp; Canada &nbsp;·&nbsp; Oct 30</div>
+<a href="https://cohere.com/blog/cohere-canada-commitment" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Cohere expands Canada commitment to more than C$4 billion and 1,500+ jobs through 2031</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Cohere updated its multi-year Canadian investment plan, begun in 2024, saying it now expects to invest more than C$4 billion in R&amp;D and AI infrastructure and add more than 1,500 Canada-based roles by 2031. The plan also includes paid student roles, university and research partnerships, and builds on a GPU cloud deal with Bell AI Fabric to run Cohere models on Canadian infrastructure.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Cohere expects to invest more than C$4 billion in R&amp;D and AI infrastructure in Canada between 2024 and 2031.</li><li style="margin:0 0 3px;">Its Canadian workforce is expected to grow by more than 1,500 roles by 2031, about 1,000 of them technical.</li><li style="margin:0 0 3px;">Cohere plans more than 250 paid student roles by 2029.</li><li style="margin:0 0 3px;">A C$309 million GPU cloud partnership with Bell AI Fabric lets Cohere models run on Canadian infrastructure.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For US businesses using or evaluating Cohere, the announcement signals continued investment in the company&#39;s R&amp;D and in Canadian-hosted infrastructure for its models, which may matter for teams with data-residency or vendor-stability requirements.</p>
+<a href="https://cohere.com/blog/cohere-canada-commitment" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Cohere post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Cohere &nbsp;·&nbsp; Canada &nbsp;·&nbsp; Oct 29</div>
+<a href="https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Cohere closes first tranche of Series E targeting up to CAD $7 billion, led by Schwarz Group</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Cohere announced the initial close of a Series E round targeting up to CAD $7 billion, led by Schwarz Group with participation from investors including NVIDIA and the Government of Canada. The company says it will use the funds to build frontier models, expand its customer-controlled North platform, and launch Cohere Cyber through its planned acquisition of AISLE. Over the next twelve months it plans to complete its combination with Aleph Alpha, release next-generation models, and begin frontier-scale training with allied partners.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The Series E targets up to CAD $7 billion and is led by Schwarz Group, with NVIDIA and the Government of Canada among participants.</li><li style="margin:0 0 3px;">Cohere says it is the largest funding round ever raised by a private Canadian company.</li><li style="margin:0 0 3px;">AISLE, to become Cohere Cyber, identified more than 500 CVEs in its first year and found 18 of 24 vulnerabilities fixed in curl&#39;s October release.</li><li style="margin:0 0 3px;">North, Cohere&#39;s agentic platform, runs in customer-controlled environments and is model-agnostic.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> US organizations evaluating AI vendors may gain another option for models and security tools that run inside their own cloud, data center, or air-gapped environment rather than through an external provider&#39;s API.</p>
+<a href="https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Cohere post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Europe</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Mistral AI &nbsp;·&nbsp; France &nbsp;·&nbsp; Oct 29</div>
+<a href="https://mistral.ai/news/mistral-large-4-oss" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Mistral releases open weights for Mistral Large 4, a 1-trillion-parameter multimodal model</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Mistral AI has released the weights of an improved Mistral Large 4 (Le Chonk), its 1-trillion-parameter, natively multimodal model that entered public preview earlier this month. Additional reinforcement learning since the preview targeted coding and defensive cybersecurity, and the model now offers low, medium and high reasoning modes. It is available via Mistral&#39;s API and Studio, OpenRouter, Microsoft Foundry, NVIDIA endpoints, and as downloadable weights on Hugging Face under a modified MIT license.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">API pricing is $0.70 per million input tokens, $0.07 per million cached input tokens and $2.10 per million output tokens.</li><li style="margin:0 0 3px;">On the Artificial Analysis Coding Agent Index it scores 48%, roughly tied with GLM-5.3 while using fewer tokens per task.</li><li style="margin:0 0 3px;">The license allows free use, modification and commercialization, except that model-as-a-service providers need a separate commercial license.</li><li style="margin:0 0 3px;">It scores 51% on the Artificial Analysis Cyber Index, and Mistral reports a 96.6% average refusal rate on malicious cyber requests.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> US businesses can now self-host or fine-tune a large open-weight model for coding and security work at no license cost, unless they resell it as a model-as-a-service, in which case they need a separate commercial license from Mistral.</p>
+<a href="https://mistral.ai/news/mistral-large-4-oss" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Mistral AI post &rarr;</a></div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">OpenAI</strong>
+        &mdash; OpenAI publishes an updated Model Spec setting out five core values for guiding model behavior and judgment. <a href="https://openai.com/index/updated-model-spec" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Microsoft</strong>
+        &mdash; Podcast roundup covering ForkPilot, CABRA, TeleTune, Copilot usage analysis, Shiksha Copilot, weather forecasting and BioEmu2. <a href="https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Upstage</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(South Korea)</span>
+        &mdash; Upstage blog argues ontologies should be built incrementally from document workflows, promoting its Studio product. <a href="https://www.upstage.ai/blog/en/build-ontology-for-ai-agents-from-workflows" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>

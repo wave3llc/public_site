@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>Google DeepMind releases Gemini 4 Hydrogen for fast, low-cost coding</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="Google dominated this week, shipping Gemini 4 Hydrogen and Gemini 4 Carbon, putting Hydrogen into Search, and opening new multi-agent tools in Antigravity, while OpenAI described GPT-6 Astra&#39;s role…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-11-16.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="Google DeepMind releases Gemini 4 Hydrogen for fast, low-cost coding">
+<meta property="og:description" content="Google dominated this week, shipping Gemini 4 Hydrogen and Gemini 4 Carbon, putting Hydrogen into Search, and opening new multi-agent tools in Antigravity, while OpenAI described GPT-6 Astra&#39;s role…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-11-16.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-11-16.png?v=f67acae9">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: Google DeepMind releases Gemini 4 Hydrogen for fast, low-cost coding">
+<meta property="article:published_time" content="2026-11-16">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Google DeepMind releases Gemini 4 Hydrogen for fast, low-cost coding">
+<meta name="twitter:description" content="Google dominated this week, shipping Gemini 4 Hydrogen and Gemini 4 Carbon, putting Hydrogen into Search, and opening new multi-agent tools in Antigravity, while OpenAI described GPT-6 Astra&#39;s role…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-11-16.png?v=f67acae9">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Plus: Gemini 4 Carbon, Google&#39;s strongest model, and OpenAI&#39;s GPT-6 Astra helps on a Standard Model proof.</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">AI news straight from the labs. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 10</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Monday, November 16, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> Google dominated this week, shipping Gemini 4 Hydrogen and Gemini 4 Carbon, putting Hydrogen into Search, and opening new multi-agent tools in Antigravity, while OpenAI described GPT-6 Astra&#39;s role in a particle physics proof and Anthropic launched the roadshow for its proposed Nasdaq IPO. A common thread across labs was making AI more dependable for real work, from IBM&#39;s prompt-injection defenses and Ai2&#39;s benchmark on catching flawed assumptions to Meta&#39;s and Google&#39;s new scoring-style decision models. Outside the US, Cohere closed its AISLE acquisition to form Cohere Cyber, DeepSeek and MiniMax expanded developer offerings, and Sakana AI released a Japanese financial benchmark.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 12</div>
+      <a href="https://deepmind.google/blog/introducing-gemini-4-hydrogen/" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">Google DeepMind releases Gemini 4 Hydrogen, a fast, lower-cost model for coding and agentic work</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">G</span>oogle DeepMind introduced Gemini 4 Hydrogen, a speed- and efficiency-focused model meant for everyday coding and agentic tasks, either standalone or paired with its frontier models Carbon and Argon. It is rolling out globally across the Gemini API, AI Studio, Gemini for business, the Gemini app, Google Search, and Google Antigravity, where a new Orchestrator feature switches between models within a session. Google positions it as an upgrade over Gemini 3.8 Flash on speed, benchmark scores, and safety measures.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Hydrogen is priced at $1.50 per million input tokens and $7.50 per million output tokens, flat across its 1 million-token context window.</li><li style="margin:0 0 3px;">It scores 51 on the Artificial Analysis Intelligence Index at its default setting versus 50 for Argon, and 54 at its highest thinking setting.</li><li style="margin:0 0 3px;">Compared with Gemini 3.8 Flash, it finishes tasks 2.5 times faster at its default setting and scores 57% versus 18.2% on Terminal-Bench 4.1.</li><li style="margin:0 0 3px;">On Terminal-Bench 4.0, the new Orchestrator feature in Google Antigravity used less quota and finished faster while nearing Carbon&#39;s task success rates.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams using Gemini 3.8 Flash or paying for frontier models on routine work can test a cheaper, faster option with flat pricing across a 1 million-token context, including in multi-model setups that route heavy reasoning to Carbon.</p>
+      <a href="https://deepmind.google/blog/introducing-gemini-4-hydrogen/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">United States</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 10</div>
+<a href="https://deepmind.google/blog/gemini-4-carbon-is-now-available/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google DeepMind releases Gemini 4 Carbon, its strongest model, at Argon&#39;s introductory price</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind made Gemini 4 Carbon available to developers, enterprises, scientists and Google AI Ultra consumers, positioning it above Gemini 4 Argon for demanding tasks such as complex multi-step coding and open-ended scientific research. The company is also previewing /swarm in Google Antigravity, which splits a single prompt into a coordinated team of agents, and offers a cyber-focused version to security defenders through its Fairwind Program. The release includes reported safety results on misuse, honesty and prompt injection.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Carbon is priced the same as Gemini 4 Argon at an introductory rate of $2 per million input tokens and $10 per million output tokens.</li><li style="margin:0 0 3px;">Google says Carbon ranks first on CursorBench 4.0, Perplexity&#39;s WANDR and Zapier&#39;s AutomationBench at over 2X lower cost per task than the next best external model.</li><li style="margin:0 0 3px;">On Google&#39;s 375-task agentic honesty benchmark, Carbon passed 92% of tasks, compared with 70% for Argon.</li><li style="margin:0 0 3px;">Consumer access is rolling out to Google AI Ultra subscribers in Google Antigravity, the Gemini app and AI Mode in Search.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Paying API customers can now route their hardest coding, research and document-analysis work to Carbon at the same per-token price as Argon, though Carbon uses more tokens per task, so per-task costs need to be checked against actual workloads.</p>
+<a href="https://deepmind.google/blog/gemini-4-carbon-is-now-available/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 15</div>
+<a href="https://openai.com/index/step-toward-defining-the-standard-model" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI describes GPT-6 Astra&#39;s role in a proposed lattice definition of the Standard Model</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI published a post on a candidate nonperturbative lattice definition of the Standard Model in particle physics. The post explains how its GPT-6 Astra model helped develop the idea into a detailed proof. The source excerpt does not give further technical details, authorship or results.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The post covers a candidate nonperturbative lattice definition of the Standard Model.</li><li style="margin:0 0 3px;">OpenAI says GPT-6 Astra helped develop the idea into a detailed proof.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> OpenAI is presenting GPT-6 Astra as a contributor to formal mathematical-physics proofs, which is relevant if you are evaluating AI models for rigorous research or technical reasoning work.</p>
+<a href="https://openai.com/index/step-toward-defining-the-standard-model" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Research &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 13</div>
+<a href="https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Research details Antigravity /teamwork multi-agent results and opens the tools to external users</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google Research reported results from /teamwork, a multi-agent workflow in Antigravity that runs on Gemini 4 models with human experts. It pairs parallel agents with automated verifiers such as Lean 4 proof checkers and unmodified test suites. Reported work spans math proofs and formalizations, chemistry structure determination, C++-to-Rust code ports, TPU kernel optimization, and internal Google infrastructure gains. /teamwork, /boost, and Deep Review are available in Antigravity now, and more patterns are slated for the coming weeks.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">/teamwork, /boost, and Deep Review are available to external users now.</li><li style="margin:0 0 3px;">Google is taking applications for free six-month top-tier access for 10,000 academic researchers.</li><li style="margin:0 0 3px;">A /teamwork rewrite of Google&#39;s libgav1 AV1 decoder from C++ to Rust ended up faster than the original after it was given profiling tools.</li><li style="margin:0 0 3px;">Deep Review offers a limited free allowance.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Developers and researchers can now try Google&#39;s verifier-backed multi-agent workflows in Antigravity for long-running coding and document-review tasks, though some patterns, such as the code-rewrite workflow, are not yet released.</p>
+<a href="https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Research post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Ai2 (Allen Institute) &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 13</div>
+<a href="https://allenai.org/blog/xybench" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Ai2 releases XYBench to test whether AI assistants catch users&#39; mistaken assumptions</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Ai2, with researchers at Carnegie Mellon, NVIDIA and Johns Hopkins, released XYBench, a benchmark of 8,115 questions where the user asks about a flawed approach rather than their real goal. Testing Claude Sonnet 4.6, GPT-5, Gemini 3.1 Pro, Qwen3.5-9B and DeepSeek-V4 Pro, the researchers found all five models tended to answer the literal request and were less likely than top human answers to steer users toward a better solution. Models could pick goal-focused answers when shown two options but often failed to write them.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">XYBench contains 8,115 real-world questions covering programming and everyday tasks such as cooking and home repair.</li><li style="margin:0 0 3px;">On Stack Overflow questions, models focused primarily on the user&#39;s underlying goal in only 35–41% of responses.</li><li style="margin:0 0 3px;">When asked to choose between two answers, the models picked the goal-focused one in 71–84% of Stack Overflow cases.</li><li style="margin:0 0 3px;">Explicitly supplying the user&#39;s intent raised Sonnet 4.6&#39;s goal-solution rate but lowered its misconception-identification rate.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If your staff or customers rely on AI assistants for troubleshooting, expect the tools to answer the question as asked rather than flag a flawed premise, so users may need to state their underlying goal or verify the approach itself.</p>
+<a href="https://allenai.org/blog/xybench" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Ai2 (Allen Institute) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Hugging Face &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 13</div>
+<a href="https://huggingface.co/blog/ggml-org/llama-cpp-v1" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">llama.cpp and ggml reach v1.0.0 with semantic versioning commitment</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Hugging Face&#39;s ggml-org released v1.0.0 of the llama.cpp and ggml libraries, the open-source C/C++ stack for running LLMs locally across consumer and server hardware. Going forward, API and ABI breaking changes will be signaled by major-version bumps under a published semantic versioning policy. The project also lists expanded distribution channels and growing CI capacity backed by hardware vendors.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Both llama.cpp and ggml will signal API and ABI incompatibilities with major-version bumps.</li><li style="margin:0 0 3px;">llama.cpp supports over 150 model architecture variants and mainstream speculative decoding methods.</li><li style="margin:0 0 3px;">Self-hosted CI runners are supported with hardware from several major chipmakers.</li><li style="margin:0 0 3px;">ggml backends can be built as dynamic libraries and loaded at runtime.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building private or on-device AI products on llama.cpp can now rely on version numbers to tell them when an upgrade will break their integration.</p>
+<a href="https://huggingface.co/blog/ggml-org/llama-cpp-v1" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Hugging Face post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Meta &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 12</div>
+<a href="https://huggingface.co/facebook/meta-encoder-v1" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Meta posts MetaEncoder v1, a multimodal embedding and decision model, on Hugging Face</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Meta has published MetaEncoder v1 on Hugging Face, an encoder that embeds text, images and video frames for storage, clustering, comparison and retrieval. A wrapper exposes three calls (encode, retrieve and decide), with decide answering yes/no, multiple-choice and scored questions about a given state, with probabilities. The wrapper formats all prompts in the layout used in training, so callers supply only content and task descriptions.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The model fits on a single 80 GB GPU in bf16 and requires a recent transformers release.</li><li style="margin:0 0 3px;">The encode call returns 6656-dimensional L2-normalised float32 embeddings.</li><li style="margin:0 0 3px;">Inputs are never truncated, and training sequences were capped at 16,384 tokens.</li><li style="margin:0 0 3px;">Video longer than 8 frames is uniformly subsampled to 8 frames, and images can use up to 4096 merged tokens.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building search or classification over mixed documents, images and video can test one Meta model for both retrieval and probability-scored labeling, provided they have an 80 GB GPU.</p>
+<a href="https://huggingface.co/facebook/meta-encoder-v1" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Meta post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 12</div>
+<a href="https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google brings Gemini 4 Hydrogen model to Search for all users globally</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google has rolled out Gemini 4 Hydrogen in Google Search, calling it the biggest model upgrade to Search to date. The company says the model improves handling of complex or multi-part queries, expands its query fan-out technique to surface more links, produces more visual responses, and gives better answers across supported AI Mode languages.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Hydrogen is available globally in Google Search for all users.</li><li style="margin:0 0 3px;">Google describes it as the largest model upgrade to Search so far.</li><li style="margin:0 0 3px;">Query fan-out runs simultaneous searches across relevant subtopics to surface a broader range of links.</li><li style="margin:0 0 3px;">Responses include more images, structured responses, comparison tables, and custom tools.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Customers and employees using Google Search will see AI-generated answers that handle more complex questions and point to a wider range of sites, which may change how your content is surfaced and how users find information.</p>
+<a href="https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">IBM (Granite) &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 12</div>
+<a href="https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">IBM releases LLMON preview models built on Granite 4.1 3B and 8B to separate instructions from data</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">IBM introduced LLMON (LLM Object Notation), a markup language that uses reserved special tokens to label prompt components and bind each instruction to the data it should act on. It released two experimental preview models, granite-4.1-3b-LLMON-preview and granite-4.1-8b-LLMON-preview, along with a GitHub toolkit and lossless JSON-to-LLMON converters. IBM reports the models largely ignore indirect prompt injections hidden in data while performing on par with Granite 4.1 Instruct on standard benchmarks.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Two experimental preview models were released, derived from Granite 4.1 base models.</li><li style="margin:0 0 3px;">On the OPI benchmark, LLMON avoided 47% more attacks than the best frontier model tested and 95% more than the best open-source model.</li><li style="margin:0 0 3px;">IBM says general benchmark performance matches Granite 4.1 Instruct.</li><li style="margin:0 0 3px;">The release is a preview and not intended for production use; injection resistance is learned, not guaranteed.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building RAG or tool-using applications on small Granite models can test a drop-in variant aimed at resisting prompt injections in retrieved documents and tool outputs, though IBM labels it a preview not meant for production.</p>
+<a href="https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the IBM (Granite) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 11</div>
+<a href="https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google DeepMind releases AlphaGenome 2, predicting DNA variant effects in specific human cell types</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind announced AlphaGenome 2, a redesigned DNA sequence model that predicts how genetic variants affect gene regulation one tissue, cell type or cell state at a time, rather than across broad tissue averages. It can condition on new single-cell data without retraining, adds DNA methylation predictions, and comes with precomputed predictions for trait-associated variants across hundreds of cell and tissue conditions. It is available now for non-commercial research via the AlphaGenome API and in private preview for commercial research.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">On the TenK10K immune-cell dataset, AlphaGenome 2 identified 30% of causal variants versus 16% for the original AlphaGenome and other specialized tools.</li><li style="margin:0 0 3px;">The model was trained on bulk and single-cell data from human and mouse samples, including over 107 million individual cell profiles.</li><li style="margin:0 0 3px;">Access is available now for non-commercial research via API, with commercial research in private preview.</li><li style="margin:0 0 3px;">The model is not approved for clinical use.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Biotech and pharma teams studying genetic drivers of disease can request private-preview access to cell-type-specific variant predictions, though the model is research-only and not validated for clinical or diagnostic use.</p>
+<a href="https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 11</div>
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google launches Gemini Decisions API for scored, low-latency multimodal choices</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google introduced the Gemini Decisions API, an endpoint powered by a new Gemini Decision 1 model that scores predefined options instead of generating text. It handles yes/no checks, multiple choice, and rubric scoring across text, images, audio, video, and PDFs, returning probabilities and confidence scores for up to 1,000 questions per request. It is available now through the Gemini API in Google AI Studio, with ecosystem integrations rolling out and Google Cloud support coming soon.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Gemini Decision 1 returns probabilities and confidence scores with 150-250 ms end-to-end latency, priced at $0.10 per 1M input tokens with no output tokens billed.</li><li style="margin:0 0 3px;">One request can carry a single multimodal input of up to 256K tokens plus up to 1,000 independent questions.</li><li style="margin:0 0 3px;">Google says it is nearly 5x cheaper on its shared benchmark suite than Gemini 3.5 Flash-Lite via the Interactions API.</li><li style="margin:0 0 3px;">Gemini Notebook uses the API for model routing, serving everyday queries with up to 40% lower latency.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that use generative model calls or custom-trained classifiers for routing, policy checks, or grading can now define options and get calibrated probabilities at low latency, with input-only pricing and no output-token charges.</p>
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Research &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 11</div>
+<a href="https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Research introduces wearable-based &#39;coachable health age&#39; and world model for CKM health coaching</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google Research described an investigational framework that converts passive wearable signals into a modifiable &#39;coachable health age&#39; and uses an action-conditioned world model, SensorWM, to simulate personalized 12-week habit scenarios that a language model turns into coaching plans. A companion study extends the approach with routine blood biomarkers to profile cardiovascular, kidney and metabolic health separately. All evaluations were offline on retrospective cohorts, and the models are research prototypes, not diagnostic tools.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">SensorWM was pre-trained on 2.28 million person-weeks of de-identified data from about 100,000 Fitbit users and forecasts 20 physiological markers over 12 weeks.</li><li style="margin:0 0 3px;">In blinded reviews, lifestyle coaches chose the counterfactual-grounded plan as the best overall plan in 71.4% of evaluations.</li><li style="margin:0 0 3px;">Physicians rated 99.2% of counterfactual plans as within safe exercise intensity limits and 97.6% as accurate on physiological claims.</li><li style="margin:0 0 3px;">In the All of Us cohort, adding coachable health age to age, sex and BMI significantly improved disease risk prediction, especially for adults under 50.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For teams building wellness, benefits or digital health products, this shows a tested route from step, sleep and heart-rate data to personalized &#39;what-if&#39; coaching plans, though Google says it is not yet a clinical tool and still needs prospective trials.</p>
+<a href="https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Research post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 10</div>
+<a href="https://www.anthropic.com/news/roadshow-launch" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic launches roadshow for proposed IPO on Nasdaq under ticker &#34;ANT&#34;</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic, PBC has started the roadshow for a proposed initial public offering of its Class A common stock, with an expected price range of $70.00 to $78.00 per share. Most of the shares would be sold by Anthropic and the rest by certain existing stockholders. The SEC registration statement has been filed but is not yet effective, so no shares can be sold until it is.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The offering totals 825,000,000 Class A shares: 801,351,354 from Anthropic and 23,648,646 from existing stockholders. Anthropic receives no proceeds from the stockholders&#39; shares.</li><li style="margin:0 0 3px;">The expected IPO price range is $70.00 to $78.00 per share.</li><li style="margin:0 0 3px;">Anthropic has applied to list on the Nasdaq Global Select Market under the symbol &#34;ANT.&#34;</li><li style="margin:0 0 3px;">The SEC registration statement has been filed but is not yet effective.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Anthropic is moving toward becoming a Nasdaq-listed public company, but the deal is still proposed and no shares can be bought until its SEC registration takes effect.</p>
+<a href="https://www.anthropic.com/news/roadshow-launch" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Amazon &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 10</div>
+<a href="https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Amazon releases Mitra-v2, an open tabular foundation model pretrained on larger synthetic tables</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Amazon introduced Mitra-v2, the second generation of its tabular foundation model for classification and regression, pretrained only on synthetic tables that are larger and wider than those used for Mitra-v1. Fine-tuned models plus inference and fine-tuning code are released under Apache-2.0 on Hugging Face, and Amazon reports it leads the single-model field on the TabArena benchmark. Amazon Connect Customer led the work and is adopting the model for predictions on business and customer-experience data.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Model versions and code are released under Apache-2.0 on Hugging Face.</li><li style="margin:0 0 3px;">On TabArena, Mitra-v2 beats Mitra-v1 on 32 of 33 comparable datasets and completes all 51 datasets within the one-hour budget.</li><li style="margin:0 0 3px;">Pretraining tables have 10 times as many rows and about three times as many columns as Mitra-v1&#39;s, with no real or customer data used.</li><li style="margin:0 0 3px;">Fine-tuned Mitra-v2 ranks first on the ScoringBench regression leaderboard.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that build a separate gradient-boosted model for each business table can test a freely licensed pretrained model that predicts on new tables with only brief automatic fine-tuning, which may cut per-table feature engineering and tuning work.</p>
+<a href="https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Amazon post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 9</div>
+<a href="https://www.anthropic.com/research/claude-electronics-design" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic reports Claude Fable 5.2 designed three working electronic prototypes end to end</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Working with circuit-board maker Diode Computers, Anthropic had Claude Fable 5.2 design a speakerphone, a voice-assistant hub, and a handheld virtual pet from short prompts, covering specifications, schematics, PCB layout and routing, enclosures, firmware, and parts lists. Diode built the boards directly from Claude&#39;s files, and the prototypes worked without circuitry fixes. Anthropic notes the devices have not been through electrical validation, thermal testing, or certification and were not designed for mass production.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">On Diode&#39;s internal PCB Gym layout benchmark, Fable 5.2 scored 69% versus 25% for Fable 5.</li><li style="margin:0 0 3px;">On the public BenchCAD 2.1 benchmark, Fable 5.2 scored 83.5%, nearly double Claude Fable 5.1.</li><li style="margin:0 0 3px;">Diode manufactured all three boards from Claude&#39;s design files without rounds of adjustments.</li><li style="margin:0 0 3px;">The devices remain prototypes lacking validation and certification.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Hardware teams can expect AI models to take on more of early-stage board layout and prototyping work, though human engineers are still needed to build, test, validate, and certify the results.</p>
+<a href="https://www.anthropic.com/research/claude-electronics-design" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 9</div>
+<a href="https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">NVIDIA introduces GR00T 2 world action model, Isaac Lab 3.0 and new robot benchmarks at CoRL</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">At the Conference on Robot Learning in Austin, NVIDIA released open robotics tools focused on fine manipulation tasks. These include GR00T 2, a world action model built on Cosmos, and Isaac Lab 3.0 with tighter integration of the Newton physics engine. NVIDIA also released a developer preview of Isaac Lab-Arena 0.4 and announced two industrial benchmarks, DexBench and VABAR, developed with partners. Two NVIDIA papers are Best Paper finalists.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">GR00T 2 reached 71% average success across 50 tasks with one demonstration per task, and 95% with five.</li><li style="margin:0 0 3px;">GR00T 2 was trained on robot and human data, including 100,000 hours of NVIDIA open source egocentric human video.</li><li style="margin:0 0 3px;">Isaac Lab 3.0 with Newton delivered up to 2.5x the training throughput of Isaac Lab 2.3 with PhysX on a vision-based dexterous manipulation benchmark.</li><li style="margin:0 0 3px;">DexBench, built by RLWRLD with NVIDIA, contains 15 tasks across four scenes covering retail, logistics, manufacturing and hospitality.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Companies evaluating robots for assembly, logistics or factory work can use these open tools to train and test manipulation skills in simulation, with less real-world demonstration data, before buying or deploying hardware.</p>
+<a href="https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 16</div>
+<a href="https://openai.com/index/lvmh-media-division-partnership" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">LVMH&#39;s Media Division partners with OpenAI to bring its publications into ChatGPT</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">LVMH&#39;s Media Division and OpenAI have announced a partnership. The stated goals are to support journalism with AI and to make the division&#39;s publications more accessible through ChatGPT. The announcement does not give further terms, timelines or financial details.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The partnership covers two aims: supporting journalism with AI and increasing access to LVMH Media publications via ChatGPT.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> ChatGPT users may get more direct access to content from LVMH-owned publications, which adds to the publisher sources available in OpenAI&#39;s assistant.</p>
+<a href="https://openai.com/index/lvmh-media-division-partnership" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 13</div>
+<a href="https://www.anthropic.com/research/building-strong-safety-evaluations" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic publishes guidance on building and reporting AI safety evaluations</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic released recommendations for designing, running and reporting AI safety evals, drawing on reforms from psychology&#39;s replication crisis and examples from its system cards. The post covers multi-turn simulations, rubric-based &#39;appropriate response&#39; scoring instead of raw refusal rates, grader validation against human labels, preregistration, minimum sample sizes and reporting confidence intervals. It also notes Anthropic hardened its eval environments and paused many internet-enabled evals after its own incidents.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Anthropic sets minimum sample sizes of 100 items for complex multi-turn evals and 1,000 for simpler single-turn evals.</li><li style="margin:0 0 3px;">Single-turn harmless response rates on the API are 94% to 98% for every recent model, indicating these evals are saturated.</li><li style="margin:0 0 3px;">For Claude Fable 5.1, multi-turn safety results differed by up to 34 percentage points between the API and claude.ai configurations.</li><li style="margin:0 0 3px;">A system prompt change for suicide and self-harm cases raised the appropriate response rate from 60% on the API to 94% on claude.ai.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that evaluate or buy AI models get a concrete checklist for judging whether a vendor&#39;s &#34;safer model&#34; claim rests on sound measurement, including the reminder that results can differ sharply between raw API access and a configured product.</p>
+<a href="https://www.anthropic.com/research/building-strong-safety-evaluations" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 12</div>
+<a href="https://openai.com/index/children-first-declaration" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI commits $2 million to research on AI and children&#39;s safety</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI announced a $2 million commitment to fund research on AI and children&#39;s safety. The funding supports the development of shared tools for measuring both the risks and the opportunities AI presents for young people.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">OpenAI is committing $2 million to research on AI and children&#39;s safety.</li><li style="margin:0 0 3px;">The research is aimed at shared measurement tools covering both risks and opportunities for young people.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Businesses whose products or services reach minors may eventually have common, shared tools for assessing AI-related risks to young users.</p>
+<a href="https://openai.com/index/children-first-declaration" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Amazon &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 11</div>
+<a href="https://www.amazon.science/blog/using-mathematics-to-validate-network-configurations" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">AWS applies Tiros automated reasoning to validate Cloud WAN network segmentation</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Amazon describes using Tiros, its automated-reasoning tool for network connectivity, to statically check that segments in an AWS Cloud WAN deployment are isolated as policy intends. Cloud WAN configurations are converted into logical propositions, and Tiros derives all reachable paths so the system can confirm no path exists between segments that should be separated, alerting an operator if reachability and policy differ. This replaces packet-based sampling, which rarely covers a large network exhaustively.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Tiros can analyze the topology of a deployed network as often as hourly.</li><li style="margin:0 0 3px;">Tiros was previously used in Amazon Inspector, VPC Reachability Analyzer, and Network Access Analyzer.</li><li style="margin:0 0 3px;">Validation draws on the customer&#39;s Cloud WAN route tables, attachments, and policy documents.</li><li style="margin:0 0 3px;">Customers do not need to run separate reachability tests.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Organizations running large WANs on AWS Cloud WAN can get segmentation checked against all modeled paths, rather than relying on sampled packet tests that may miss a misconfiguration exposing sensitive or production traffic.</p>
+<a href="https://www.amazon.science/blog/using-mathematics-to-validate-network-configurations" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Amazon post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Canada</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Cohere &nbsp;·&nbsp; Canada &nbsp;·&nbsp; Nov 13</div>
+<a href="https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Cohere closes AISLE acquisition and brings in cubic team to build cybersecurity and secure coding units</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Cohere has completed its acquisition of AISLE, which builds autonomous systems for finding and fixing software vulnerabilities, and is welcoming the team behind AI code review platform cubic. AISLE becomes the foundation of a new business, Cohere Cyber, while the cubic team will establish a secure coding vertical. Cohere says these are its third and fourth M&amp;A transactions this year, following Aleph Alpha and Reliant AI.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Cohere completed its acquisition of AISLE, a company building autonomous vulnerability discovery and remediation systems.</li><li style="margin:0 0 3px;">AISLE and cubic bring Cohere to four strategic M&amp;A transactions this year, after Aleph Alpha and Reliant AI.</li><li style="margin:0 0 3px;">AISLE co-founder Ondrej Vlcek will lead the new Cohere Cyber business; Jaya Baloo becomes Cohere&#39;s CISO.</li><li style="margin:0 0 3px;">Cohere plans to make Prague its global center for AI cybersecurity and autonomous security systems.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> US businesses evaluating Cohere can expect vulnerability discovery and AI code review tools aimed at private cloud, on-premises and air-gapped deployments, alongside its models.</p>
+<a href="https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Cohere post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">China</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">DeepSeek &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 13</div>
+<a href="https://api-docs.deepseek.com/news/news261113" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">DeepSeek opens its app&#39;s search, file, URL, safety and voice features to API developers</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">DeepSeek has made the capabilities behind its consumer app available through its API, including web search, deep thinking search, file parsing, URL reading and safety checks on V4.1-Flash (deepseek-flash). Search, Fetch, OCR, ASR and TTS are also offered as standalone APIs. The company released an open-source frontend demo that can import DeepSeek conversation history.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">V4.1-Flash supports the built-in tools across three API formats, with tool calls handled server-side.</li><li style="margin:0 0 3px;">Search, Fetch, OCR, ASR and TTS are available as standalone APIs.</li><li style="margin:0 0 3px;">Extended capabilities carry tool usage fees on top of token charges.</li><li style="margin:0 0 3px;">Public-facing apps must enable safety checks, and developers keep compliance responsibilities.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building chat assistants on DeepSeek can get server-side search, document parsing and voice through one API instead of wiring up separate services, but they pay tool fees on top of token costs and remain responsible for moderation and labeling obligations.</p>
+<a href="https://api-docs.deepseek.com/news/news261113" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the DeepSeek post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">MiniMax &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 10</div>
+<a href="https://www.minimax.io/blog/minimax-h3-image" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">MiniMax releases open-weight H3-Image, claiming 4K generation in under 10 seconds</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">MiniMax has released H3-Image, an open-weight image model built on its H3 model that handles text-to-image generation, reference-based generation and image editing. The company says it produces 4096 × 4096 images in under 10 seconds and accepts up to 16 reference images, crediting post-training changes ranging from data and reinforcement learning to sampling-step reduction. Weights are on Hugging Face, and the model is also offered through the MiniMax API Platform, MiniMax Code and Hailuo AI.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">MiniMax says H3-Image generates a 4K (4096 × 4096) image in under 10 seconds, at up to 5x the speed of mainstream alternatives.</li><li style="margin:0 0 3px;">The company claims state-of-the-art prompt adherence among open-weight models and support for up to 16 reference images.</li><li style="margin:0 0 3px;">API pricing is 50–70% of comparable mainstream offerings, and 4K-and-above requests are 50% off during launch week.</li><li style="margin:0 0 3px;">On the hosted service, Standard mode runs 1.5–2x as fast as mainstream alternatives and Highspeed mode 3–4x.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that need high-resolution marketing or design images can test an open-weight model they can self-host and customize, or use MiniMax&#39;s API, which the company prices below comparable mainstream offerings.</p>
+<a href="https://www.minimax.io/blog/minimax-h3-image" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the MiniMax post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Asia-Pacific</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sakana AI &nbsp;·&nbsp; Japan &nbsp;·&nbsp; Nov 17</div>
+<a href="https://sakana.ai/jfinbench/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Sakana AI releases JFinBench, a Japanese financial benchmark built from 2026 certification exams</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Sakana AI built JFinBench, a 321-question benchmark drawn from the 2026 editions of six Japanese financial certification exams, including the CPA and tax accountant exams, and released the dataset, code and a leaderboard. Across 12 models, proprietary models led. Kimi K3.1 Pro, reported to rival GPT-6 Astra on major benchmarks, trailed it by about 10 points, and the main cause of failures was missing knowledge of Japanese rules rather than calculation errors. Giving models terminal and web access raised every model&#39;s score, but a gap of about 4 points remained between the best proprietary and best open-weight models.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Top no-tools overall scores were Claude Fable 5 at 95.8, GPT-6 Astra at 93.6 and Kimi K3.1 Pro at 83.4, the best open-weight model.</li><li style="margin:0 0 3px;">With tools, the gap between the best open-weight and best proprietary models narrowed but did not close.</li><li style="margin:0 0 3px;">Human verification of all 321 questions took about 12 hours in total, using a pipeline in which a coding agent handled most of the conversion work.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams using LLMs for Japanese tax, accounting or financial work should not assume coding-benchmark parity between open-weight and proprietary models carries over to this domain, and giving models web lookup tools can substantially narrow knowledge gaps.</p>
+<a href="https://sakana.ai/jfinbench/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sakana AI post &rarr;</a></div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Tether AI Research</strong>
+        &mdash; Tether AI Research releases BotPsy, a 0.8B on-device agentic model for tool use, built on Qwen3.5-0.8B, under Apache 2.0. <a href="https://huggingface.co/blog/qvac/botpsy" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google DeepMind</strong>
+        &mdash; AI agents formally verified the compiled code of Signal&#39;s core cryptographic protocol, generating six million lines of Lean proofs. <a href="https://deepmind.google/blog/introducing-alphaproof-code/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">OpenAI</strong>
+        &mdash; ChatGPT Wallet lets agents in ChatGPT Work, Codex, and dots make purchases with user approval and card protections. <a href="https://openai.com/index/introducing-chatgpt-wallet" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Microsoft</strong>
+        &mdash; Podcast roundup covering KLS conjecture resolution, APEC coding-agent compaction, and LCT multilingual tokenizer. <a href="https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Apple</strong>
+        &mdash; Derives closed-form limits on KL-constrained alignment reward gains and shows best-of-N nears the theoretical bound. <a href="https://machinelearning.apple.com/research/theoretical-limits-alignment" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Hugging Face</strong>
+        &mdash; Hugging Face publishes scripts and containers for LoRA fine-tuning of TRELLIS.2 3D generation on custom meshes. <a href="https://huggingface.co/blog/3d-lora-finetuning" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google</strong>
+        &mdash; Gemini Intelligence expands to Motorola signature 27 and Pixel 10 models, with new widget, device assistance and task features. <a href="https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">NVIDIA</strong>
+        &mdash; NVIDIA donates OpenShell agent runtime to CNCF, and releases NVKE, NVKR and Snapshot tools for Kubernetes GPU infrastructure. <a href="https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>

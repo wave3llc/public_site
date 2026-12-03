@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>NVIDIA open-sources datasets and recipe for Nemotron 3.5 Parse</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="This week US labs leaned into openness and science: NVIDIA released the training datasets, fine-tuning recipe and a DFlash2 speculator behind its Nemotron 3.5 Parse document model, OpenAI reported…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-11-30.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="NVIDIA open-sources datasets and recipe for Nemotron 3.5 Parse">
+<meta property="og:description" content="This week US labs leaned into openness and science: NVIDIA released the training datasets, fine-tuning recipe and a DFlash2 speculator behind its Nemotron 3.5 Parse document model, OpenAI reported…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-11-30.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-11-30.png?v=54fd892a">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: NVIDIA open-sources datasets and recipe for Nemotron 3.5 Parse">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NVIDIA open-sources datasets and recipe for Nemotron 3.5 Parse">
+<meta name="twitter:description" content="This week US labs leaned into openness and science: NVIDIA released the training datasets, fine-tuning recipe and a DFlash2 speculator behind its Nemotron 3.5 Parse document model, OpenAI reported…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-11-30.png?v=54fd892a">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Also: OpenAI says GPT-6 can design proteins, and Amazon applies optimal transport to warehouse robot paths</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">AI news straight from the labs. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 14</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Monday, November 30, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> This week US labs leaned into openness and science: NVIDIA released the training datasets, fine-tuning recipe and a DFlash2 speculator behind its Nemotron 3.5 Parse document model, OpenAI reported GPT-6 models designing proteins that bound all five lab targets, and Google DeepMind open-sourced Lean-verified quantum circuit gains. Document understanding was a theme across regions, with Tencent&#39;s OmniEVIE-4B retrieval model in China and Sarvam AI&#39;s Extract API in India both tracing answers back to specific pages. Sakana AI also brought a 30B reasoning model built on NVIDIA&#39;s Nemotron 3 Nano and a new defense subsidiary in Japan.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 26</div>
+      <a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">NVIDIA releases training datasets, fine-tuning recipe and DFlash2 speculator for Nemotron 3.5 Parse</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">N</span>VIDIA is open-sourcing three synthetic datasets used to train its Nemotron 3.5 Parse document model, which converts page images into structured data for RAG and agents. It also published a fine-tuning recipe combining supervised fine-tuning and reinforcement learning, plus a DFlash2 speculative decoding model for faster inference. The post explains how reinforcement learning reduced looping and unfinished outputs, and how architecture changes raised throughput over Parse 2.0.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Three open datasets are released: Synthetic Charts V1 (9.98M examples), Synthetic Tables V1 (1M examples) and OCR Synthetic Multilingual v2 (7.9M examples).</li><li style="margin:0 0 3px;">In a matched comparison of development checkpoints, reinforcement learning cut loop-flagged outputs from 126 to 29 pages and raised the overall score from 66.24 to 71.38.</li><li style="margin:0 0 3px;">On one H200 at concurrency 512, Parse 3.5 reaches 20.44 pages/s with DFlash2 versus 2.98 pages/s for Parse 2.0.</li><li style="margin:0 0 3px;">In a dental form example, the fine-tuning recipe raised estimated first-attempt success from 0.00% to 96.58% after reinforcement learning.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams extracting tables, charts and text from business documents can now adapt an open document parser to their own forms using NVIDIA&#39;s released data and recipe, and process pages faster on the same hardware.</p>
+      <a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">United States</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 24</div>
+<a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI says GPT-6 models can design proteins without specialized biology models</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI published a preprint arguing its GPT-6 family can generate protein structures and amino acid sequences using reasoning and general-purpose coding tools rather than dedicated biology models. With partner Onava, lab tests found proteins based on GPT-6.2 designs bound to all five chosen targets, though specialized models still supplied sequences and filtered candidates. OpenAI notes full structure prediction from sequence remains a clear weakness.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Of 322 minibinders tested across 5 targets, 35 (10.9%) bound their intended target.</li><li style="margin:0 0 3px;">On MotifBench motif scaffolding, OpenAI&#39;s latest internal model succeeded on 43.7% of evaluated designs versus 27.8% for RFdiffusion.</li><li style="margin:0 0 3px;">On PoseBusters docking, GPT-6.2 matched observed position and orientation in 93% of scored predictions, against 50% for DiffDock-L.</li><li style="margin:0 0 3px;">Whole-structure prediction lags badly: average TM-score of 0.38 for the latest internal model versus 0.93 for ESMFold2.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Biotech and pharma teams could begin specifying design constraints in plain language to a general-purpose model instead of stitching together separate specialized tools, though specialized models are still needed to filter candidates.</p>
+<a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Amazon &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 24</div>
+<a href="https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Amazon applies optimal transport and Schrödinger bridges to warehouse robot pathfinding</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">In an ICML paper, Amazon researchers frame multiagent pathfinding for warehouse robots as a multimarginal optimal-transport problem that, by preserving total unimodularity, yields optimal collision-free paths in polynomial time for cases where any robot can go to any destination. They then speed this up with an entropy-relaxed Schrödinger bridge solved via Sinkhorn iterations, trading a small amount of optimality for much faster runtimes. Extensions to fixed-destination and continuous-task settings are in development.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Amazon Robotics runs more than a million robots across over 300 warehouses.</li><li style="margin:0 0 3px;">On a 150 x 150 grid with 1,125 robots, the optimal MMOT solver finished in 478 seconds, while the non-TU formulation often found no feasible solution in 12 hours.</li><li style="margin:0 0 3px;">The Schrödinger bridge pipeline cut runtime on that problem to 67 seconds while staying within 6.5% of optimal.</li><li style="margin:0 0 3px;">Empirical scaling improved from O(n^1.68) for the direct solver to roughly O(n^1.15) for the Schrödinger pipeline.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For operators of large robot fleets, the work shows a route to near-optimal path planning for over a thousand robots in about a minute rather than hours, though it currently covers only the case where any robot can serve any destination.</p>
+<a href="https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Amazon post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 23</div>
+<a href="https://www.anthropic.com/research/working-with-ai" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic interviews 58 enterprise customers on how AI is changing work, hiring and organization</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic researchers held 66 interviews with people at 58 US enterprise customers to study how businesses adopt AI, what slows them down, and how they reorganize. Interviewees said most AI value comes from higher output rather than cost cuts, and AI-driven layoffs were rare, though many firms reported hiring less and cutting contractors. The authors argue the highest-value uses involve reorganizing work, such as broadening roles and moving staff toward tasks AI cannot do, rather than top-down automation or ad hoc employee experimentation alone.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The study is based on 66 interviews across 58 Anthropic enterprise customers, which the authors note are not a representative sample.</li><li style="margin:0 0 3px;">About two-thirds of companies interviewed reported reduced hiring because of AI.</li><li style="margin:0 0 3px;">Direct AI-driven job losses were rare: two companies saw automation fully eliminate a position.</li><li style="margin:0 0 3px;">Nine companies cut contracted workers, many in previously offshored functions.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For US employers, the findings suggest AI&#39;s near-term workforce impact shows up mainly as slower hiring and fewer outsourced contracts, and that getting real value likely requires redesigning roles and workflows, not just handing out tools.</p>
+<a href="https://www.anthropic.com/research/working-with-ai" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 23</div>
+<a href="https://openai.com/index/introducing-shirudo" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI and Cisco open-source Shirudo, an eBPF runtime for shielding live Linux systems before patches land</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI and Cisco released Shirudo, an open-source runtime that lets operators deploy temporary eBPF-based &#34;shields&#34; that block vulnerable code paths on running Linux systems without restarts while permanent patches are prepared. Shields can be tested against legitimate traffic, are cryptographically signed, and their loading is recorded via TPM-backed verification. In a controlled test, a Codex-generated shield blocked a Java4Shell exploit attempt against a running Elasticsearch service.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">A Codex-generated shield blocked a Java4Shell exploit attempt on a running Elasticsearch service without a restart, in a controlled test.</li><li style="margin:0 0 3px;">Shirudo is open source under BSD 2-Clause, with BPF programs dual-licensed BSD and GPL.</li><li style="margin:0 0 3px;">Shields are cryptographically signed and verified before loading, and a TPM supports a verifiable record of protections loaded or removed.</li><li style="margin:0 0 3px;">A technical deep-dive webinar is scheduled for December 15.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Security and infrastructure teams get a free, inspectable tool for blocking specific exploits on production Linux services during the days or weeks a patch takes to roll out, without taking those services offline.</p>
+<a href="https://openai.com/index/introducing-shirudo" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 23</div>
+<a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google DeepMind uses Gemini 4 agent teams and Lean proofs to cut costs of quantum algorithms</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind and Google Quantum AI used teams of Gemini 4 agents to optimize quantum circuits for applications including fusion modelling, drug metabolism and photochemistry, proving each result correct in the Lean theorem prover. Reported gains include an 11.8x cost reduction for a fusion-related circuit and a 290x speedup for the arcsin routine. The Lean library, problem specifications and verified solutions are being open-sourced on GitHub.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">For an inertial confinement fusion calculation, computing cost fell 11.8x and memory dropped from 5,650 to 4,338 error-corrected qubits.</li><li style="margin:0 0 3px;">For the drug-metabolizing enzyme Cytochrome P450, the agents found a 2.5x improvement and reduced memory from 481 to 333 qubits.</li><li style="margin:0 0 3px;">The agents found a 2.57x speedup for a specific Grover&#39;s algorithm implementation and a 290x speedup for the arcsin routine.</li><li style="margin:0 0 3px;">The Lean library, problem specifications and verified solutions are being released on GitHub.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Formally verified, agent-driven optimization lowers the hardware threshold for useful quantum simulation in chemistry and energy, though DeepMind says these workloads still exceed what early error-corrected machines are likely to offer.</p>
+<a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Ai2 (Allen Institute) &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 23</div>
+<a href="https://allenai.org/blog/robotrack" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Ai2 releases RoboTrack benchmark, 15M-track synthetic dataset, and two point-tracking models for robot manipulation</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Ai2 introduced RoboTrack, a human-annotated benchmark (RoboTrack-Bench) and a simulation-generated training set (RoboTrack-15M) for tracking points on robots and objects during manipulation. Leading trackers scored lower on the new benchmark than on existing robotics benchmarks, and fine-tuning with the synthetic data improved results. Ai2 is releasing two models, RoboTracker and RoboTracker-Warp, and showed point tracking guiding a robot through a wet-lab pipetting task.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">RoboTrack-Bench has 307 videos with 2,522 human-annotated point tracks.</li><li style="margin:0 0 3px;">The strongest off-the-shelf tracker, CoWTracker, drops from 70.5 AJ on RoboTAP to 63.9 AJ on RoboTrack-Bench.</li><li style="margin:0 0 3px;">RoboTracker (17M parameters, based on AllTracker) and RoboTracker-Warp (about 1B parameters, based on CoWTracker) are released; RoboTracker-Warp weights are noncommercial.</li><li style="margin:0 0 3px;">In a pipetting task, point tracking succeeded in 17 of 20 trials versus 8 for object masks and 5 for optical flow.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building or evaluating robotic manipulation systems get a tougher real-world test for off-the-shelf trackers plus open checkpoints, though the stronger RoboTracker-Warp is limited to noncommercial use.</p>
+<a href="https://allenai.org/blog/robotrack" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Ai2 (Allen Institute) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Hugging Face &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 27</div>
+<a href="https://huggingface.co/blog/video-trainium3" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Hugging Face runs LTX-2.5 video generation on AWS Trainium3, producing 10-second clips with sound in 22 to 23 seconds</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">A Hugging Face engineer spent five days adapting Lightricks&#39; LTX-2.5 video-and-audio model to run through diffusers on an AWS Trainium3 instance, using tensor and sequence parallelism plus host-side fixes. Once the models are loaded, a 10-second 2048×1024 clip with sound generates in 22 to 23 s on half the machine, down from 5 min 20 s at lower resolution on the first working attempt. The post also describes a JSON-based workflow for chaining shots into short films, and experiments extending real robot and car camera footage.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Once models are loaded, a 10-second 2048×1024 clip with sound takes 22 to 23 s on 32 of the instance&#39;s 64 NeuronCores.</li><li style="margin:0 0 3px;">LTX says its online API makes a 10-second 1080p clip in 23.7 s, the benchmark the author compared against.</li><li style="margin:0 0 3px;">The first working attempt took about 5 min 20 s per 10-second clip at 960×544 on 4 cores.</li><li style="margin:0 0 3px;">Processes take about 3 minutes to load models and 80 s for their first clip, so a service would keep them running.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams weighing non-Nvidia hardware for video generation now have a documented path, with open code, to run LTX-2.5 on Trainium3 at speeds the author says rival LTX&#39;s paid API, though it took custom parallelism work and several unresolved workarounds.</p>
+<a href="https://huggingface.co/blog/video-trainium3" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Hugging Face post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">China</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Tencent Hunyuan &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 24</div>
+<a href="https://huggingface.co/tencent/OmniEVIE-4B" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Tencent releases OmniEVIE-4B, an open multimodal retrieval model with a compressed CPU-searchable index</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Tencent IMA Product Center and Tencent Youtu Lab published OmniEVIE-4B on Hugging Face, a Qwen3.5-based multi-vector embedding model that retrieves across text, images, visual documents, video, and agent/tool/GUI data. One checkpoint runs in a full-precision mode or a compressed int8 mode built for million-scale search on a single CPU thread. Each search hit can be traced to a page region or video timestamp without separate OCR or captioning models.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">On the MMEB leaderboard, the full and compressed variants rank first and second among models without audio results, ahead of larger 9.4B-parameter baselines.</li><li style="margin:0 0 3px;">The compressed index searches 1 million records in 54.2 ms on a single CPU thread using a three-stage pipeline.</li><li style="margin:0 0 3px;">A single 4.54B checkpoint provides both an uncompressed 2048-dimension mode and a compressed int8 mode that stores 1 million records in 8.82 GiB.</li><li style="margin:0 0 3px;">The model and code are released under the Apache 2.0 license.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building search over mixed documents, slides, and video can self-host a permissively licensed model whose compressed index needs no GPU to query and returns the location of the matching evidence.</p>
+<a href="https://huggingface.co/tencent/OmniEVIE-4B" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Tencent Hunyuan post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Baidu (ERNIE) &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 23</div>
+<a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Baidu releases ERNIE 5.5 Flash Preview, a 280B-parameter open-weight MoE model with a 1M-token context</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Baidu has published ERNIE 5.5 Flash Preview on Hugging Face, the first post-trained model built on its earlier ERNIE 5.5 Flash Base. It is a text-only Mixture-of-Experts model aimed at coding, 3D modeling scripts, knowledge work and video creation, and it ships with FP4 expert weights and a DSpark draft head for faster decoding. Baidu describes it as an intermediate checkpoint, says post-training is still under way, and lists self-run benchmark results against other open and closed models.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The model is a Mixture-of-Experts design with 280B total parameters, 14B active per token, and a 1M-token context window.</li><li style="margin:0 0 3px;">Baidu calls the release an intermediate post-training checkpoint and says some capabilities may still fall short.</li><li style="margin:0 0 3px;">The Preview weights are released under Apache 2.0, while the Base model keeps its own separate license.</li><li style="margin:0 0 3px;">Baidu says its head-routing indexer changes speed up processing at a 1M-token context by 40%.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that self-host models get an Apache 2.0-licensed, long-context agentic model that runs on SGLang or vLLM, but because Baidu calls it an unfinished preview, it is better suited to evaluation than to locking in production workflows.</p>
+<a href="https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Baidu (ERNIE) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Asia-Pacific</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sakana AI &nbsp;·&nbsp; Japan &nbsp;·&nbsp; Nov 25</div>
+<a href="https://sakana.ai/namazu-small/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Sakana AI releases Namazu Small, a 30B reasoning model built on Nemotron 3 Nano and aimed at on-premises use</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Sakana AI announced Sakana Namazu Small, a 30-billion-parameter reasoning model it built by running its own continued pretraining and post-training on NVIDIA&#39;s Nemotron 3 Nano base model. The company says the model is tuned for everyday conversation, web-search-driven research, and answering from long documents with evidence, and that it beat both Nemotron 3 Nano and the roughly four-times-larger Nemotron 3 Super on average across 25 benchmarks. Sakana notes that performance on tasks relying only on the model&#39;s internal knowledge did not improve much, and it plans to share on-premises availability details in early-to-mid December 2026.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Namazu Small has 30 billion parameters and is built on the pretrained base of NVIDIA Nemotron 3 Nano, with continued pretraining and post-training done in-house.</li><li style="margin:0 0 3px;">Across 25 benchmarks, its average score exceeded both Nemotron 3 Nano and Nemotron 3 Super; on BrowseComp it scored 73.5 versus 29.3 and 36.1.</li><li style="margin:0 0 3px;">Knowledge-only tasks without web search showed little improvement; on SimpleQA Verified it scored 6.8 versus 9.1 for Nemotron 3 Nano.</li><li style="margin:0 0 3px;">Details on on-premises availability are planned for early-to-mid December 2026.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that need document Q&amp;A or search-based research but cannot send data to a cloud API may get a model sized to run on their own infrastructure, though they should watch for the on-premises terms and note its weaker recall of facts without retrieval.</p>
+<a href="https://sakana.ai/namazu-small/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sakana AI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sakana AI &nbsp;·&nbsp; Japan &nbsp;·&nbsp; Nov 30</div>
+<a href="https://sakana.ai/sakana-defense/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Sakana AI spins out Sakana Defense subsidiary for defense and intelligence work</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">On November 27, Tokyo-based Sakana AI established Sakana Defense K.K., a subsidiary dedicated to defense and intelligence, which it is making one of its core businesses. Co-founder Ren Ito leads the unit as Chairman and CEO, and Motoki Sato, head of Sakana AI&#39;s defense business, is Director and COO. The company says the separate entity will provide the governance and information security needed for classified work, building on its existing research with Japan&#39;s Ministry of Defense and its Acquisition, Technology &amp; Logistics Agency.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Sakana Defense K.K. was established on November 27 as a subsidiary focused on defense and intelligence.</li><li style="margin:0 0 3px;">Ren Ito is Chairman and CEO; Motoki Sato is Director and COO.</li><li style="margin:0 0 3px;">Sakana AI has worked with Japan&#39;s Ministry of Defense and its Acquisition, Technology &amp; Logistics Agency on combining multiple AI technologies.</li><li style="margin:0 0 3px;">The company is hiring for its defense and intelligence team across engineering and project roles.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Organizations that partner with or compete against Sakana AI on Japanese defense and intelligence work will now deal with a dedicated subsidiary built to handle classified information, separate from Sakana AI&#39;s main business.</p>
+<a href="https://sakana.ai/sakana-defense/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sakana AI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sarvam AI &nbsp;·&nbsp; India &nbsp;·&nbsp; Nov 24</div>
+<a href="https://www.sarvam.ai/blogs/extract-api/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Sarvam AI launches Extract, a document-to-JSON API with page-level source grounding</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Sarvam AI released Sarvam Extract, an API that pulls structured data from documents of up to 500 pages and returns JSON with a source page, bounding box and confidence score for each value. It comes in Basic and Advanced modes, the latter adding a second full-document read to recheck disagreements. Sarvam reports, from its own evaluation runs, that both modes sit on the accuracy-cost Pareto frontier of the public ExtractBench benchmark.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Advanced scores 95.4 on ExtractBench at ₹2.50 per page; Basic scores 94.4 at ₹1 per page.</li><li style="margin:0 0 3px;">On documents longer than 50 pages, Extract scored 93, versus 28 for a single Gemini 3.8 Flash call.</li><li style="margin:0 0 3px;">Supports English and 22 Indian languages and is available to users in India and the US, with on-premises deployment for enterprises.</li><li style="margin:0 0 3px;">Advanced&#39;s second full-document read is limited to documents of up to 200 pages in Latin, Greek and Cyrillic scripts.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> US teams processing long filings, invoices or multi-page tables now have another extraction API available to them, with per-value page citations for review workflows and pricing Sarvam says undercuts competitors at similar accuracy.</p>
+<a href="https://www.sarvam.ai/blogs/extract-api/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sarvam AI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sarvam AI &nbsp;·&nbsp; India &nbsp;·&nbsp; Nov 23</div>
+<a href="https://www.sarvam.ai/blogs/sarvam-dictate/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Sarvam AI launches Dictate, a dictation API for English and 22 Indian languages</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Sarvam AI has released Sarvam Dictate, an API that converts speech into the text a speaker intended to write, removing repeats, restarts and self-corrections. It pairs the Saaras v4 speech model with a dictation-trained version of Sarvam 105B in a single call. Apps can also pass up to 1,000 names and terms, and choose the output script. On Sarvam&#39;s own tests using real dictations, it needed fewer character edits than Gemini 3.5 Transcribe and AssemblyAI Dictation.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Priced at ₹0.50 per minute of audio ($0.33 per hour), covering both speech recognition and editing.</li><li style="margin:0 0 3px;">On 2,691 English dictations, 4.2% of characters needed editing, versus 7.0% for Gemini 3.5 Transcribe and 5.3% for AssemblyAI Dictation.</li><li style="margin:0 0 3px;">Across 18 Indian languages, 8.8% of characters needed editing, versus 15.5% for Gemini 3.5 Transcribe.</li><li style="margin:0 0 3px;">Apps can send a vocabulary of up to 1,000 entries, and long audio is handled through a separate jobs endpoint.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams adding voice input to products for Indian or multilingual users get a single-call option that returns cleaned-up text, can use names and terms the app already has, and costs about half of AssemblyAI Dictation&#39;s listed hourly price.</p>
+<a href="https://www.sarvam.ai/blogs/sarvam-dictate/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sarvam AI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Hugging Face</strong>
+        &mdash; Hugging Face begins a series on training small multi-agent LLM systems, with a first reproducible four-agent example. <a href="https://huggingface.co/blog/training-swarms" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Anthropic</strong>
+        &mdash; Anthropic describes migrating its Messages API from Python to Rust, verified against production traffic, cutting CPU per request about 70%. <a href="https://www.anthropic.com/research/migrating-api-to-rust" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google Research</strong>
+        &mdash; Google Research releases a multi-agent simulation framework and dataset for testing LLM social reasoning from user narratives. <a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Ai2 (Allen Institute)</strong>
+        &mdash; Ai2 interviews 17 scientists on trust, validation and accountability needs for AI research agents, proposing participatory benchmarks. <a href="https://allenai.org/blog/where-scientists-draw-the-line-on-ai-agents" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google DeepMind</strong>
+        &mdash; Mass Spec Skills lets Antigravity agents chain mass spectrometry tools and PubChem queries to propose molecular structures from MS/MS spectra. <a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google</strong>
+        &mdash; Search adds Google Wallet, Drive and Gemini app connections to Personal Intelligence, plus more personalized AI Mode answers. <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Sakana AI</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(Japan)</span>
+        &mdash; Adds Twilight 2.0 and Midnight 2.0 research modes to Sakana Marlin and overhauls PowerPoint slide export. <a href="https://sakana.ai/marlin-update-2/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Naver (HyperCLOVA X)</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(South Korea)</span>
+        &mdash; NAVER Cloud NeurIPS 2026 paper showing benchmark-training word-distribution alignment (UCE) predicts zero-shot model performance rankings. <a href="https://clova.ai/en/tech-blog/the-lexical-imprint-of-pre-training-data-how-word-distributions-leave-their-mark-on-language-model-performance" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>

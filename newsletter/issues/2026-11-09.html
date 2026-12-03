@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>OpenAI unveils GPT-6 Cyber for finding and fixing vulnerabilities</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="OpenAI leads this issue with GPT-6 Cyber, a model built to find exploitable vulnerabilities and develop fixes. Elsewhere in the US this week, Anthropic published research on agent memory and on how…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-11-09.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="OpenAI unveils GPT-6 Cyber for finding and fixing vulnerabilities">
+<meta property="og:description" content="OpenAI leads this issue with GPT-6 Cyber, a model built to find exploitable vulnerabilities and develop fixes. Elsewhere in the US this week, Anthropic published research on agent memory and on how…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-11-09.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-11-09.png?v=8afb8b61">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: OpenAI unveils GPT-6 Cyber for finding and fixing vulnerabilities">
+<meta property="article:published_time" content="2026-11-09">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpenAI unveils GPT-6 Cyber for finding and fixing vulnerabilities">
+<meta name="twitter:description" content="OpenAI leads this issue with GPT-6 Cyber, a model built to find exploitable vulnerabilities and develop fixes. Elsewhere in the US this week, Anthropic published research on agent memory and on how…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-11-09.png?v=8afb8b61">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Plus: Amazon&#39;s HOPE prunes MoE experts, and Anthropic explains how Claude agents &#39;dream&#39; to fix memory</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">AI news straight from the labs. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 8</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Monday, November 9, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> OpenAI leads this issue with GPT-6 Cyber, a model built to find exploitable vulnerabilities and develop fixes. Elsewhere in the US this week, Anthropic published research on agent memory and on how scientists use Claude, Google made its Gemini Omni 1.2 Flash video model generally available, and NVIDIA shared Vera CPU results and released open-weight Cosmos 3 Nano models. Outside the US, efficiency and deployment were common threads: Tencent released a faster draft model for Qwen3.8-27B, Mistral expanded its Studio enterprise platform, and Preferred Networks released a Japanese finance model.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+      <a href="https://openai.com/index/introducing-gpt-6-cyber" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">OpenAI introduces GPT-6 Cyber, a model for finding and fixing exploitable vulnerabilities</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">O</span>penAI announced GPT-6 Cyber, a cybersecurity model built to find exploitable vulnerabilities and develop fixes for them. OpenAI says the model is trained to stay within authorized scope. The announcement excerpt does not include benchmarks, pricing or availability details.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">GPT-6 Cyber is designed to find exploitable vulnerabilities and develop fixes.</li><li style="margin:0 0 3px;">OpenAI says the model is trained to operate only within authorized scope.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Security teams may gain an AI option for both discovering and patching vulnerabilities, but should wait for details on access, pricing and performance before planning around it.</p>
+      <a href="https://openai.com/index/introducing-gpt-6-cyber" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">United States</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Amazon &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 9</div>
+<a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Amazon releases HOPE, a second-order method for pruning experts from Mixture-of-Experts models</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Amazon researchers introduced HOPE (Higher-Order Pruning of Experts), which decides which MoE experts to delete by accounting for pairwise interactions between experts that tend to be activated together, rather than scoring each expert independently. It uses the same calibration pass as existing methods plus a quadratic program solved per layer, and was tested on Qwen3.5-122B, Qwen3.5-35B and GLM-4.5-Air against four first-order baselines. Code and a Python package that outputs standard HuggingFace checkpoints are available.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">At 50% pruning on Qwen3.5-35B-A3B, HOPE scored 42.3 on SWE-Bench Pro versus 41.8 for the unpruned model and 36.2 for REAP.</li><li style="margin:0 0 3px;">Across all conditions HOPE had the best average rank among five methods, improving to 1.58 at 50% pruning versus 2.42 for REAP.</li><li style="margin:0 0 3px;">The added cost over first-order methods is a quadratic program solve of about 1-2 seconds per layer.</li><li style="margin:0 0 3px;">The released package has been tested on Qwen3, Qwen3-Next, Qwen3.5 and GLM-4.5; at 10-20% pruning its advantage shrinks.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams self-hosting large MoE models can cut expert memory by up to half without retraining and, per Amazon&#39;s results, lose less coding-agent accuracy than with prior pruning methods, with the pruned model running in vLLM or SGLang unchanged.</p>
+<a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Amazon post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 6</div>
+<a href="https://www.anthropic.com/research/components-of-agent-memory" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic details how Claude agents write, correct and organize memory, including offline &#34;dreaming&#34;</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic published research on agent memory, describing how Claude saves knowledge across sessions and how an offline process it calls dreaming reviews transcripts to fix errors and build structures such as linked wikis. Tests on a continual-learning benchmark, Pokémon Red, an internal document corpus and the Harvey LAB legal benchmark suggest newer models judge what to remember better, and that broad guidance outperforms fixed memory rules for stronger models. Anthropic notes open questions around compute cost, keeping memory current, and when wikis help versus plain search.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Building a wiki through dreaming over a corpus of about 350,000 files raised performance on 25 questions from 13% to 48% of graded criteria as sessions scaled from two to 128.</li><li style="margin:0 0 3px;">Combining search with the wiki lifted Claude&#39;s aggregate score to 61%, versus 53% with search alone, and saved about 20,000 tokens per question.</li><li style="margin:0 0 3px;">On merger questions requiring multi-document reasoning, Claude scored 87% using the wiki versus 73% using search alone.</li><li style="margin:0 0 3px;">After Claude revised its own wiki-building instructions, a legal brief met 100% of grading criteria, up from 72%.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building agents on Claude get evidence-based guidance: tell the model what memory is for rather than scripting what to save, and weigh periodic memory review and wiki-building, which helped on cross-document questions but not on simple lookups, against their compute cost.</p>
+<a href="https://www.anthropic.com/research/components-of-agent-memory" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://www.anthropic.com/research/how-researchers-use-claude" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic study of 207,000 research sessions finds scientists use Claude mostly for data analysis and writing</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic analyzed about 207,000 Claude and Claude Code research sessions with privacy-preserving methods and surveyed 528 scientists to map how AI is used across fields and research tasks. Use is heaviest in formal sciences such as computer science and statistics and tracks a measure of how well AI can perform each task, while idea generation and data gathering see relatively little use. The report also models scenarios in which AI could roughly double output in some fields with current capabilities, or raise it much further under hypothetical full automation of non-physical work.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Data analysis is the largest use category, exceeding the share of time researchers spend on it.</li><li style="margin:0 0 3px;">Computer science is heavily overrepresented on Claude Code relative to its share of researchers.</li><li style="margin:0 0 3px;">Under wide adoption of current capabilities, modeled accelerations range from about 1.35x in the arts to about 2x in computer science and statistics.</li><li style="margin:0 0 3px;">About 40% of surveyed researchers who actively use AI expect AI to carry out full research projects by 2030.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For organizations running R&amp;D, the findings suggest near-term AI gains concentrate in data analysis and writing, while lab and other physical work stays a bottleneck that AI software alone does not remove.</p>
+<a href="https://www.anthropic.com/research/how-researchers-use-claude" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google DeepMind makes Gemini Omni 1.2 Flash generally available with 15-second video and a 30% price cut</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind released Gemini Omni 1.2 Flash, a video generation model now generally available through the Gemini API and Gemini for business. The update extends native clip length to 15 seconds, adds multi-turn conversational editing, and improves adherence to image, motion and audio references. It also lowers pricing relative to Omni 1.1 and is rolling out across Flow, Google Vids, the Gemini app and Google Ads.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Price is $0.07 per second for 720p video, 30% lower than Omni 1.1.</li><li style="margin:0 0 3px;">Maximum native clip length rises to 15 seconds from 10 seconds, with duration selectable from 3 to 15 seconds.</li><li style="margin:0 0 3px;">Drafts can be made at 360p or 720p and upscaled to 1080p or 4K.</li><li style="margin:0 0 3px;">It is generally available for the first time, with Provisioned Throughput and SynthID watermarking.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams producing marketing or product video can now generate longer, editable clips on a generally available, enterprise-backed service at a lower per-second cost, and revise details without regenerating entire clips.</p>
+<a href="https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google makes Gemini Omni 1.2 Flash video model generally available, with 15-second clips and a 30% price cut</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google has released Gemini Omni 1.2 Flash as generally available across the Gemini API and Gemini for business. The video model adds native generation and editing of clips up to 15 seconds, multi-turn conversational editing, and stronger adherence to reference images, motion clips and audio cues. Google says it is also rolling out across Flow, Google Vids, the Gemini app and Google Ads.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Pricing is $0.07 per second for 720p video, a 30% reduction from Omni 1.1.</li><li style="margin:0 0 3px;">Maximum clip length rises to 15 seconds from 10, with duration selectable in one-second steps from 3 to 15 seconds.</li><li style="margin:0 0 3px;">Drafts can be made at 360p or 720p and upscaled to 1080p or 4K.</li><li style="margin:0 0 3px;">This is the first general availability of Gemini Omni, with Provisioned Throughput and SynthID watermarking.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams producing marketing or product video can now generate longer clips at a lower per-second price and revise them through follow-up edits rather than regenerating, on an enterprise-supported, generally available service.</p>
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Research &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Research details smartwatch AI that flags signs of hypertension without cuff calibration</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google Research published a Nature study on AI-PPG-ACC-HTN, a system that uses a consumer smartwatch&#39;s optical (PPG) and motion (accelerometer) sensors to passively detect signs of high blood pressure over multiple days of wear, with no arm-cuff calibration. Validated against 24-hour ambulatory blood pressure monitoring in a 196-person, five-site US study, it performed comparably to office cuff screening for both initial and confirmatory use. Google says the findings informed a blood pressure trends feature in the Google Health app, while calling the work early feasibility research not meant to replace clinical cuffs or diagnosis.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">For initial screening, the smartwatch system reached 65.8% sensitivity, 90.0% specificity, and 80.6% positive predictive value against ambulatory monitoring.</li><li style="margin:0 0 3px;">In confirmatory testing among 48 participants with elevated office readings, it achieved 78.4% sensitivity, 90.9% specificity, and 96.7% PPV.</li><li style="margin:0 0 3px;">The clinical evaluation involved 196 participants across five US sites, all without known cardiovascular disease and not on blood pressure medication.</li><li style="margin:0 0 3px;">The model was pretrained with self-supervised learning on 492,347 hours of sensor data from 2,109 participants.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Employers, insurers, and health providers may eventually see wearables flag likely undiagnosed hypertension and refer people to clinics, though Google positions this as a screening prompt rather than a diagnostic tool.</p>
+<a href="https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Research post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">NVIDIA says its Vera CPU combines fast agent execution with high agent density per watt</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">NVIDIA published comparisons positioning its Vera CPU as a single chip for the CPU-side steps of AI agent workloads, such as code execution, database queries and search. In a 100-megawatt data center comparison, NVIDIA reports that Vera outperformed both the fastest x86 CPU and the most energy-efficient x86 CPU. Early partners, including Perplexity, DeepInfra, ClickHouse, DuckLabs, Daytona and Modal, shared their own test results.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">NVIDIA says Vera supports 1.6x more agents per watt than the fastest x86 CPU.</li><li style="margin:0 0 3px;">NVIDIA says Vera runs agents 2x faster than the most energy-efficient x86 CPU.</li><li style="margin:0 0 3px;">Perplexity ran agentic coding tasks 1.5x faster on Vera and plans to use it in production.</li><li style="margin:0 0 3px;">Daytona brought 1,000 agent sandboxes online in 10.8 seconds on Vera, compared with 88.4 seconds on x86.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If NVIDIA&#39;s claims hold up, businesses running or buying agent infrastructure could use one CPU type instead of mixing fast and dense x86 parts, getting more agent capacity from a power-limited data center.</p>
+<a href="https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">NVIDIA releases four open-weight Cosmos 3 Nano models for interactive driving and robotics simulation</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">NVIDIA added four post-trained checkpoints to its Cosmos 3 family: Transfer-Auto for offline multi-view driving data, Sim-Auto for streaming synchronized camera and LiDAR simulation, Sim-Transfer for turning physics-simulator controls into photorealistic video, and Sim-Bimanual for predicting video from two-arm robot actions. All are released with open weights and post-training recipes, so developers can adapt them to their own sensor rigs, environments, and robot embodiments.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">All four models are post-trained from Cosmos 3 Nano, have 16B trainable parameters, and are licensed for commercial and non-commercial use.</li><li style="margin:0 0 3px;">Transfer-Auto generates synchronized video across as many as 11 camera views and supports joint RGB-LiDAR output.</li><li style="margin:0 0 3px;">Sim-Bimanual supports interactive two-arm simulation for YAM and AgiBot robots, driven by a policy or human joysticks.</li><li style="margin:0 0 3px;">Running the models requires Linux, an NVIDIA GPU, and Docker; the published setup was tested on a single GB200, which NVIDIA notes is not a minimum requirement.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building autonomous vehicles or robots can now start from openly licensed, commercially usable models to generate synthetic sensor data and simulated environments, then fine-tune them on their own hardware setups instead of building world models from scratch.</p>
+<a href="https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Europe</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Mistral AI &nbsp;·&nbsp; France &nbsp;·&nbsp; Nov 5</div>
+<a href="https://mistral.ai/news/build-with-studio" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Mistral expands Studio with managed agents, apps and workflow tools, powered by Mistral Large 4</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Mistral AI added managed agents and apps to Mistral Studio, its enterprise AI platform, along with new workflow, enterprise context, observability and evaluation features. Studio can run in the cloud, a customer VPC, on-premises or a mix, and is positioned as the deployment layer for Mistral Large 4 (nicknamed Le Chonk). A new Mistral MCP server lets developers build locally and deploy to Studio with one command.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Studio deployments can run in multiple environment types.</li><li style="margin:0 0 3px;">The release adds managed agents and apps plus new workflow, context, observability and evaluation capabilities.</li><li style="margin:0 0 3px;">Named production users include banks and consultancies.</li><li style="margin:0 0 3px;">Run tracing uses OpenTelemetry and covers model calls, tool use and approvals.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that need to keep data and AI systems inside their own infrastructure get a single platform for building, hosting and monitoring agents, workflows and internal apps on self-hosted or Mistral-hosted deployments.</p>
+<a href="https://mistral.ai/news/build-with-studio" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Mistral AI post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">China</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Tencent Hunyuan &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 7</div>
+<a href="https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Tencent releases DSpine, a parallel draft model that speeds up Qwen3.8-27B inference</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Tencent published DSpine, a five-layer speculative-decoding draft model for Qwen3.8-27B that drafts 16 tokens in parallel and passes predicted features between adjacent positions to preserve causal dependencies. In Tencent&#39;s SGLang tests, it achieved longer acceptance lengths than the official DFlash2 draft model across general and agent benchmarks, and higher end-to-end throughput than both DFlash2 and standard autoregressive decoding. The checkpoint is released under Apache 2.0.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The checkpoint is a five-layer draft model for Qwen3.8-27B with block size 16 and an 8,192-token sliding window.</li><li style="margin:0 0 3px;">On GSM8K with greedy decoding, DSpine&#39;s acceptance length was 7.20 versus 5.69 for DFlash2.</li><li style="margin:0 0 3px;">On WorkBuddy Office at low reasoning, DSpine reached 805.53 tokens/s, a 3.84x speedup over autoregressive decoding, compared with 3.17x for DFlash2.</li><li style="margin:0 0 3px;">The model is released under the Apache 2.0 license.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams self-hosting Qwen3.8-27B on SGLang can add this openly licensed draft model to serve agent and coding workloads roughly three times faster than standard decoding, according to Tencent&#39;s own benchmarks.</p>
+<a href="https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Tencent Hunyuan post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Asia-Pacific</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Preferred Networks &nbsp;·&nbsp; Japan &nbsp;·&nbsp; Nov 8</div>
+<a href="https://huggingface.co/pfnet/plamo-3-8b-fin-instruct" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Preferred Networks releases PLaMo-3-8B-Fin-Instruct, a Japanese financial-domain model on Hugging Face</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Preferred Networks has published PLaMo-3-8B-Fin-Instruct, an 8B-parameter Japanese language model specialized for finance, built from a PLaMo-3 base model through continued pre-training on financial text, supervised fine-tuning and preference optimization. It reasons in Japanese before answering and supports OpenAI-style function calling. The model is released under the PLaMo Community License, and commercial users are asked to contact the company.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The model is a Japanese, finance-specific instruction model built on PLaMo-3 with continued pre-training, SFT and DPO.</li><li style="margin:0 0 3px;">Context length is listed at 262,144 tokens, though financial pre-training used sequences up to 32,768 tokens.</li><li style="margin:0 0 3px;">The model supports function calling and part of its training ran on Preferred Networks&#39; own MN-Core 2 accelerator.</li><li style="margin:0 0 3px;">Commercial use requires reviewing the PLaMo Community License and contacting the company.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> US firms handling Japanese-language financial work now have an openly downloadable, finance-tuned small model to evaluate, though it is Japanese-only, requires a license inquiry for commercial use, and is explicitly not meant to give investment advice.</p>
+<a href="https://huggingface.co/pfnet/plamo-3-8b-fin-instruct" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Preferred Networks post &rarr;</a></div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">NVIDIA</strong>
+        &mdash; NVIDIA invests in Point2 and plans investments in Motif, RLWRLD and Upstage at a Korean AI startup forum. <a href="https://blogs.nvidia.com/blog/korean-startup-investments-msit/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Anthropic</strong>
+        &mdash; Essay on using AI for scientific modeling in three steps: building, constraining via Bayesian inference, and interpreting models. <a href="https://www.anthropic.com/research/teaching-ai-to-build-scientific-models" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">OpenAI</strong>
+        &mdash; Introduces BioBasicsBench, a 100-task benchmark for how AI agents interpret raw wet-lab experimental data. <a href="https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Ai2 (Allen Institute)</strong>
+        &mdash; Ai2 releases ToyBlocks, an open simulation framework for generating robot demonstrations and evaluating manipulation learning. <a href="https://allenai.org/blog/toyblocks" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Microsoft</strong>
+        &mdash; Microsoft Research introduces PDD Kit, a toolkit using Verus to formally verify agent-written code against user-reviewed specs. <a href="https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Apple</strong>
+        &mdash; Apple paper (ICML 2026) trains small neural nets offline to route queries faster in maximum inner product search for RAG. <a href="https://machinelearning.apple.com/research/faster-retrieval" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Hugging Face</strong>
+        &mdash; Leaderboard adds private Egyptian and Nigerian English test splits from Liva AI and a new accent-region breakdown. <a href="https://huggingface.co/blog/open-asr-leaderboard-liva" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">ByteDance Seed</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(China)</span>
+        &mdash; Cola2 open-weights base LM with continuous latents and DiT; 346B tokens, 60.10 eight-task average, paper-reported. <a href="https://huggingface.co/ByteDance-Seed/Cola2" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>Gradium&#39;s Phonon brings on-device text-to-speech to Hugging Face</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="This week the US labs leaned toward models and tools that run closer to users: Gradium&#39;s Phonon speaks in five languages without a network connection, OpenAI rolled out Images 2.6 across ChatGPT,…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-11-05.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="Gradium&#39;s Phonon brings on-device text-to-speech to Hugging Face">
+<meta property="og:description" content="This week the US labs leaned toward models and tools that run closer to users: Gradium&#39;s Phonon speaks in five languages without a network connection, OpenAI rolled out Images 2.6 across ChatGPT,…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-11-05.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-11-05.png?v=ed8e9c10">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: Gradium&#39;s Phonon brings on-device text-to-speech to Hugging Face">
+<meta property="article:published_time" content="2026-11-05">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gradium&#39;s Phonon brings on-device text-to-speech to Hugging Face">
+<meta name="twitter:description" content="This week the US labs leaned toward models and tools that run closer to users: Gradium&#39;s Phonon speaks in five languages without a network connection, OpenAI rolled out Images 2.6 across ChatGPT,…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-11-05.png?v=ed8e9c10">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Also: Anthropic&#39;s Claude helps solve a vault particle structure, and OpenAI ships Images 2.6.</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">AI news straight from the labs. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 7</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Thursday, November 5, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> This week the US labs leaned toward models and tools that run closer to users: Gradium&#39;s Phonon speaks in five languages without a network connection, OpenAI rolled out Images 2.6 across ChatGPT, Codex and the API, and Anthropic used Claude to help solve the first 3D structure of a prokaryotic vault particle. Verification and measurement were a recurring theme, from Anthropic&#39;s FlashProve proofs of which model produced a response to Ai2&#39;s StateBench and ByteDance Seed&#39;s interpretability release. Abroad, Moonshot AI published the 2.8T-parameter open-weight Kimi K3.1 Pro and Sarvam AI released its Prism decision model.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; Hugging Face &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+      <a href="https://huggingface.co/blog/phonon-tts" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">Gradium details Phonon, a small on-device text-to-speech model, on the Hugging Face blog</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">G</span>radium recaps the launch of Phonon, a text-to-speech model that runs locally on phones, laptops, single-board computers and browsers without a server or network connection. It comes in two sizes covering five languages, with more than 100 built-in voices, voice cloning and voice design. The post reports results on Hugging Face&#39;s Open TTS Leaderboard and describes a new inference framework (ptts) plus native support in Hugging Face Transformers.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Phonon ships in two sizes of roughly 65 MB and 75 MB, together covering English, French, German, Spanish and Portuguese.</li><li style="margin:0 0 3px;">The English-only Phonon 31m is Apache 2.0 licensed for free commercial use; the five-language Phonon 40m is non-commercial, with commercial pricing based on number of users.</li><li style="margin:0 0 3px;">On the Open TTS Leaderboard, Phonon ranks first in German and Spanish intelligibility and leads the CPU streaming benchmark on time-to-first audio.</li><li style="margin:0 0 3px;">Phonon passed 200,000 downloads in its first two weeks.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Businesses can add offline, private speech output to apps and devices at no cost using the English-only Apache 2.0 model, while the multilingual model requires a paid license priced per user for commercial use.</p>
+      <a href="https://huggingface.co/blog/phonon-tts" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Hugging Face post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">United States</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 4</div>
+<a href="https://www.anthropic.com/research/investigating-vault-particles-with-claude" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic&#39;s biology lab uses Claude to solve first 3D structure of a prokaryotic vault particle</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic&#39;s biology research team reports the first 3D structure of a vault particle produced in prokaryotic cells, built from 96 copies of a single bacteriophage protein the team calls L05. Claude was used throughout the project, from searching protein databases and designing DNA constructs to optimizing particle isolation and running cryo-EM processing, and the findings are described in a preprint submitted to bioRxiv. The vault&#39;s biological function remains unknown.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The phage-derived vault is built from 96 copies of a single protein, compared with 78 copies in human vaults.</li><li style="margin:0 0 3px;">The team reports that a purification that conventionally takes three days took about 90 minutes, and a first structural model was ready 34 hours later.</li><li style="margin:0 0 3px;">Claude searched for vault protein relatives across a database of about 15 billion predicted proteins.</li><li style="margin:0 0 3px;">Anthropic says most of the work could be done by a typical lab using existing Claude products, except the GPU-intensive cryo-EM analysis.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> It is a documented case of an AI model running most steps of a lab research workflow, with reported time savings alongside specific errors that cost the team time in areas where it lacked expertise.</p>
+<a href="https://www.anthropic.com/research/investigating-vault-particles-with-claude" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 4</div>
+<a href="https://openai.com/index/introducing-images-2-6" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI releases Images 2.6 with faster generation, GIF creation and new API controls</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI has introduced Images 2.6, an update to its image generation model. The release adds faster image generation, GIF creation, more precise editing, and new API controls. It is available across ChatGPT, Codex, and the API.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Images 2.6 adds faster image generation, GIF creation and more precise editing.</li><li style="margin:0 0 3px;">The update is available in ChatGPT, Codex and the API, and includes new API controls.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams that produce visual assets in ChatGPT, Codex or through the API can now generate GIFs, make finer edits and use additional API controls without switching tools.</p>
+<a href="https://openai.com/index/introducing-images-2-6" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Ai2 (Allen Institute) &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 3</div>
+<a href="https://allenai.org/blog/statebench" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Ai2 releases StateBench to measure how language models track changing information in long documents</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Ai2 introduced StateBench, a benchmark that tests long-context state tracking across four difficulty levels, from fixed values to chains of variable-to-variable assignments. Frontier models handled the easier levels but lost accuracy sharply on harder ones as inputs grew longer. Recurrent and hybrid models trained directly on the tasks generalized much farther than transformers, which never learned the hardest level.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Four frontier models did well on easier levels but fell to 13% accuracy or lower on the longest general finite problems.</li><li style="margin:0 0 3px;">Models tested included Gemini 3.8 Flash, Claude Opus 5.5, and GPT-6 Sol and Luna.</li><li style="margin:0 0 3px;">275-million-parameter models were trained on up to 256 assignments and tested on up to 64,000, or 250 times the training length.</li><li style="margin:0 0 3px;">Even with direct training, transformers did not learn the hardest level.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If your business relies on LLMs to follow evolving details across long code, contracts or conversations, this work indicates current frontier models can miss chained updates as inputs grow, so outputs on such tasks warrant verification.</p>
+<a href="https://allenai.org/blog/statebench" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Ai2 (Allen Institute) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">IBM (Granite) &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 3</div>
+<a href="https://huggingface.co/blog/ibm-research/palette-deck-building" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">IBM Research details Palette, a fine-tuned 20B open-weight model that builds slide decks in a set design language</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">IBM Research fine-tuned a 20B open-weight model with a single LoRA adapter to generate slide decks by splitting the job into a designer role that writes a structured JSON brief and a coder role that writes per-slide pptxgenjs code. Training data was synthesized by a large open teacher model following the IBM Design Language, and every deck passes through a check-and-repair harness that keeps a rewrite only if it measurably improves the slide. On PresentBench, Palette ranks first on Economics and Education, third on Talk, and second on the three-domain mean.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Palette places second on the three-domain PresentBench mean, 1.1 points behind NotebookLM (59.7 vs 60.8).</li><li style="margin:0 0 3px;">The check-and-repair harness added 3.5 points on average across 131 PresentBench decks.</li><li style="margin:0 0 3px;">The synthetic training set covers around 1,000 decks and roughly 10,000 slides.</li><li style="margin:0 0 3px;">Running coder calls in parallel, one per slide, makes the coding stage about 6-7x faster.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> It shows a self-hostable model can be trained to produce on-brand decks from confidential content without sending data to a frontier provider, while scoring close to leading closed tools on a public benchmark.</p>
+<a href="https://huggingface.co/blog/ibm-research/palette-deck-building" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the IBM (Granite) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 2</div>
+<a href="https://www.anthropic.com/research/provable-inference" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic releases FlashProve, an open-source prototype for cryptographically proving which model produced a response</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic and academic collaborators released FlashProve, a zkSNARK-based research prototype that lets a model provider commit to hidden weights and then prove each response came from that committed model. On Llama 4 Maverick, a single H100 generates proofs at about 110 tokens per second, and a CPU verifies each proof in seconds. Code, Lean formal proofs, a protocol spec and a technical report are released under Apache 2.0, with stated limitations including 1,024-token contexts and greedy integer decoding only.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">On Llama 4 Maverick (400B-parameter MoE, 4-bit), one H100 produces proofs at around 110 tokens per second with ~19 MB proofs per 1,024-token request.</li><li style="margin:0 0 3px;">Proving costs roughly 70-95 times the GPU time of running the model on vLLM.</li><li style="margin:0 0 3px;">Verification needs no GPU and takes 17 seconds on 24 threads.</li><li style="margin:0 0 3px;">The system currently supports contexts of only up to 1,024 tokens.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If this approach matures, businesses buying model access directly or through routing services could independently check that responses came from the model they paid for, without seeing the provider&#39;s weights.</p>
+<a href="https://www.anthropic.com/research/provable-inference" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://openai.com/index/setting-new-standard-responsible-ai-infrastructure" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI publishes National Community Compact and Compute Campus Policy Blueprint for AI infrastructure</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI has introduced two documents: a National Community Compact and a Compute Campus Policy Blueprint. According to the announcement, they are intended to protect local resources, create jobs, and guide responsible development of AI infrastructure. The source does not provide further details on specific commitments or terms.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">OpenAI introduced a National Community Compact and a Compute Campus Policy Blueprint.</li><li style="margin:0 0 3px;">The stated goals are protecting local resources, creating jobs, and guiding responsible AI infrastructure development.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Businesses and local governments near proposed AI data center sites may see OpenAI&#39;s stated commitments on local resources and jobs shape how such projects are proposed and evaluated.</p>
+<a href="https://openai.com/index/setting-new-standard-responsible-ai-infrastructure" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 5</div>
+<a href="https://huggingface.co/nvidia/MetricTrail" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">NVIDIA posts MetricTrail, a research system for camera motion and metric depth from long RGB video</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">NVIDIA published MetricTrail 1.0 on Hugging Face, a visual odometry system that estimates camera trajectories and per-frame metric depth from long RGB image sequences, with optional rectified stereo. It builds on DPVO with learned adapters fed by a frozen DINOv3 encoder and uses MoGe-2 for metric depth priors. The repository ships a CLI for trajectories and depth caches, while the model checkpoint is slated for a separate Hugging Face release.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The learned checkpoint is small, at about 3.43 million parameters, excluding the frozen backbone and depth model.</li><li style="margin:0 0 3px;">Model weights are licensed for noncommercial research or evaluation only.</li><li style="margin:0 0 3px;">On KITTI-02 with supplied intrinsics on an A100, it runs at 12.70 FPS steady state with 3.21 GB peak GPU memory.</li><li style="margin:0 0 3px;">Calibrated stereo with loop closure achieved 3.00 m average trajectory error on KITTI Odometry.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams in robotics, mapping or simulation can evaluate this for research, but the noncommercial weight license and missing checkpoint mean it cannot yet be used in commercial products.</p>
+<a href="https://huggingface.co/nvidia/MetricTrail" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Research &nbsp;·&nbsp; US &nbsp;·&nbsp; Nov 4</div>
+<a href="https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Research open-sources Agile Deliberation, a workflow for building image classifiers around subjective categories</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google Research introduced Agile Deliberation, a framework that helps users define fuzzy visual categories by first breaking a concept into sub-concepts and exclusions, then reviewing borderline images surfaced by vision-language models. User feedback feeds an automatic prompt optimization loop that updates the classifier. In 18 live user sessions, the approach outperformed zero-shot, automated, and manual baselines and reduced user fatigue; code and a Colab demo are on GitHub.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The framework was evaluated in 18 live user sessions of 1.5 hours each rather than on static benchmarks.</li><li style="margin:0 0 3px;">It was compared against zero-shot classifiers, an automated modeling collaborator, and manual deliberation.</li><li style="margin:0 0 3px;">Every participant preferred Agile Deliberation over manual methods.</li><li style="margin:0 0 3px;">The code, algorithms, and an interactive demo are publicly available.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams building content moderation or curation filters can refine a classifier by giving feedback on edge-case images instead of hand-editing prompts, using openly available code.</p>
+<a href="https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Research post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">China</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Moonshot AI (Kimi) &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 2</div>
+<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Moonshot AI releases Kimi K3.1 Pro, a 2.8T-parameter open-weight multimodal agentic model</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Moonshot AI has published Kimi K3.1 Pro on Hugging Face, an open-weight mixture-of-experts model that accepts text and image input and supports a 1-million-token context window. It is post-trained from Kimi K3 and replaces K3&#39;s full-attention layers with sparse attention for more efficient long-context work. Moonshot reports results across coding, agentic, reasoning and cybersecurity benchmarks against several proprietary and open models, with mixed standings depending on the task.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The model is a mixture-of-experts design with 2.8T total parameters and 104B activated parameters per token.</li><li style="margin:0 0 3px;">It supports a 1-million-token context window and is post-trained from Kimi K3.</li><li style="margin:0 0 3px;">The API is available on Moonshot&#39;s platform with OpenAI- and Anthropic-compatible endpoints.</li><li style="margin:0 0 3px;">Weights use quantization-aware training at reduced precision.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams evaluating self-hosted or lower-cost alternatives to proprietary models for coding and office-agent work now have another open-weight option, available through an OpenAI/Anthropic-compatible API or on vLLM and SGLang, subject to its custom license.</p>
+<a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Moonshot AI (Kimi) post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">ByteDance Seed &nbsp;·&nbsp; China &nbsp;·&nbsp; Nov 5</div>
+<a href="https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">ByteDance Seed releases a cross-layer transcoder for interpreting Qwen3-8B-Base</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">ByteDance Seed published a cross-layer transcoder (CLT) on Hugging Face, an interpretability tool that decomposes Qwen3-8B-Base&#39;s MLP computations into sparse latent features across all 36 layers. Each layer&#39;s latents read the residual stream before that layer&#39;s MLP and write to the MLP outputs of that layer and all later layers. The release includes a multi-GPU demo script for encoding text into active latents and reconstructing MLP outputs.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The CLT covers 36 layers with 32,768 latents each, totaling 94.2B parameters in fp32 and 377 GB.</li><li style="margin:0 0 3px;">Encoding alone, without the 357 GB decoder files, fits on a single 80 GB GPU.</li><li style="margin:0 0 3px;">It was trained on about 3.4B tokens from Dolma 3, Dolci-Think and Dolci-Instruct.</li><li style="margin:0 0 3px;">Weights and code are released under Apache License 2.0.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams studying or auditing open-weight model behavior get a ready-made, Apache-licensed feature dictionary for Qwen3-8B-Base, though full use requires substantial GPU storage and memory.</p>
+<a href="https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the ByteDance Seed post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Asia-Pacific</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sarvam AI &nbsp;·&nbsp; India &nbsp;·&nbsp; Nov 3</div>
+<a href="https://www.sarvam.ai/blogs/sarvam-prism/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Sarvam AI releases Prism, an open-weight decision model built on Sarvam 105B</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Sarvam AI has released Sarvam Prism, a &#34;System One&#34; decision model that takes a state, question and options and returns a calibrated probability for each option in a single forward pass. In Sarvam&#39;s own testing of 25 decision models, Prism averaged 71.8 across three indices at a 44 ms median response time on one B200 GPU; a few models scored higher but took longer to respond. Weights are available under Apache 2.0, and the model is also offered through the Sarvam API.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Prism averaged 71.8 across three indices with a 44 ms median response time on a B200 GPU, the top score under 100 ms among the 25 models Sarvam tested.</li><li style="margin:0 0 3px;">On English answers given with 90% or higher confidence, Prism expected a 3.3% error rate and made 2.2% errors.</li><li style="margin:0 0 3px;">Weights are released under Apache 2.0, and the model runs in FP8 on a single GPU with at least 120 GB of memory.</li><li style="margin:0 0 3px;">On Sarvam&#39;s internal cybersecurity benchmark, Prism scored 89.0% accuracy.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Teams automating routine classification or routing decisions, such as agent-run checks, security triage or support intent routing, can fine-tune and self-host a fast model whose confidence scores, by the company&#39;s own evaluation, can be used to decide when to act automatically.</p>
+<a href="https://www.sarvam.ai/blogs/sarvam-prism/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sarvam AI post &rarr;</a></div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Dharma AI</strong>
+        &mdash; 2B-parameter LoRA adapter on DharmaOCR-LITE extracts typed JSON fields from documents, claiming to beat frontier LLMs at lower cost. <a href="https://huggingface.co/blog/Dharma-AI/dharma-field-extractor" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Collinear AI</strong>
+        &mdash; Public 100-task cyber benchmark for finding and fixing CWE vulnerabilities; Gemini 4 Argon leads at 67.8% pass@1. <a href="https://huggingface.co/blog/cwe-bench" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">OpenAI</strong>
+        &mdash; OpenAI announced it will acquire Pierre Computer Company to expand Codex&#39;s code building and review tools. <a href="https://openai.com/index/openai-to-acquire-pierre" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Ai2 (Allen Institute)</strong>
+        &mdash; Ai2 launches NeuralGCM+ climate modeling initiative, funded by Google.org, to build open long-term climate projection models. <a href="https://allenai.org/blog/google-climate-partnership" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google DeepMind</strong>
+        &mdash; Google DeepMind releases Cheminformatics Skills for Antigravity, enabling agents to curate chemistry data and propose rigidified macrocycles. <a href="https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">NVIDIA</strong>
+        &mdash; NVIDIA outlines AI tools for chip fabs, citing partner speedups in COMSOL, Applied Materials, Siemens, Lam and Advantest workflows. <a href="https://blogs.nvidia.com/blog/ai-semiconductor-fabs/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Cohere</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(Canada)</span>
+        &mdash; Embed 5 and Rerank 5 retrieval models are available on OpenRouter with a RAG pipeline tutorial. <a href="https://cohere.com/blog/embed-rerank-5-openrouter" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">TII (Falcon)</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(UAE)</span>
+        &mdash; TII and Naval Group agree to explore joint development and commercialization of uncrewed underwater vehicles. <a href="https://www.tii.ae/news/euronaval-2026-naval-group-and-technology-innovation-institute-tii-sign-agreement-pool-their" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>
