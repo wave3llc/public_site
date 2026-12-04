@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>Intuit and OpenAI&#39;s AI security reviewer: 87% of findings fixed</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="Intuit says 87% of the security flaws flagged by NightFalcon, the AI reviewer it built with OpenAI, were real and got fixed, and it has made the tool free for other companies to use. Elsewhere this…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-12-04.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="Intuit and OpenAI&#39;s AI security reviewer: 87% of findings fixed">
+<meta property="og:description" content="Intuit says 87% of the security flaws flagged by NightFalcon, the AI reviewer it built with OpenAI, were real and got fixed, and it has made the tool free for other companies to use. Elsewhere this…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-12-04.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-12-04.png?v=f0d87526">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: Intuit and OpenAI&#39;s AI security reviewer: 87% of findings fixed">
+<meta property="article:published_time" content="2026-12-04">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Intuit and OpenAI&#39;s AI security reviewer: 87% of findings fixed">
+<meta name="twitter:description" content="Intuit says 87% of the security flaws flagged by NightFalcon, the AI reviewer it built with OpenAI, were real and got fixed, and it has made the tool free for other companies to use. Elsewhere this…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-12-04.png?v=f0d87526">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Plus: law firm Pillsbury taps past deal work with ChatGPT, and NVIDIA&#39;s healthcare customers report results</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">What&#39;s new in AI and how leading companies are using it. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 16</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Friday, December 4, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> Intuit says 87% of the security flaws flagged by NightFalcon, the AI reviewer it built with OpenAI, were real and got fixed, and it has made the tool free for other companies to use. Elsewhere this week, law firm Pillsbury is using ChatGPT Enterprise to put its past deal work at lawyers&#39; fingertips, and NVIDIA&#39;s healthcare customers described gains in X-ray reading, virtual nursing and drug design. On the tools front, Google Meet now offers faster live translation and short AI video recaps of meetings, and AWS and MiniMax unveiled new chips and models aimed at making AI cheaper to run.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+      <a href="https://openai.com/business/customer-stories/intuit" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">Intuit and OpenAI build AI security reviewer NightFalcon; Intuit says 87% of its findings were real flaws that got fixed</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">I</span>ntuit worked with OpenAI to build NightFalcon, an AI system that checks how business rules and access permissions hold up across connected software services and flags security gaps for engineers to fix. Intuit says 87% of the system&#39;s findings in its own use were confirmed vulnerabilities that were fixed, with the rest judged harmless. Intuit has released NightFalcon as open source (free for others to use and modify) so other security teams can build on it.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Intuit says 87% of NightFalcon&#39;s findings were confirmed vulnerabilities that were fixed; the rest were judged harmless.</li><li style="margin:0 0 3px;">The most common issues found were gaps in who is allowed to do what, excessive permissions, and missing login checks.</li><li style="margin:0 0 3px;">Intuit has made NightFalcon freely available as open source for other security teams.</li><li style="margin:0 0 3px;">Intuit says the tool frees its security engineers to focus on design flaws and building security in early.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> As AI speeds up how much code teams ship, leaders need to decide whether their security review capacity can keep pace, and whether a free, open-source tool like this could ease that load without adding headcount.</p>
+      <a href="https://openai.com/business/customer-stories/intuit" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">AI in Practice</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="https://openai.com/business/customer-stories/pillsbury" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Law firm Pillsbury uses ChatGPT Enterprise to help lawyers tap the firm&#39;s past deal work</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Pillsbury Winthrop Shaw Pittman, a law firm advising on business and regulatory matters, uses ChatGPT Enterprise and aims to let lawyers draw on the firm&#39;s accumulated knowledge, such as how it worded a given provision in comparable past M&amp;A deals. Chief AI Officer Oz Benamram describes AI finding matching past matters, comparing provisions and surfacing the most common wording, with answers tied to their sources so lawyers can check them and keep final judgment. The post describes an ambition and approach rather than measured results.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Pillsbury uses OpenAI&#39;s ChatGPT Enterprise.</li><li style="margin:0 0 3px;">The goal is for AI to find comparable past matters, compare provisions and surface the most common wording for lawyers to consider.</li><li style="margin:0 0 3px;">Benamram says the firm&#39;s AI tools tie every answer to its source so lawyers can verify it.</li><li style="margin:0 0 3px;">Reinventing the M&amp;A process itself is a longer-term direction, not a current reality.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For any firm whose value rests on expertise, it raises the question of whether past work is organized well enough for AI to make it searchable and reusable, and how to keep professionals accountable for the final call.</p>
+<a href="https://openai.com/business/customer-stories/pillsbury" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">NVIDIA showcases healthcare customers using its AI tools for X-ray reading, virtual nursing and rapid drug design</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">At NVIDIA&#39;s GTC Washington, D.C. event, healthcare director Rory Kelleher argued that hospitals and drug makers need specialized AI agents, citing a projected shortage of 11 million healthcare workers by 2030. Customers described results: Radiology Partners says its chest X-ray models improved detection, Therna Biosciences says it designed a personalized medicine for a sick baby in three weeks, and virtual nursing company Nesa says its programs see fewer injury-causing falls. Aidoc said it is working to bring its scan-flagging tools to Veterans Affairs medical centers.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Radiology Partners reports AI-assisted chest X-ray review improved detection by over 40% on average, based on its own retrospective study of 100,000 X-rays.</li><li style="margin:0 0 3px;">Therna Biosciences says its AI system designed a personalized medicine for a sick baby in three weeks, versus a process that traditionally took years.</li><li style="margin:0 0 3px;">Nesa&#39;s virtual nursing platform is in about 8,000 patient rooms, with each virtual nurse at UT Health San Antonio supporting about a dozen patients.</li><li style="margin:0 0 3px;">Nesa reports 38% fewer falls causing injury across its care programs.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Healthcare leaders facing staff shortages should weigh whether AI-assisted triage, virtual nursing or AI-driven research can extend their existing teams, and what evidence and security reviews they would require before deploying them.</p>
+<a href="https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">New Tools &amp; Launches</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Amazon &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 4</div>
+<a href="https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">AWS unveils Trainium4 AI chip, claiming 10x the computing power of its predecessor and lower-cost AI responses</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">At re:Invent 2026, Amazon described Trainium4, its next in-house AI chip for building and running AI models, due in the second half of next year. Amazon says it delivers 10x the computing power of Trainium3, plus a new compression method that lets AI models run cheaper or at higher quality, and it also introduced Trainium3SR, a chip aimed at very fast AI responses for agents. Amazon also says AI agents helped its own engineers cut a months-long chip design task to under a week, producing a circuit it says is 30% more energy efficient.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Amazon says Trainium4 offers 10x the compute of Trainium3 and will be available in the second half of next year.</li><li style="margin:0 0 3px;">Amazon says AI agents cut a chip-tuning task from months to under a week, yielding a circuit 30% more energy efficient.</li><li style="margin:0 0 3px;">Amazon says its new compression method shrank the AI&#39;s working memory of a conversation 3.5x with little loss of quality, lowering cost per request.</li><li style="margin:0 0 3px;">The new Trainium3SR chip targets very fast responses for AI agents, with Amazon citing speeds above 2,500 words-or-word-fragments per second on several models.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If Amazon&#39;s claims hold, companies running AI on AWS may get cheaper or faster AI responses, which bears on whether to commit workloads to Amazon&#39;s own chips rather than other chip suppliers when planning AI infrastructure for next year.</p>
+<a href="https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Amazon post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Workspace &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Meet upgrades live speech translation, cutting the wait for translated audio to under two seconds</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google is upgrading real-time speech translation in Google Meet to its new Gemini 4 Live Translate model, which it says nearly halves the delay before translated speech begins and improves accuracy while keeping each speaker&#39;s tone and pacing. The upgrade applies automatically to eligible Business, Enterprise, Frontline, education and consumer AI plans, covering 63 languages. Rollout begins December 2, 2026 and may take up to 15 days to reach all users.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Google says the typical wait before translated speech starts drops from over three seconds to under two seconds.</li><li style="margin:0 0 3px;">Translation covers 63 languages across web, Android and iOS.</li><li style="margin:0 0 3px;">The upgrade requires no admin action and rolls out automatically to eligible Workspace editions.</li><li style="margin:0 0 3px;">Rollout starts December 2, 2026 and can take up to 15 days.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If your teams run meetings across languages, this raises the question of whether built-in translation in your existing Workspace plan can reduce spending on interpreters or separate translation tools, and which staff need eligible licenses.</p>
+<a href="http://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Workspace post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Workspace &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Meet now turns recorded meetings into short AI-narrated video recaps</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google Meet now automatically creates a short video recap of meetings when both recording and the &#34;Take notes for me&#34; feature are on, combining an AI-narrated summary with key clips so people who missed the meeting can catch up in minutes. The recap is linked in the follow-up email, Calendar event, Chat and meeting notes, and meeting owners can edit it in Google Vids. It began rolling out on December 2, 2026 to business, enterprise and some consumer and education plans, for English-language meetings only.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Recaps let teammates skip full recordings and transcripts and get key takeaways in minutes.</li><li style="margin:0 0 3px;">There is no admin on/off control at launch; one is promised for early 2027.</li><li style="margin:0 0 3px;">Recaps follow existing recording retention and sharing rules and are stored in Google Drive.</li><li style="margin:0 0 3px;">Rollout began December 2, 2026 and is limited to English-language meetings at launch.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Because recaps are on by default and there is no admin switch until early 2027, companies on eligible Workspace plans should decide now whether AI-generated meeting videos fit their recording, retention and sharing policies.</p>
+<a href="http://workspaceupdates.googleblog.com/2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Workspace post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google lets developers change an AI agent&#39;s rules and tools mid-conversation without paying to reprocess the whole session</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google has released a preview feature in its Gemini API that lets businesses give a running AI agent new instructions or change which actions it can take partway through a conversation. Previously, doing this either weakened the instructions or forced the system to reread the entire conversation, adding cost and delay; Google says earlier parts of the conversation now stay stored and reusable. It is available in public preview for all Gemini 4 models, with support for Google&#39;s Gemini Enterprise Agent Platform coming later.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The feature has no separate fee; new instructions are billed at the model&#39;s standard rate, and earlier parts of the conversation can still get the lower stored-content rate.</li><li style="margin:0 0 3px;">It is in public preview across all Gemini 4 models, with enterprise platform support still to come.</li><li style="margin:0 0 3px;">Mid-session instructions carry the same authority as the agent&#39;s original rules and override user messages.</li><li style="margin:0 0 3px;">Google advises companies to still verify every action the agent attempts before carrying it out.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Companies running long customer-service or operations agents should ask whether rules such as refund freezes, permission changes or outages can now be enforced mid-session more cheaply, while keeping their own backend checks on every action the agent takes.</p>
+<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Black Forest Labs &nbsp;·&nbsp; Germany &nbsp;·&nbsp; Dec 3</div>
+<a href="https://bfl.ai/blog/flux-3-1" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Black Forest Labs releases FLUX 3.1 Image, a faster, lower-cost image generator and editor aimed at high-volume business use</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">German AI lab Black Forest Labs has launched FLUX 3.1 Image, a tool that creates and edits images in about 3 seconds and is pitched at retailers building product catalogs and studios producing concept art and storyboards. It adds brush-over editing that changes only a selected area, keeps products and people consistent across many images, and can update text within images. The company says it ranks above Google&#39;s Nano Banana 2.1 in independent quality rankings; it is available now through Black Forest Labs&#39; Image Studio and its API (the interface developers use to plug it into their own software), with an option to license and customize the model on a company&#39;s own systems.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Images are generated in 3 seconds at standard resolution and in under 15 seconds at 4K.</li><li style="margin:0 0 3px;">The company says the model scores above Google&#39;s Nano Banana 2.1 in third-party rankings.</li><li style="margin:0 0 3px;">Available today, with an option to license the model and customize it on company data to run on their own infrastructure.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For teams producing large volumes of product, marketing or creative imagery, this raises the question of whether per-image pricing of a few cents, or licensing a model customized to their own brand and run in-house, could replace parts of current photography and design budgets.</p>
+<a href="https://bfl.ai/blog/flux-3-1" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Black Forest Labs post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Models &amp; Market</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">MiniMax &nbsp;·&nbsp; China &nbsp;·&nbsp; Dec 4</div>
+<a href="https://www.minimax.io/blog/m4" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">MiniMax releases M4 AI model at low prices, says it runs efficiently on Chinese chips and plans open release</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Chinese AI lab MiniMax has launched M4, its most capable model, which it says can write software, build 3D models, games, websites and videos, and leads Chinese and open-source models on most tasks it tested. It is available now through MiniMax&#39;s paid developer platform, a subscription plan and its MiniMax Code tool, and the company says it plans to publish the model openly for anyone to download within the next few weeks, after safety checks. MiniMax says the model was designed to run on domestic chips from Huawei and Alibaba&#39;s T-Head, and it has toned down certain hacking capabilities in the public version, offering a separate cybersecurity edition to approved security researchers.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Prices for developer access are $0.80 per million units of input text and $3.10 per million units of output text.</li><li style="margin:0 0 3px;">MiniMax says that on Huawei&#39;s 950DT chip, M4 handles three times the workload of a rival model running on NVIDIA&#39;s top hardware.</li><li style="margin:0 0 3px;">In a 24-hour test, MiniMax says M4 wrote a working web browser from scratch, totaling 120,000 lines of code.</li><li style="margin:0 0 3px;">Because the model found serious software vulnerabilities, MiniMax weakened some hacking abilities in the public version and will offer a separate security edition.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> A low-cost model built to run on Chinese hardware, soon downloadable for free, widens the options for companies weighing AI spending, while raising questions about vendor origin, data handling and the security risks MiniMax itself flagged.</p>
+<a href="https://www.minimax.io/blog/m4" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the MiniMax post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Research &amp; Other</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google rolls out three new Gemini 4 AI models across its business tools, Search and consumer products in November</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google&#39;s November roundup introduces three new Gemini 4 AI models: Carbon for the hardest, long-running projects, Neon for fast complex work, and Hydrogen for everyday coding and tasks. They are available to developers, enterprises and consumers through Google&#39;s developer tools, Gemini for Google Workspace and paid subscriptions. Google also announced a cheaper video-generation tool for Workspace, an experimental agent that maintains software after launch, new AI chips, and smart glasses arriving December 10.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Gemini 4 Neon is rolling out now to developers, Gemini for Google Workspace, and paid Google AI Pro and Ultra subscribers.</li><li style="margin:0 0 3px;">Google says its updated video tool, Gemini Omni 1.2 Flash, makes 15-second videos and costs 30% less.</li><li style="margin:0 0 3px;">Anyone with a Google account or Workspace subscription can make up to three short AI videos a month in Google Vids at no cost.</li><li style="margin:0 0 3px;">Stitch Loop, an experimental tool, connects to a company&#39;s code and live metrics to find bugs and propose fixes for human review.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> With Google placing new AI models and lower-cost video generation directly inside Workspace and Search, companies already paying for Google tools should decide whether to adopt these built-in features before buying separate AI products.</p>
+<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="https://www.anthropic.com/research/2026-midterms" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic reports record election use of Claude in the 2026 midterms, with most people seeking facts rather than voting advice</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic analyzed samples of US consumer Claude.ai conversations around the 2026 midterms and says more people used Claude than in any previous US election, with about 10% of conversations on Election Day touching on politics. Most people asked for information such as how to register or where candidates stood, but in lower-profile races like judicial contests and ballot measures, users were far more likely to ask for help weighing their choices. Anthropic says its safeguards directed users to nonpartisan voting resources and live Associated Press results, that flagged misuse was very rare, and that it banned hundreds of accounts for attempted election-related abuse.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">About 10% of US Claude.ai conversations on Election Day touched on politics, and more than 5% were about elections or voting.</li><li style="margin:0 0 3px;">About 21% of US Claude.ai users in the week around the election had at least one political conversation.</li><li style="margin:0 0 3px;">Requests for help weighing options were far more common in lower-profile races than in Senate races.</li><li style="margin:0 0 3px;">Anthropic banned hundreds of accounts tied to attempted election-related misuse, while flagged violations were a tiny share of conversations.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> As customers increasingly turn to AI assistants for high-stakes information, companies deploying or relying on these tools need to decide how they will ensure accuracy, neutrality and links to trusted sources, and how they will detect misuse such as fake news sites and undisclosed paid promotion.</p>
+<a href="https://www.anthropic.com/research/2026-midterms" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">NVIDIA &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 3</div>
+<a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Lambda reports cooler, faster AI data center networking after adopting NVIDIA&#39;s built-in optics design</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">At GTC Washington, D.C., NVIDIA networking chief Gilad Shainer described five networks the company uses to make racks of servers act as one computer, and highlighted a design called co-packaged optics, which builds the light-based data connection directly into the network switch chip to cut power use. Cloud provider Lambda, running more than 10,000 NVIDIA GPUs, compared the new design side by side with conventional plug-in optics and says delays fell 10% and the optics ran 15 degrees Celsius cooler, with no loss in speed or errors. NVIDIA says each switch converted is worth about $100,000 over three years because the saved power can run more GPUs.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">NVIDIA says optical networks consume nearly 10% of computing power today.</li><li style="margin:0 0 3px;">Lambda says delays fell 10% and the new optics ran 15 degrees Celsius cooler than conventional modules.</li><li style="margin:0 0 3px;">NVIDIA claims each converted switch is worth about $100,000 over three years.</li><li style="margin:0 0 3px;">Lambda&#39;s test ran on more than 10,000 NVIDIA Blackwell Ultra GPUs, and the company plans to expand use of the technology.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For companies building or renting large AI computing capacity, power and reliability are becoming the limiting costs, so networking choices may directly affect how much usable AI capacity a given budget and power supply can deliver.</p>
+<a href="https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the NVIDIA post &rarr;</a></div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google Research</strong>
+        &mdash; Open health AI model built on Gemma 4 adds medical tool calling and grounding, in 26B MoE and E4B sizes. <a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Ai2 (Allen Institute)</strong>
+        &mdash; Ai2 releases Molmo3-8B, an open vision-language model for 2D/3D grounding, depth, and spatial reasoning. <a href="https://huggingface.co/allenai/Molmo3-8B" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">NVIDIA</strong>
+        &mdash; NVIDIA describes its DSX platform for making AI data centers flexible to grid demand, with partners and water-saving cooling. <a href="https://blogs.nvidia.com/blog/grid-data-centers/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google Cloud</strong>
+        &mdash; Brazilian pharma firm Myralis reports faster supply chain reporting and a 1% sales lift using Gemini agents on Google Cloud. <a href="https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google Workspace</strong>
+        &mdash; Google Meet room devices get a redesigned agenda with larger meeting cards and a Book now option for free rooms. <a href="http://workspaceupdates.googleblog.com/2026/12/redesigned-homepage-agenda-for-google-meet-hardware-devices.html" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Amazon</strong>
+        &mdash; AWS honeypot study finds AI-targeted exploit attempts rose about 800% in 2026, including autonomous agent intrusions and MCP poisoning. <a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=rss" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">OpenAI</strong>
+        &mdash; OpenAI outlines three approaches to measuring model alignment: static evals, production monitoring, and adversarial agent testing. <a href="https://openai.com/index/how-we-measure-alignment" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Qwen (Alibaba)</strong> <span style="font:400 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;">(China)</span>
+        &mdash; Qwen releases open-weight Qwen4-35B-A3B, a 35B mixture-of-experts model with 1M-token context. <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>
