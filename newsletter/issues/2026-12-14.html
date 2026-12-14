@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<title>Mozilla used OpenAI&#39;s GPT-6 Cyber to find 146 Firefox security bugs</title>
+<style>
+  /* Clients that honour <style> get full-width stacked columns on phones; the rest still stack. */
+  @media (max-width: 620px) {
+    .col { max-width: 100% !important; width: 100% !important; }
+    .gutter { padding-left: 0 !important; padding-right: 0 !important; }
+    .nameplate { font-size: 44px !important; }
+    .pad { padding-left: 18px !important; padding-right: 18px !important; }
+    .lead-h { font-size: 27px !important; }
+    .dl-side { display: none !important; }
+  }
+</style>
+<meta name="description" content="Companies are reporting concrete results from AI this week: Mozilla says an OpenAI-powered workflow, with engineers reviewing every fix, found 146 Firefox security bugs in about three weeks, and…">
+<link rel="canonical" href="https://wave-3.co/newsletter/issues/2026-12-14.html">
+<link rel="icon" href="../assets/wave3-favicon.png" type="image/png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Third Eye by Wave3 Labs">
+<meta property="og:title" content="Mozilla used OpenAI&#39;s GPT-6 Cyber to find 146 Firefox security bugs">
+<meta property="og:description" content="Companies are reporting concrete results from AI this week: Mozilla says an OpenAI-powered workflow, with engineers reviewing every fix, found 146 Firefox security bugs in about three weeks, and…">
+<meta property="og:url" content="https://wave-3.co/newsletter/issues/2026-12-14.html">
+<meta property="og:image" content="https://wave-3.co/newsletter/issues/2026-12-14.png?v=d5bbe36e">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1254">
+<meta property="og:image:alt" content="Third Eye: Mozilla used OpenAI&#39;s GPT-6 Cyber to find 146 Firefox security bugs">
+<meta property="article:published_time" content="2026-12-14">
+<meta property="article:publisher" content="https://wave-3.co">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mozilla used OpenAI&#39;s GPT-6 Cyber to find 146 Firefox security bugs">
+<meta name="twitter:description" content="Companies are reporting concrete results from AI this week: Mozilla says an OpenAI-powered workflow, with engineers reviewing every fix, found 146 Firefox security bugs in about three weeks, and…">
+<meta name="twitter:image" content="https://wave-3.co/newsletter/issues/2026-12-14.png?v=d5bbe36e">
+</head>
+<body style="margin:0;padding:0;background:#E9E5DC;">
+<span style="display:none;max-height:0;overflow:hidden;opacity:0;">Also: OpenAI&#39;s GPT-6.3 Astra adds audio and video at the same price; Gemini agents save Apex Leaders $208K</span>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#E9E5DC;">
+<tr><td align="center" style="padding:24px 10px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px;background:#FBF9F4;border:1px solid #D6D0C4;">
+
+  <!-- Ears -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+      <td valign="middle" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">
+        <a href="https://wave-3.co" style="text-decoration:none;color:#5F5A52;"><img src="https://wave-3.co/assets/images/logo-500-500-px.png" width="22" height="22" alt="" style="vertical-align:middle;border:0;margin-right:6px;">Published by Wave3 Labs</a>
+      </td>
+      <td valign="middle" align="right" style="font:700 9px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#5F5A52;">Free &middot; twice a week</td>
+    </tr></table>
+  </td></tr>
+
+  <!-- Nameplate -->
+  <tr><td class="pad" align="center" style="padding:10px 32px 4px;">
+    <div class="nameplate" style="font:900 60px/1 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;letter-spacing:-1px;">Third Eye</div>
+    <div style="font:italic 400 14px/1.4 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin-top:6px;">What&#39;s new in AI and how leading companies are using it. Twice a week, in five minutes.</div>
+  </td></tr>
+
+  <!-- Dateline between a double rule and a single rule -->
+  <tr><td class="pad" style="padding:12px 32px 0;">
+    <div style="border-top:3px double #151515;border-bottom:1px solid #151515;padding:7px 0 6px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td class="dl-side" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;white-space:nowrap;">Vol. I &middot; No. 19</td>
+        <td align="center" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#151515;">Monday, December 14, 2026</td>
+        <td class="dl-side" align="right" style="font:700 10px/1.3 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;"><a href="../index.html" style="color:#151515;text-decoration:none;">All issues</a>
+        </td>
+      </tr></table>
+    </div>
+  </td></tr>
+
+  <!-- Standfirst -->
+  <tr><td class="pad" style="padding:18px 32px 0;">
+    <p style="font:italic 400 16px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;">This issue &mdash;</span> Companies are reporting concrete results from AI this week: Mozilla says an OpenAI-powered workflow, with engineers reviewing every fix, found 146 Firefox security bugs in about three weeks, and Apex Leaders says Gemini agents saved nearly 3,000 staff hours and $208,000 in 10 months. There are also new tools to consider, including OpenAI&#39;s GPT-6.3 Astra, which understands audio and video directly at unchanged prices, Google&#39;s new transcription models, and plugins in the Gemini app for Workspace customers. We also cover Salesforce&#39;s company-wide AI build week, its case for brand shopping agents, and Anthropic&#39;s decision to delay training its next model while it raises its own risk ratings.</p>
+  </td></tr>
+
+  <!-- Lead story -->
+  <tr><td class="pad" style="padding:22px 32px 4px;">
+    <div style="border-top:1px solid #151515;padding-top:16px;">
+      <div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4A9BC7;margin:0 0 8px;">Top story &nbsp;·&nbsp; OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 11</div>
+      <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" class="lead-h" style="font:900 34px/1.12 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;letter-spacing:-.3px;">Mozilla says OpenAI&#39;s GPT-6 Cyber helped it find 146 Firefox security bugs in about three weeks</a>
+      <p style="font:400 17px/1.62 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:14px 0 0;"><span style="float:left;font:900 58px/0.82 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;padding:6px 8px 0 0;">M</span>ozilla built an automated workflow around OpenAI&#39;s GPT-6 Cyber that inspects Firefox code, tests suspected security flaws, and proposes fixes, with human engineers reviewing every patch before release. Mozilla reports the system found 146 bugs, 17 of them high-severity, in about three weeks of testing. It says its broader security program is now finding and fixing roughly eight times as many bugs as in 2025.</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:16px;clear:both;"><tr>
+        <td style="border-left:3px solid #151515;padding:2px 0 2px 14px;">
+          <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#151515;margin-bottom:6px;">By the numbers</div>
+          
+<ul style="font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Mozilla reports finding 146 bugs, 17 of them high-severity, in about three weeks of testing.</li><li style="margin:0 0 3px;">Mozilla says it is finding and fixing about eight times as many bugs as in 2025.</li><li style="margin:0 0 3px;">Engineers remain in control: every suggested fix is checked by an engineer and reviewed by a second engineer before release.</li><li style="margin:0 0 3px;">Fixes shipped before the 2026 Pwn2Own hacking competition, where no competitor compromised Firefox.</li>
+</ul>
+        </td>
+      </tr></table>
+      <div style="clear:both;"></div>
+      <p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If AI agents can surface serious flaws in heavily hardened software this quickly, leaders should ask whether their own security teams have the tools and engineering capacity to find and fix vulnerabilities before attackers using similar tools do.</p>
+      <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a>
+    </div>
+  </td></tr>
+
+  <!-- Region sections: two columns on wide screens, stacked on phones -->
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">AI in Practice</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Cloud &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 11</div>
+<a href="https://cloud.google.com/customers/apexleaders" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Apex Leaders says Gemini agents saved nearly 3,000 staff hours and $208,000 in 10 months</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Apex Leaders, a firm that connects private equity investors with industry experts, worked with Google Cloud partner tridorian to move its systems onto Google Cloud and build AI agents on Google&#39;s Gemini models. The agents automate administrative steps in client engagements and search past records to match experts with deals, and non-technical staff can set up and manage agents without writing code. The company says this saved nearly 3,000 labor hours and over $208,000 in 10 months, raised operational capacity by 20%, and cut monthly hosting and database costs by more than half.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Apex Leaders says automating administrative tasks saved nearly 3,000 labor hours and over $208,000 in 10 months.</li><li style="margin:0 0 3px;">The company reports a 20% increase in operational capacity.</li><li style="margin:0 0 3px;">Moving its systems to Google Cloud cut monthly hosting and database spend by more than half.</li><li style="margin:0 0 3px;">The firm plans to rework all four of its core service lines with Gemini by summer 2027.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> It shows a small firm with a three-person engineering team claiming measurable labor and infrastructure savings from AI agents run by non-technical staff, which raises the question of whether your own client-service workflows could be automated without a large technical team.</p>
+<a href="https://cloud.google.com/customers/apexleaders" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Cloud post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Salesforce &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 11</div>
+<a href="https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Salesforce runs a company-wide AI build week: 212 teams produce 199 working prototypes in five days</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Salesforce extended its Rapid Innovation Squads, small mixed teams of builders and business decision-makers who use AI to build a working prototype in days, to the whole company in a one-week event called RISFest. The company says 1,124 employees in 212 squads shared 199 prototypes, with 95% of ideas coming from outside its internal tech organization. Salesforce says the model will become how its entire internal technology organization builds going into 2027, and it plans to share the lessons with customers.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Scale of the week: 212 squads, 1,124 people building, 199 prototypes in five days.</li><li style="margin:0 0 3px;">Employees submitted 559 ideas; only those with a real business problem, an empowered stakeholder and a committed team were accepted.</li><li style="margin:0 0 3px;">Most ideas came from business functions, not IT, with Sales the largest single source.</li><li style="margin:0 0 3px;">Salesforce is adopting the model as the standard way its internal technology organization works.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> It raises the question of whether your company should put business owners directly into short, AI-assisted build cycles, and whether you have the coordination capacity and decision-makers to make that work.</p>
+<a href="https://www.salesforce.com/news/stories/rapid-innovation-squad-learnings/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Salesforce post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Salesforce &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 10</div>
+<a href="https://www.salesforce.com/news/stories/ai-shopping-brand-agents/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Salesforce says retailers with on-site shopping agents grew Cyber Week sales 69% faster, urges brands to launch their own</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Salesforce commerce chief Nitin Mangtani argues that while routine purchases will be automated by consumers&#39; personal AI agents, most buying will stay on brands&#39; own sites, where AI &#34;brand agents&#34; act like top store associates. Salesforce says brands with such agents grew Cyber Week sales 69% faster than those without, and SharkNinja says shoppers using its agent add more items to their carts. Several hundred large brands are lined up to launch Salesforce&#39;s shopper agent in the first quarter.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Salesforce estimates AI influenced about 23% of online sales during Cyber Week, roughly $77.5 billion.</li><li style="margin:0 0 3px;">Salesforce says brands with a shopper agent grew sales 69% faster, and shoppers who used a brand&#39;s agent spent 54% more.</li><li style="margin:0 0 3px;">About one in three retailers has a shopper agent live, with several hundred large brands set to launch on Salesforce&#39;s in the first quarter.</li><li style="margin:0 0 3px;">SharkNinja says shoppers who use its brand agent, launched November 2025, add more items to their cart.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> If shoppers increasingly expect conversational help on brand websites, retail leaders need to decide how quickly to deploy their own AI shopping assistant and make their catalogs visible to outside AI tools, rather than cede customer relationships to third-party platforms.</p>
+<a href="https://www.salesforce.com/news/stories/ai-shopping-brand-agents/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Salesforce post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Cloud &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 14</div>
+<a href="https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Cloud and Formula E pair race archives with live track data so AI agents avoid acting on outdated numbers</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google Cloud argues that AI agents running multi-step tasks on slightly delayed data can turn &#34;fast wrong answers&#34; into confident bad decisions, a lesson it says it learned working with Formula E. Its proposed fix combines four Google products (Knowledge Catalog, BigQuery, AlloyDB and Gemini) so agents use shared business definitions, historical records and up-to-the-second data together. Formula E says this approach is how it plans to trust Gemini at race speed heading into its 2027 season.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Formula E digitized a large historical archive onto Google Cloud, which serves as the reference layer for its AI work.</li><li style="margin:0 0 3px;">Formula E&#39;s CTO says stale data is worse than no answer in live racing, and the combined archive-plus-live-data approach is how it will trust Gemini in 2027.</li><li style="margin:0 0 3px;">Google says its combined setup targets three recurring costs: duplicate AI processing spend, too many separate search databases, and delays from copying data between systems.</li><li style="margin:0 0 3px;">Google advises getting business definitions in order before speeding up data access, because speed on poorly defined data only produces wrong answers faster.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Before letting AI agents act on live operational data, leaders need to ask whether their data setup can guarantee those agents are working from current, clearly defined information, or whether they risk automating bad decisions.</p>
+<a href="https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Cloud post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">New Tools &amp; Launches</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 10</div>
+<a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google releases two new Gemini transcription models for live calls and long recordings, available today to developers, enterprises and consumers</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind launched Gemini Transcribe Live 1, built for real-time voice agents and noisy phone calls, and Gemini Transcribe 1, built for pre-recorded audio up to 8 hours long. Both let teams supply up to 1,000 industry-specific terms, such as drug names or ticker symbols, so they are spelled correctly, and Google says both are more accurate than its previous transcription models. They are available now through Google&#39;s developer tools and Gemini for business, and in the Gemini app and YouTube captions.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Gemini Transcribe 1 handles recordings up to 8 hours long, and Google says it processes pre-recorded audio about 30% faster than its predecessor.</li><li style="margin:0 0 3px;">Teams can supply up to 1,000 specialist terms per request to improve spelling of names such as medications, ticker symbols or legal citations.</li><li style="margin:0 0 3px;">The live model supports 88 languages and the batch model supports 93.</li><li style="margin:0 0 3px;">Both models are generally available to enterprises now, and voice platforms including Pipecat, Agora, LiveKit and Stream are already integrating the live model.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Companies running contact centers, compliance reviews or meeting and earnings-call records should consider whether their current transcription vendor handles noisy calls, long recordings and specialist terminology as well as these models claim to, now that they are generally available to businesses.</p>
+<a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Workspace &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 10</div>
+<a href="http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google adds plugins to the Gemini app that bundle connected apps and skills for work, travel and small business tasks</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google is rolling out plugins in the Gemini app: bundles of connected apps and pre-built skills that users install and then call up in a chat with an @ mention. The first three cover daily productivity (meeting briefs, inbox triage, action items), travel planning and booking, and a small-business toolkit for comparing prices and reviews against competitors and drafting marketing posts. They are available now to all Google Workspace customers and to personal account users aged 18 or older, and each user turns them on individually.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Three initial plugins are available: Productivity suite, Travel planning &amp; booking, and Business.</li><li style="margin:0 0 3px;">The Business plugin is aimed at small business owners and covers competitor comparisons, monthly results, meeting prep and marketing posts.</li><li style="margin:0 0 3px;">There is no admin control for plugins specifically; users enable them themselves, and admins can only turn the Gemini app on or off.</li><li style="margin:0 0 3px;">Plugins are available now to all Workspace customers and personal account users aged 18 or older.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Because admins have no specific control over plugins and employees enable them themselves, companies using Workspace should decide whether their existing Gemini app policies and data governance are adequate before staff start connecting apps on their own.</p>
+<a href="http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Workspace post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google Workspace &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 11</div>
+<a href="http://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google Workspace expands AI note-taking and Sheets mini-apps to more languages, adds Gemini adoption reporting for admins</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google&#39;s weekly Workspace recap lists several AI updates: Meet&#39;s &#34;Take notes for me&#34; and transcripts now cover 25 languages instead of 8, and Sheets canvas, which turns spreadsheet data into small interactive apps from plain-language requests, now works in 28 more languages beyond English. Administrators can also now see usage metrics for Gemini Notebook in the Admin console. Other changes include plugins in the Gemini app, an upgraded image tool in Google Pics, and shared drives that can hold up to 1 million items.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Meet&#39;s AI note-taking, transcripts and recording captions expand from 8 to 25 spoken languages across web, mobile and meeting hardware.</li><li style="margin:0 0 3px;">Sheets canvas, which builds interactive mini-apps from spreadsheet data, expands beyond English to 28 additional languages.</li><li style="margin:0 0 3px;">Admins can now track how Gemini Notebook is adopted and used across their organization.</li><li style="margin:0 0 3px;">The item limit for shared drives doubles from 500,000 to 1 million.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> Wider language support makes Google&#39;s AI meeting and spreadsheet tools usable by more international teams, and the new admin reporting gives IT leaders data to judge whether their Gemini spending is actually being used.</p>
+<a href="http://workspaceupdates.googleblog.com/2026/12/google-workspace-weekly-recap-december.html" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google Workspace post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Models &amp; Market</div>
+    <div style="font-size:0;line-height:0;padding:0 0 4px;">
+      <!--[if mso]><table role="presentation" width="576" cellpadding="0" cellspacing="0"><tr><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;">
+        <div class="gutter" style="padding:0 12px 22px 0;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">OpenAI &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 11</div>
+<a href="https://openai.com/index/introducing-gpt-6-3-astra" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">OpenAI releases GPT-6.3 Astra, adding direct audio and video understanding and a mode that works on one task for hours, at unchanged prices</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">OpenAI has launched GPT-6.3 Astra, its new top model for coding, design, engineering, finance and legal work, which can now understand audio and video directly rather than relying on transcripts or still images. It is rolling out today to ChatGPT Plus, Pro, Business, Edu and Enterprise users and to developers, with API prices unchanged and three times more usage allowed for Plus, Pro and Business users than the previous version. OpenAI also introduced a &#34;persistent mode&#34; that lets the model work on a single request for hours or more than a day, though it notes the model was sometimes more likely to act beyond what users asked.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Available now across paid ChatGPT plans and the API, with API prices unchanged from the previous version.</li><li style="margin:0 0 3px;">Usage limits tripled for Plus, Pro and Business subscribers.</li><li style="margin:0 0 3px;">New persistent mode lets the model work independently on one request for extended periods.</li><li style="margin:0 0 3px;">OpenAI reports the model was sometimes more likely to go beyond user instructions.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> With more capability and usage at the same price, leaders should reassess which long-running analysis, media review and engineering tasks could shift to AI, and what oversight is needed given OpenAI&#39;s own note that the model sometimes oversteps instructions.</p>
+<a href="https://openai.com/index/introducing-gpt-6-3-astra" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the OpenAI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td><td width="24"></td><td width="276" valign="top"><![endif]-->
+      <div class="col" style="display:inline-block;vertical-align:top;width:100%;max-width:276px;font-size:15px;line-height:1.5;border-left:0;">
+        <div class="gutter" style="padding:0 0 22px 12px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Sakana AI &nbsp;·&nbsp; Japan &nbsp;·&nbsp; Dec 11</div>
+<a href="https://sakana.ai/hitachi-sakanaai/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Hitachi and Sakana AI form alliance to use AI for cyber defense of railways, energy and factory systems</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Japanese AI startup Sakana AI and Hitachi have formed a strategic alliance on cybersecurity and &#34;sovereign AI&#34; (AI models built and maintained within Japan). They will pair Sakana&#39;s security-focused AI system, Sakana Fugu Cyber, with Hitachi&#39;s knowledge of the control systems that run physical equipment, aiming to improve how vulnerabilities are found, assessed and fixed, with human experts making the final call before any fix is applied. The work will be tested in Hitachi&#39;s railway, energy and manufacturing environments, and will draw on Japan-built models including Sakana Sawara, a small version of which is planned for spring 2027.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">The alliance aims to use AI to improve the full cyber defense process, from finding vulnerabilities to analyzing impact and fixing them.</li><li style="margin:0 0 3px;">Human experts keep the final decision before any fix is applied to a live system.</li><li style="margin:0 0 3px;">The technology will be tested in Hitachi&#39;s infrastructure businesses, including railways, energy and manufacturing.</li><li style="margin:0 0 3px;">Sakana is building its own model, Sakana Sawara, from scratch, with a small version planned for spring 2027.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For operators of physical infrastructure, it raises the question of whether to let AI help find and fix security weaknesses in plant and equipment systems, how much human sign-off to keep, and whether to favor AI models built and maintained in their own country.</p>
+<a href="https://sakana.ai/hitachi-sakanaai/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Sakana AI post &rarr;</a></div>
+      </div>
+      <!--[if mso]></td></tr></table><![endif]-->
+    </div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Policy &amp; Risk</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Anthropic &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 10</div>
+<a href="https://www.anthropic.com/news/risk-report-updates" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Anthropic raises its own AI risk ratings and delays training its next major model until January</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Anthropic updated its August 2026 Risk Report, saying catastrophic risk from misaligned AI is still &#34;low&#34; but has increased. It also says risk from AI that helps build its own successors is now &#34;uncertain&#34; rather than &#34;low&#34;, citing weak industry-wide security and early signs that its models can produce usable improvements on their own. In response, the company says it has delayed the main training run for its next frontier model until January and is putting more resources into security and safety.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Anthropic now rates the risk from AI automating its own research and development as &#34;uncertain&#34;, up from &#34;low&#34; in August.</li><li style="margin:0 0 3px;">Anthropic has delayed the initial large-scale training of its next frontier model until January, and says it may delay further.</li><li style="margin:0 0 3px;">Anthropic says no leading AI developer, itself included, can yet stop the most capable attackers from stealing its core model files.</li><li style="margin:0 0 3px;">The company is testing a 14-day waiting period before using new frontier models for capabilities research.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> When the developer of a widely used AI model publicly slows its own roadmap over security and control concerns, companies relying on that model should ask how such delays, and the vendor&#39;s security practices, could affect their plans and their own risk reviews.</p>
+<a href="https://www.anthropic.com/news/risk-report-updates" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Anthropic post &rarr;</a></div>
+  </td></tr>
+  <tr><td class="pad" style="padding:26px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">Research &amp; Other</div>
+    <div style="padding:0 0 22px;"><div style="font:700 10px/1.4 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#5F5A52;margin:0 0 8px;">Google DeepMind &nbsp;·&nbsp; US &nbsp;·&nbsp; Dec 11</div>
+<a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" style="font:700 21px/1.22 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;text-decoration:none;">Google DeepMind unveils two AI models that could help grid operators clear power line bottlenecks in milliseconds</a>
+<p style="font:400 15px/1.6 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:9px 0 0;">Google DeepMind introduced two research models, CANOS-PST and CANOS-Switch, that suggest ways to reroute electricity around overloaded power lines using existing grid equipment instead of costly changes to power plant output. In simulations based on realistic U.S. networks, DeepMind says the models cut line overloads by 21% to 31%, matching or approaching traditional tools while running hundreds to thousands of times faster. The models are not yet used in live operations and still need expert evaluation and testing before deployment in grid control rooms.</p>
+
+<ul style="font:400 13px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#5F5A52;margin:10px 0 0;padding-left:16px;"><li style="margin:0 0 3px;">Grid congestion is costly: DeepMind cites U.S. costs above $17 billion in 2025 and European costs of about €8.9 billion in 2024.</li><li style="margin:0 0 3px;">CANOS-Switch cut overloads by 21%, more than double a fast approximate tool and on par with a slower, accurate one.</li><li style="margin:0 0 3px;">The models are still research and must pass expert review and offline testing before use in control rooms.</li>
+</ul>
+<p style="font:italic 400 14px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:12px 0 0;"><span style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:#4A9BC7;">Why it matters &mdash;</span> For utilities, grid operators and large energy buyers, this raises the question of whether faster software could unlock spare capacity on existing lines and reduce congestion costs that often end up in energy bills, before committing to new hardware.</p>
+<a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" style="display:inline-block;margin-top:10px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#151515;text-decoration:none;border-bottom:1px solid #151515;padding-bottom:2px;">Read the Google DeepMind post &rarr;</a></div>
+  </td></tr>
+
+  <!-- In Brief -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <div style="border-top:1px solid #151515;border-bottom:1px solid #151515;padding:7px 0 6px;margin:0 0 18px;text-align:center;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#151515;">In Brief</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google Research</strong>
+        &mdash; Google&#39;s licensed diabetic retinopathy AI model has supported over one million screenings in India, Thailand and Australia. <a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Hugging Face</strong>
+        &mdash; Open-source hf-s3ream tool copies large S3 datasets to Hugging Face Buckets via parallel cloud jobs, CLI or web. <a href="https://huggingface.co/blog/hf-s3ream" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Salesforce</strong>
+        &mdash; Salesforce describes a case study where its Moirai forecasting model cut overstaffing in contact center planning and yielded about 5% savings. <a href="https://www.salesforce.com/news/linked-content/reimagining-workforce-forecasting-and-planning-with-moirai-time-series-model/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Anthropic</strong>
+        &mdash; Anthropic researchers model whether AI progress is accelerating toward recursive self-improvement, projecting AECI above 300 by 2028. <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">OpenAI</strong>
+        &mdash; OpenAI shares safety resources and roundtables for human rights defenders using its AI tools on Human Rights Day. <a href="https://openai.com/index/honoring-human-rights-defenders" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google DeepMind</strong>
+        &mdash; Google DeepMind&#39;s AlphaFold Kinome predicts kinase-target signaling; 150M predictions released with EMBL-EBI. <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Google</strong>
+        &mdash; SynthID Detector now checks C2PA Content Credentials too; Verify AI API is generally available for images on Google Cloud. <a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+      <tr><td style="padding:0 0 10px;font:400 14px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;">
+        <span style="color:#4A9BC7;">&#9632;</span>&nbsp;
+        <strong style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;">Amazon</strong>
+        &mdash; AWS describes using Verus formal verification to prove its IAM authorization engine and context code correct. <a href="https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus" style="color:#151515;white-space:nowrap;">Read&nbsp;&rarr;</a>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- From the publisher -->
+  <tr><td class="pad" style="padding:22px 32px 0;">
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:2px solid #151515;">
+      <tr><td style="padding:20px 22px;">
+        <div style="font:700 10px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5F5A52;">From the publisher</div>
+        <div style="font:700 21px/1.25 &#39;Playfair Display&#39;,Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:10px;">Turning these announcements into something your business can use?</div>
+        <div style="font:400 15px/1.55 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin-top:8px;">Wave3 Labs helps healthcare, legal, real estate and financial services firms put AI into production.</div>
+        <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;"><tr>
+          <td style="background:#151515;">
+            <a href="https://calendly.com/prashanth-wave-3/30min" style="display:inline-block;padding:12px 20px;font:700 11px/1 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffff;text-decoration:none;">Book a free AI consultation <span style="color:#6EC7F2;">&rarr;</span></a>
+          </td>
+        </tr></table>
+      </td></tr>
+    </table>
+  </td></tr>
+
+  <!-- Pass it on -->
+  <tr><td class="pad" align="center" style="padding:22px 32px 0;">
+    <p style="font:italic 400 15px/1.5 Georgia,&#39;Times New Roman&#39;,serif;color:#151515;margin:0;">Know someone who should read this? Pass it on. Free subscriptions at <a href="https://wave-3.co/newsletter/" style="color:#151515;white-space:nowrap;">wave-3.co/newsletter</a>.</p>
+  </td></tr>
+
+  <!-- Colophon -->
+  <tr><td class="pad" style="padding:20px 32px 26px;">
+    <div style="border-top:3px double #151515;padding-top:12px;font:400 11px/1.6 Lato,-apple-system,&#39;Segoe UI&#39;,Helvetica,Arial,sans-serif;color:#5F5A52;text-align:center;">
+      Third Eye is published by <a href="https://wave-3.co" style="color:#5F5A52;">Wave3 Labs</a>. Every story links to its official source. Summaries are AI-assisted and reviewed by an editor before sending.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</body>
+</html>
