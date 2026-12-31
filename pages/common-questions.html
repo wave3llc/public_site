@@ -132,243 +132,39 @@
     }
     </script>
     
-    <style>
-        :root {
-            --primary: #6EC7F2;
-            --primary-dark: #4A9BC7;
-            --accent: #FF6B6B;
-            --dark: #1A1A1A;
-            --light: #F8F9FA;
-            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Lato', sans-serif;
-            line-height: 1.6;
-            color: var(--dark);
-            background-color: var(--light);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        /* Header */
-        .header {
-            background: var(--gradient);
-            color: var(--light);
-            padding: 2rem 0;
-            text-align: center;
-        }
-
-        .header h1 {
-            font-size: 3rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        .header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        /* Navigation */
-        .nav {
-            background: var(--light);
-            padding: 1rem 0;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            text-decoration: none;
-            color: var(--dark);
-        }
-
-        .logo img {
-            height: 40px;
-        }
-
-        .logo-text {
-            font-size: 1.5rem;
-            font-weight: 700;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-        }
-
-        .nav-links a {
-            color: var(--dark);
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--primary);
-        }
-
-        /* FAQ Section */
-        .faq-section {
-            padding: 4rem 0;
-        }
-
-        .faq-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .faq-item {
-            background: white;
-            padding: 2rem;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
-        }
-
-        .faq-item:hover {
-            transform: translateY(-5px);
-        }
-
-        .faq-item h3 {
-            color: var(--primary);
-            font-size: 1.3rem;
-            margin-bottom: 1rem;
-            font-weight: 600;
-        }
-
-        .faq-item p {
-            color: var(--dark);
-            line-height: 1.7;
-            margin: 0;
-        }
-
-        /* CTA Section */
-        .cta-section {
-            background: var(--gradient);
-            color: var(--light);
-            padding: 4rem 0;
-            text-align: center;
-        }
-
-        .cta-section h2 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .cta-section p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
-            opacity: 0.9;
-        }
-
-        .cta-button {
-            display: inline-block;
-            padding: 1rem 2rem;
-            background: var(--light);
-            color: var(--primary);
-            text-decoration: none;
-            border-radius: 50px;
-            font-weight: 600;
-            transition: transform 0.3s ease;
-        }
-
-        .cta-button:hover {
-            transform: translateY(-2px);
-        }
-
-        /* Footer */
-        .footer {
-            background: var(--dark);
-            color: var(--light);
-            padding: 2rem 0;
-            text-align: center;
-        }
-
-        /* Mobile Responsive */
-        @media (max-width: 768px) {
-            .header h1 {
-                font-size: 2rem;
-            }
-
-            .nav-links {
-                display: none;
-            }
-
-            .faq-grid {
-                grid-template-columns: 1fr;
-                gap: 1.5rem;
-            }
-
-            .faq-item {
-                padding: 1.5rem;
-            }
-
-            .cta-section h2 {
-                font-size: 2rem;
-            }
-        }
-    </style>
-    <style>
-        /* Between the phone menu (<=768px) and wide screens, give the nine menu items room. */
-        @media (min-width: 769px) and (max-width: 1100px) {
-            .nav-links { gap: 1.1rem; }
-            .nav-links a { font-size: 0.9rem; }
-            .logo, .logo span { white-space: nowrap; }
-        }
-        @media (min-width: 769px) and (max-width: 920px) {
-            .nav-links { gap: 0.7rem; }
-            .nav-links a { font-size: 0.82rem; }
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="nav">
-        <div class="container">
-            <div class="nav-container">
-                <a href="../index.html" class="logo">
-                    <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
-                    <span class="logo-text">Wave3 Labs</span>
-                </a>
-                <div class="nav-links">
-                    <a href="../index.html#solutions">Solutions</a>
-                    <a href="../index.html#services">Services</a>
-                    <a href="../index.html#industries">Industries</a>
-                    <a href="../index.html#faq">Faq</a>
-                    <a href="blog.html">Blog</a>
-                    <a href="/newsletter/">Newsletter</a>
-                    <a href="../index.html#contact">Contact</a>
-                </div>
+    <nav class="nav-container">
+        <div class="nav-content">
+            <a href="../index.html" class="logo">
+                <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
+                <span class="logo-text">Wave3 Labs</span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+            <div class="nav-links">
+                <a href="../index.html#solutions">Solutions</a>
+                <a href="../index.html#services">Services</a>
+                <a href="../index.html#industries">Industries</a>
+                <a href="../index.html#about">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="/newsletter/">Newsletter</a>
+                <a href="../index.html#contact">Contact</a>
+                <a href="https://calendly.com/prashanth-wave-3/30min" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
             </div>
         </div>
     </nav>
 
     <!-- Header -->
-    <header class="header">
-        <div class="container">
+    <header class="page-hero">
+        <div class="wrap">
             <h1>Common Questions About AI Adoption for Small Business</h1>
             <p>Get expert answers to the most frequently asked questions about AI adoption, costs, benefits, and best practices for small and medium-sized businesses.</p>
         </div>
@@ -376,74 +172,74 @@
 
     <!-- FAQ Section -->
     <section class="faq-section">
-        <div class="container">
+        <div class="wrap">
             <div class="faq-grid">
-                <div class="faq-item">
-                    <h3>What is an AI adoption agency, and why would a small business need one?</h3>
+                <details class="faq-item">
+                    <summary><h3>What is an AI adoption agency, and why would a small business need one?</h3></summary>
                     <p>An AI adoption agency helps businesses figure out which AI tools actually fit their day-to-day operations, then implements and trains the team on them. Small and medium-sized businesses usually don't have an in-house data science team, so an AI adoption agency like Wave3 Labs does that work for them.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How can AI help a small healthcare or wellness practice improve patient care?</h3>
+                <details class="faq-item">
+                    <summary><h3>How can AI help a small healthcare or wellness practice improve patient care?</h3></summary>
                     <p>AI can automate patient intake and scheduling, send appointment reminders, and handle routine patient questions, freeing up a small front-desk team to focus on the patients in front of them rather than paperwork.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What are the benefits of AI chatbots for a small business?</h3>
+                <details class="faq-item">
+                    <summary><h3>What are the benefits of AI chatbots for a small business?</h3></summary>
                     <p>AI chatbots provide 24/7 customer support, reduce response times, handle multiple inquiries simultaneously, and can be trained on your specific business knowledge — without you hiring extra staff. They improve customer satisfaction while reducing operational costs.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How long does AI adoption take for a small business?</h3>
+                <details class="faq-item">
+                    <summary><h3>How long does AI adoption take for a small business?</h3></summary>
                     <p>Most small business AI projects move faster than enterprise rollouts. A chatbot or simple automation can be live in 2-4 weeks. A custom AI assistant trained on your business knowledge usually takes 4-8 weeks. We scope a realistic timeline during your free consultation.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What industries and business sizes can benefit from AI automation?</h3>
+                <details class="faq-item">
+                    <summary><h3>What industries and business sizes can benefit from AI automation?</h3></summary>
                     <p>Healthcare and wellness practices, legal and professional services firms, real estate teams, and retail or local service businesses all benefit from AI automation at small-business scale. Each has unique use cases — from patient intake in a clinic to lead follow-up for a real estate team.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How much does AI implementation cost for a small business?</h3>
+                <details class="faq-item">
+                    <summary><h3>How much does AI implementation cost for a small business?</h3></summary>
                     <p>Costs vary with scope, but most small business AI projects we run fall between $2,000 and $20,000 — a chatbot or single workflow automation on the lower end, a custom AI assistant or multi-system integration on the higher end. We give you a clear estimate before any work begins, with no enterprise-style minimums.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you provide ongoing support after AI implementation?</h3>
+                <details class="faq-item">
+                    <summary><h3>Do you provide ongoing support after AI implementation?</h3></summary>
                     <p>Yes, we offer ongoing support including monitoring, performance tune-ups, training for your team, and updates as your business changes. Our support is scoped to fit a small business budget, not an enterprise retainer.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How do you ensure AI solutions are secure and compliant?</h3>
+                <details class="faq-item">
+                    <summary><h3>How do you ensure AI solutions are secure and compliant?</h3></summary>
                     <p>We build in data encryption, access controls, and compliance with standards like HIPAA, GDPR, and SOC 2 where relevant — the same security practices used at enterprise scale, applied to a small business setup.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What is the ROI of AI adoption for a small business?</h3>
+                <details class="faq-item">
+                    <summary><h3>What is the ROI of AI adoption for a small business?</h3></summary>
                     <p>Most small business AI projects we implement pay for themselves within months through time saved on admin work, fewer missed leads, and faster customer response — not the multi-year payback periods associated with large enterprise systems.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>Do you work with really small teams or solo founders?</h3>
+                <details class="faq-item">
+                    <summary><h3>Do you work with really small teams or solo founders?</h3></summary>
                     <p>Yes — a large share of our clients are solo founders and small teams. We scope projects to match your size and budget rather than pushing a one-size-fits-enterprise package.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>What makes Wave3 Labs different from other AI consultants?</h3>
+                <details class="faq-item">
+                    <summary><h3>What makes Wave3 Labs different from other AI consultants?</h3></summary>
                     <p>We bring enterprise-grade AI experience — our founder led engineering and AI initiatives at Netflix and Yahoo! — and apply it specifically to small and medium-sized businesses, at small-business pricing and timelines.</p>
-                </div>
+                </details>
 
-                <div class="faq-item">
-                    <h3>How do you measure the success of an AI adoption project?</h3>
+                <details class="faq-item">
+                    <summary><h3>How do you measure the success of an AI adoption project?</h3></summary>
                     <p>We agree on simple, practical metrics up front — hours saved per week, response time, leads followed up — and track them against a baseline so you can see the impact in terms that matter to a small business, not an enterprise dashboard.</p>
-                </div>
+                </details>
             </div>
         </div>
     </section>
 
     <!-- CTA Section -->
     <section class="cta-section">
-        <div class="container">
+        <div class="wrap">
             <h2>Still Have Questions?</h2>
             <p>Our AI experts are here to help you understand how AI can transform your business. Book a free consultation to discuss your specific needs and get personalized answers.</p>
             <a href="../index.html#contact" class="cta-button">Get Free Consultation</a>
@@ -452,9 +248,30 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Wave3 Labs. All rights reserved. | <a href="privacy_policy.html" style="color: var(--light);">Privacy Policy</a></p>
+        <div class="wrap">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
+                    <span>Wave3 Labs</span>
+                </div>
+                <div class="footer-links">
+                    <a href="../index.html#solutions">Solutions</a>
+                    <a href="../index.html#services">Services</a>
+                    <a href="../index.html#industries">Industries</a>
+                    <a href="../index.html#faq">FAQ</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="/newsletter/">Newsletter</a>
+                    <a href="../index.html#about">About</a>
+                    <a href="../index.html#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Wave3 LLC · Seattle, WA | Santa Monica, CA | Registered in Wyoming, USA</p>
+                <p>© Copyright 2026. All Rights Reserved.</p>
+                <a href="privacy_policy.html">Privacy Policy</a> · <a href="terms_conditions.html">Terms &amp; Conditions</a>
+            </div>
         </div>
     </footer>
+    <script src="../assets/js/site.js"></script>
 </body>
 </html>

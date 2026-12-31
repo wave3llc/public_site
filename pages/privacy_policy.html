@@ -15,171 +15,37 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
 
-    <style>
-        :root {
-            --brand-accent: #6EC7F2;
-            --primary: #2D7DAE;
-            --primary-dark: #1F5C85;
-            --accent: #FF6B6B;
-            --dark: #F4F7FA;
-            --light: #1A1A1A;
-            --gradient: linear-gradient(135deg, var(--brand-accent) 0%, var(--primary) 100%);
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: 'Lato', Arial, Helvetica, sans-serif;
-            background: var(--dark);
-            color: var(--light);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
-
-        /* Nav */
-        .nav-container {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            background: #FFFFFF;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-            border-bottom: 1px solid rgba(0,0,0,0.06);
-            padding: 1rem 0;
-        }
-
-        .nav-content {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-left: 0.5rem;
-            padding-right: 2rem;
-        }
-
-        .logo { display: flex; align-items: center; gap: 1.25rem; padding: 0.25rem 0; text-decoration: none; }
-        .logo img { height: 56px; width: auto; margin-right: 1rem; box-shadow: 0 2px 8px rgba(0,0,0,0.12); border-radius: 12px; }
-        .logo-text { font-size: 1.5rem; font-weight: 700; color: var(--light); }
-
-        .nav-links { display: flex; gap: 2rem; }
-        .nav-links a { color: var(--light); text-decoration: none; font-weight: 500; transition: color 0.3s ease; }
-        .nav-links a:hover { color: var(--primary); }
-
-        @media (max-width: 768px) {
-            .nav-links { display: none; }
-            .logo img { height: 40px; }
-            .logo-text { font-size: 1.2rem; }
-            .nav-content { padding-left: 0.25rem; padding-right: 1rem; }
-        }
-
-        /* Legal content */
-        .legal-hero {
-            padding: 7.5rem 0 2rem;
-            text-align: center;
-        }
-
-        .legal-hero h1 {
-            font-size: 2.75rem;
-            font-weight: 900;
-            background: var(--gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            margin-bottom: 0.75rem;
-        }
-
-        .legal-hero p { opacity: 0.75; font-size: 1.05rem; }
-
-        .legal-content {
-            max-width: 860px;
-            margin: 0 auto;
-            padding: 1rem 2rem 5rem;
-        }
-
-        .legal-content h2 {
-            color: var(--primary);
-            font-size: 1.5rem;
-            margin: 2.5rem 0 1rem;
-        }
-
-        .legal-content h2:first-of-type { margin-top: 1rem; }
-
-        .legal-content h3 {
-            color: var(--light);
-            font-size: 1.15rem;
-            margin: 1.75rem 0 0.75rem;
-        }
-
-        .legal-content p, .legal-content li {
-            opacity: 0.9;
-            margin-bottom: 1rem;
-        }
-
-        .legal-content ul { padding-left: 1.5rem; margin-bottom: 1rem; }
-        .legal-content li { margin-bottom: 0.6rem; }
-
-        .legal-content a { color: var(--primary); }
-
-        .legal-content strong { color: var(--light); }
-
-        .legal-divider {
-            border: none;
-            border-top: 1px solid rgba(0,0,0,0.08);
-            margin: 2.5rem 0;
-        }
-
-        .callout {
-            background: rgba(110, 199, 242, 0.08);
-            border: 1px solid rgba(110, 199, 242, 0.25);
-            border-radius: 12px;
-            padding: 1.25rem 1.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        /* Footer */
-        .footer { background: #EEF2F6; padding: 4rem 0 2rem; margin-top: 2rem; }
-        .footer-content { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem; flex-wrap: wrap; gap: 1.5rem; }
-        .footer-logo { display: flex; align-items: center; gap: 1rem; }
-        .footer-logo img { height: 40px; }
-        .footer-links { display: flex; gap: 2rem; flex-wrap: wrap; }
-        .footer-links a { color: var(--light); text-decoration: none; opacity: 0.8; transition: opacity 0.3s ease; }
-        .footer-links a:hover { opacity: 1; }
-        .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid rgba(0, 0, 0, 0.08); }
-        .footer-bottom p { margin-bottom: 0.5rem; opacity: 0.8; }
-        .footer-bottom a { color: var(--primary); text-decoration: none; margin: 0 0.5rem; }
-    </style>
-    <style>
-        /* Between the phone menu (<=768px) and wide screens, give the nine menu items room. */
-        @media (min-width: 769px) and (max-width: 1100px) {
-            .nav-links { gap: 1.1rem; }
-            .nav-links a { font-size: 0.9rem; }
-            .logo, .logo span { white-space: nowrap; }
-        }
-        @media (min-width: 769px) and (max-width: 920px) {
-            .nav-links { gap: 0.7rem; }
-            .nav-links a { font-size: 0.82rem; }
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
     <nav class="nav-container">
         <div class="nav-content">
-            <a class="logo" href="../index.html">
+            <a href="../index.html" class="logo">
                 <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
                 <span class="logo-text">Wave3 Labs</span>
             </a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
             <div class="nav-links">
                 <a href="../index.html#solutions">Solutions</a>
                 <a href="../index.html#services">Services</a>
+                <a href="../index.html#industries">Industries</a>
+                <a href="../index.html#about">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="/newsletter/">Newsletter</a>
                 <a href="../index.html#contact">Contact</a>
+                <a href="https://calendly.com/prashanth-wave-3/30min" target="_blank" rel="noopener" class="nav-cta">Book a call</a>
             </div>
         </div>
     </nav>
 
-    <header class="legal-hero">
-        <div class="container">
+    <header class="page-hero">
+        <div class="wrap">
             <h1>Privacy Policy</h1>
             <p>Effective &amp; last updated: September 17, 2026</p>
         </div>
@@ -270,7 +136,7 @@
     </main>
 
     <footer class="footer">
-        <div class="container">
+        <div class="wrap">
             <div class="footer-content">
                 <div class="footer-logo">
                     <img src="../assets/images/logo-500-500-px.png" alt="Wave3 Labs">
@@ -279,9 +145,11 @@
                 <div class="footer-links">
                     <a href="../index.html#solutions">Solutions</a>
                     <a href="../index.html#services">Services</a>
-                    <a href="jobs.html">Jobs</a>
+                    <a href="../index.html#industries">Industries</a>
+                    <a href="../index.html#faq">FAQ</a>
                     <a href="blog.html">Blog</a>
                     <a href="/newsletter/">Newsletter</a>
+                    <a href="../index.html#about">About</a>
                     <a href="../index.html#contact">Contact</a>
                 </div>
             </div>
@@ -292,5 +160,6 @@
             </div>
         </div>
     </footer>
+    <script src="../assets/js/site.js"></script>
 </body>
 </html>
