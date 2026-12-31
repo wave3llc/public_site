@@ -187,6 +187,18 @@ body .hero-title, body .section-title { font-weight: 900; }
     * { transition: none !important; }
 }
 
+/* Agents */
+.agents { padding: 6rem 0; background: var(--navy); color: #fff; }
+body .agents .section-title { color: #fff; margin-bottom: 1rem; }
+.section-intro, .agents-note { max-width: 40rem; margin: 0 auto; text-align: center; color: #B9CCDD; }
+.agents-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 3rem 0 2rem; }
+.agent-card { display: flex; flex-direction: column; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius); padding: 1.75rem; color: #B9CCDD; }
+body .agent-card h3 { color: #fff; font-size: 1.15rem; margin-bottom: .6rem; }
+.agent-fit { margin-top: auto; padding-top: 1rem; font-size: .95rem; }
+.agent-fit strong { color: var(--sky); }
+@media (max-width: 900px) { .agents-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .agents { padding: 4rem 0; } }
+
 /* ---------- Inner pages ---------- */
 .page-hero { background: radial-gradient(700px 360px at 85% 0%, rgba(110,199,242,.22), transparent 65%), linear-gradient(160deg, #0B1F33 0%, #0E2A45 100%); color: #fff; padding: 136px 0 64px; text-align: center; }
 body .page-hero h1 { font-size: clamp(2rem, 4vw, 2.9rem); font-weight: 900; margin: 0 auto .9rem; max-width: 48rem; }
