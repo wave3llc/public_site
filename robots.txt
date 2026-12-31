@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wave-3.co/sitemap.xml

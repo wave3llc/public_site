@@ -33,7 +33,7 @@ jobs:
         # public site files, mirroring what the GCS sync (deploy.yml) excludes.
         run: |
           mkdir _site
-          cp -r index.html assets pages _site/
+          cp -r index.html robots.txt sitemap.xml assets pages _site/
           [ -f CNAME ] && cp CNAME _site/
           [ -f 404.html ] && cp 404.html _site/
           [ -d newsletter ] && cp -r newsletter _site/
